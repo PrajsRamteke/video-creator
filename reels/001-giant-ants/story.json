@@ -1,0 +1,62 @@
+{
+  "title": "What if ants were taller than you?",
+  "voice": [
+    "af_heart",
+    "af_bella",
+    0.28
+  ],
+  "lines": [
+    [
+      "What if ants were taller than you?",
+      0.84,
+      0.06
+    ],
+    [
+      "Could one carry off your car?",
+      0.87,
+      0.52
+    ],
+    [
+      "Forget the car.",
+      0.91,
+      0.48
+    ],
+    [
+      "It might struggle just to stand.",
+      0.88,
+      0.2
+    ],
+    [
+      "Double every dimension.",
+      0.88,
+      0.51
+    ],
+    [
+      "Its muscles pull four times as hard,",
+      0.9,
+      0.28
+    ],
+    [
+      "but it weighs eight times as much.",
+      0.86,
+      0.18
+    ],
+    [
+      "Your car's safe.",
+      0.9,
+      0.52
+    ],
+    [
+      "Your parking spot?",
+      0.88,
+      0.38
+    ],
+    [
+      "Gone!",
+      0.9,
+      0.46
+    ]
+  ],
+  "tail": 0.5,
+  "cover": 1.75
+}

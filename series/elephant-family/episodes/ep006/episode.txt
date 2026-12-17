@@ -1,0 +1,204 @@
+title: The Rainy Day
+description: It is raining, the thunder rumbles, and click! The lights go out. Bubu is a little scared, and a big strange shape is moving on the wall. What is it? A bear? A dragon? A giant noodle? The Elephant Family make the dark fun with a flashlight, a kitchen picnic and a blanket tent, and find out what it really is.
+moral: The dark is less scary when you find out what things really are, and when you are together.
+tags: Elephant Family, kids cartoon, cartoon for kids, elephant cartoon, rainy day for kids, afraid of the dark, shadow shapes, blanket tent, indoor picnic, family cartoon, moral story for kids, preschool, toddler cartoon, 2D animation
+thumb: What is that on the wall
+pace: fast
+speed: 1.12
+outro: Tomorrow is a very special day, and it is a secret. Shh! Bye bye!
+
+== livingroom day | Rain, rain
+> music calm
+> cloud prop:img:raincloud 250,330 1.5
+> bubu at 600
+> ellie at 950
+> mama at 1350
+> sfx roll
+> bubu emote !
+bubu (surprised): What was that big rumble?
+mama (happy): It is only thunder, Bubu. The sky is having a big yawn.
+bubu (think): Why does the sky yawn?
+ellie (happy): Because the clouds are tired. They are all full of rain.
+bubu (happy): I like rain. It goes pitter patter.
+mama (happy): Rain makes puddles and cosy afternoons.
+> sfx roll
+> bubu shake
+> card Click!
+> music off
+
+== livingroom night | The strange shape
+> music sneaky
+> bubu at 600
+> ellie at 950
+> mama at 1350
+> papa at 1700
+bubu (scared): Mama? Why is it dark?
+mama (happy): The lights went click. They are only resting.
+papa (happy): Do not worry! I am an expert at lights! I will check the box.
+> papa exit right
+> bubu to 700 0.4
+> shape prop:img:bear 1450,700 1.2
+> sfx whoosh
+bubu (scared): What is that on the wall?
+> bubu emote !
+ellie (surprised): It is a big shape! And it is moving!
+> shape to 1250,700 0.8
+> shape hide
+bubu (scared): Where did it go? Why was it there?
+mama (happy): Let us make the dark a little brighter. Ellie?
+ellie (joy): I have a plan! Flashlights!
+> fl prop:img:flashlight 780,880 1.5
+> sfx ding
+> ellie hop
+> fx sparkle 950,700
+> wait 1
+mama (love): It is warm and bright. Come close, Bubu.
+bubu (happy): That is better. Me too, Mama.
+narrator: What was the strange shape on the wall? What do you think?
+> wait 1.5
+
+== kitchen night | A picnic in the dark
+> music happy
+> mama at 500
+> ellie at 850
+> bubu at 1150
+> fl prop:img:flashlight 1450,880 1.5
+> sfx ding
+mama (happy): The stove is off, so we cannot cook. But we can have an indoor picnic!
+bubu (joy): A picnic! In the kitchen? Why?
+mama (happy): Because picnics are fun anywhere.
+> sfx pop
+> c1 prop:img:cookie 850,565 1.4
+> c2 prop:img:bread 1150,565 1.4
+ellie (joy): Cheese, bread and biscuits! This is the best picnic ever.
+bubu (happy): The biscuits taste better in the dark. Why?
+mama (happy): Because we are all sitting close, sharing.
+> bubu hop
+> sfx munch
+> wait 1
+> shape prop:img:bear 1700,820 2
+> sfx whoosh
+bubu (surprised): It is back!
+> bubu shake
+ellie (surprised): It is bigger now! It has big ears!
+bubu (think): Is it a bear?
+ellie (think): Maybe it is a dragon!
+bubu (surprised): Or a giant noodle!
+mama (happy): Noodles? Hm. Let us wait and see.
+bubu (think): Why does it keep going away?
+mama (love): Maybe it is shy. Shy things are never scary for long.
+> shape hide
+> bubu emote ?
+bubu (happy): I will take my biscuit to the tent. A tent is safe.
+narrator: Is it a bear? Is it a noodle? You can guess too!
+> wait 1.5
+
+== bedroom night | The blanket tent
+> music calm
+> bubu at 550
+> ellie at 850
+> mama at 1150
+> tent prop:img:tent 1400,880 3
+> fl prop:img:flashlight 700,880 1.2
+ellie (happy): Welcome to my tent. It is the best tent in the whole house.
+bubu (joy): It is a tent inside the house! Why is the tent inside?
+mama (happy): Because it is raining outside. Rain cannot get in here.
+> bubu hop
+> fx hearts bubu
+bubu (love): I like the tent. The dark is cosy with you.
+> sfx roll
+bubu (surprised): Thunder again!
+mama (happy): It is only the sky yawning again. Let us make shadow shapes.
+> fl hop
+ellie (joy): Look! A bunny! And a bird!
+bubu (joy): And a big elephant! Toot toot!
+> sfx tada
+> wait 1
+> shape prop:img:bear 1500,900 3.5
+> sfx whoosh
+> shake
+bubu (scared): It is even bigger!
+ellie (surprised): It is the biggest yet! It is as big as the wall!
+bubu (surprised): It is a ghost! It is a monster!
+ellie (think): Or a sleepy giant who is looking for biscuits.
+bubu (scared): I do not like giants. They step on tents.
+ellie (happy): Do not worry, Bubu. I have a plan. We hold hands.
+mama (love): Bubu, shall we go and look together?
+bubu (think): Together? Okay. Me too.
+> shape hide
+narrator: Will they find the big shape? What do you think it is?
+> wait 1.5
+
+== livingroom night | Who is it
+> music sneaky
+> bubu at 500
+> ellie at 800
+> mama at 1100
+> papa at 1900
+> fl prop:img:flashlight 950,880 1.3
+> papa to 1500 1.2
+> pile prop:img:scarf 1500,880 1
+> pile on papa
+> teddy prop:img:teddy 1500,880 1
+> teddy on papa
+bubu (scared): Shh. There it is.
+ellie (think): It is very big. And it has a lot of lumps.
+bubu (think): It has arms. And long ears. And very big feet.
+mama (happy): Everybody, count to three. One, two, three.
+> papa face left
+papa (surprised): Oh! Hello, everyone! Why is your flashlight on me?
+bubu (surprised): Papa? It is you!
+papa (happy): It is only me! I brought blankets and pillows for the tent.
+> bubu jump
+ellie (joy): The big shape was Papa! And the flashlight made him look giant!
+bubu (happy): Papa is a big blanket monster!
+papa (happy): Ha ha! I am an expert at being a monster.
+> papa shake
+bubu (think): Why did it get bigger every time?
+mama (happy): Because Papa came closer to the flashlight each time. Close light, big shadow.
+bubu (love): Sorry, Papa. I thought you were scary.
+papa (love): Thank you for saying sorry. I am sorry I scared you.
+> fx hearts papa
+> wait 1
+
+> wait 1
+> music calm
+> sfx ding
+> card Click!
+mama (happy): The lights are back on.
+ellie (happy): Hooray! Now we can see everything.
+bubu (think): Mama, can we keep the lights off a little longer?
+mama (surprised): Really? You were scared before.
+bubu (happy): Not now. Now I know what is in the dark. It is Papa.
+papa (happy): Yes! I want to try the tent too. Come on, everybody.
+ellie (happy): And I will tell a story with my flashlight.
+> sfx pop
+mama (love): The dark is not scary when we know what is in it.
+> ellie jump
+> bubu hop
+> papa hop
+ellie (joy): Toot toot!
+> sfx tada
+> fx confetti
+narrator: The dark is less scary when you find out what things really are, and when you are together.
+
+== house sunset | After the rain
+> music happy
+> bubu at 800
+> ellie at 1100
+> r prop:img:rainbow 960,500 4
+> sfx sparkle
+bubu (joy): A rainbow! Look, Ellie!
+ellie (joy): The rain is all gone.
+> bubu jump
+bubu (think): Why are there puddles?
+ellie (happy): Because the sky was crying happy tears.
+> sfx splash
+> fx splash bubu
+> wait 1
+bubu (joy): Splash! Papa, come and splash!
+> papa pop 1500
+> mama pop 1800
+papa (surprised): Oh no! A puddle! Even my tie is wet!
+mama (happy): That is what puddles are for, Papa.
+> wait 1

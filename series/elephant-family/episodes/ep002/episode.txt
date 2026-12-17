@@ -1,0 +1,208 @@
+title: The Car That Would Not Start
+description: The Elephant Family is packed for the beach, with a bucket, a ball and a sunhat. But when Papa turns the key, the car only goes click. Papa says he is an expert at cars, so he talks to it, pushes it and checks the wheels. And all the time, Bubu is trying to tell him something. What is wrong with the car?
+moral: Listen to the little ones too. They notice things.
+tags: Elephant Family, kids cartoon, cartoon for kids, car cartoon, beach cartoon, mystery for kids, funny cartoon, family cartoon, elephant cartoon, moral story for kids, listening, preschool, toddler cartoon, 2D animation
+thumb: I am an expert at cars
+pace: fast
+speed: 1.12
+outro: Next time, Bubu has a wobbly tooth. Wiggle, wiggle! Bye bye!
+
+== house day | Click
+> music happy
+> car prop:familycar 1650,905 3
+> mama at 300
+> ellie at 600
+> bubu at 850
+> papa at 1100
+> bk prop:img:bucket 960,880 1
+> bl prop:img:ball 700,880 1
+> sh prop:img:sunhat 0,0 1
+> sh on mama
+papa (joy): Beach day! Bucket, ball and sunhat? All here? Then off we go!
+bubu (joy): Me too! I have my bucket!
+> bubu hop
+ellie (happy): And I packed the ball myself.
+mama (love): And I have my sunhat. It is a lovely day for the sea.
+papa (joy): Here we go! I turn the key.
+> papa hop
+narrator: Click.
+> sfx bonk
+> car shake
+papa (surprised): Hmm. That is funny.
+bubu (think): Papa, I think...
+papa (happy): Do not worry, Bubu. I am an expert at cars!
+mama (think): Papa, shall I take a look?
+papa (happy): No, no. I am an expert. The car is just shy. I will talk to it nicely.
+papa (love): Good morning, car. You are a very handsome car. Please start for me.
+narrator: Click.
+> sfx bonk
+> car shake
+bubu (think): Papa, that key...
+papa (think): Not now, Bubu. The car is thinking.
+> bubu emote ?
+narrator: Oh dear. What is wrong with the car? What do you think?
+
+== house day | Heave ho
+> music happy
+> car prop:familycar 1700,905 3
+> mama at 200
+> bubu at 500
+> papa at 800
+> ellie at 1050
+ellie (joy): I have a plan! Everybody push!
+> ellie hop
+papa (joy): Heave ho! One, two, three!
+> car to 1780 0.8
+> sfx roll
+> bubu shake
+> car to 1700 0.5
+> sfx bonk
+mama (happy): Nothing. The car does not want to go.
+bubu (sad): Papa, why do we...
+papa (joy): Heave ho! Push, push, push!
+> car to 1770 0.6
+> car to 1700 0.4
+> papa squash
+papa (surprised): Wheels! I forgot the wheels. An expert always checks the wheels.
+papa (think): Front wheel. Round. Back wheel. Round.
+bubu (sad): Papa, I just want to say...
+papa (happy): Not now, Bubu. I am counting. One, two, three, four.
+bubu (sad): That is four.
+papa (joy): Four round wheels! That is very good.
+ellie (think): Papa, it is still not working.
+papa (think): Then I will look inside. Maybe a little mouse is sleeping in there.
+> papa squash
+papa (surprised): No mouse. Only a sandwich.
+mama (surprised): That is my sandwich! I wondered where it went.
+> grandpa enter 1300
+grandpa (happy): Good morning! Is the car feeling poorly?
+grandpa (happy): When I was a little elephant, my car ran on bananas.
+bubu (surprised): Why bananas?
+grandpa (sleepy): Because it was a monkey car. And then... zzz.
+> grandpa emote zzz
+papa (surprised): Dad? He fell asleep again.
+> bubu mood sad
+narrator: Poor Bubu. Nobody is listening. What does Bubu want to say?
+
+== kitchen day | Biscuits help me think
+> music calm
+> mama at 300
+> papa at 700
+> bubu at 1100
+> ellie at 1450
+papa (sad): Oh dear. I need a biscuit to help me think. I am not so sure I am an expert.
+mama (happy): Papa, sit down for a moment. Bubu has been trying to tell you something all morning.
+> mama nod
+papa (surprised): Has he? Oh dear. I am sorry, Bubu. Please tell me.
+> bubu mood joy
+bubu (joy): Papa, that is the biscuit tin key! It is too small for the car!
+> k prop:img:key 850,700 0.6
+> papa emote !
+papa (surprised): The biscuit tin key?
+> k hop
+papa (surprised): Oh! It is! This key opens the biscuit tin. It is much too small for a car.
+bubu (happy): The car key is in your other pocket!
+> sfx ding
+> k2 prop:img:key 990,700 1.6
+papa (joy): The real key! It was in my pocket all morning!
+> papa hop
+> fx sparkle k2
+bubu (joy): That is what I was trying to say!
+papa (sad): I am sorry, Bubu. I should have listened to you. You noticed it all along.
+bubu (happy): That is okay, Papa.
+mama (love): Little ones notice a lot of things.
+ellie (happy): Next time, I will listen to Bubu too. That is my plan.
+
+== house day | Vroom
+> music happy
+> car prop:familycar 1650,905 3
+> mama at 300
+> ellie at 600
+> bubu at 850
+> papa at 1100
+papa (joy): Everybody ready? Now I turn the big key.
+narrator: Vrooom!
+> car shake
+> sfx tada
+> fx confetti
+papa (joy): It works! Thank you, Bubu!
+mama (joy): Toot toot!
+ellie (joy): Toot toot!
+bubu (joy): Toot toot!
+> papa hop
+papa (happy): Bubu, you sit up front. You tell me if anything looks wrong.
+bubu (joy): Me too! I am the captain!
+> mama hide
+> ellie hide
+> bubu hide
+> papa hide
+> sfx whoosh
+> car to 2500,905 2 steady
+
+== road day | Are we there yet
+> music happy
+> mama at 300
+> mama hide
+> ellie at 600
+> ellie hide
+> bubu at 900
+> bubu hide
+> papa at 1200
+> papa hide
+> car prop:familycar -500,905 3
+& car to 1500,905 5 steady
+bubu (joy): Beep beep! We are going to the sea!
+papa (happy): Beep beep! The car is happy now.
+bubu (think): Papa, why is the sea blue?
+papa (think): Because it likes blue. I am an expert at seas.
+mama (happy): And because it holds up the whole sky.
+bubu (surprised): Why does it hold up the sky?
+mama (happy): That is a very good question. We will ask the sea.
+ellie (happy): I can see a hill. And a tree. And another tree.
+bubu (surprised): Why are there so many trees?
+mama (happy): Because trees like to watch the cars go by.
+ellie (joy): Hello, trees! We are going to the beach!
+papa (joy): And I am listening very carefully. Click? No click. Good!
+narrator: Are we nearly there? Look! I think I can smell the sea!
+> wait 2.5
+> sfx whoosh
+> car to 2500,905 1.5 steady
+
+== beach day | Beach day
+> music happy
+> bl prop:img:ball 900,880 1
+> bk prop:img:bucket 700,880 1
+> car prop:familycar -500,905 3
+> mama at 450
+> mama hide
+> ellie at 750
+> ellie hide
+> bubu at 1000
+> bubu hide
+> papa at 1250
+> papa hide
+> sfx whoosh
+> car to 1750,905 2 steady
+> mama show
+> ellie show
+> bubu show
+> papa show
+> sh prop:img:sunhat 0,0 1
+> sh on mama
+> mama hop
+mama (joy): The sea! The sand! Just look at that!
+ellie (joy): I have a plan! First, a sandcastle. Then the ball.
+bubu (joy): Me too! Why is the sand so warm?
+papa (happy): Because the sun made it nice for us.
+mama (love): Papa, thank you for stopping to listen.
+papa (happy): Thank you for helping me, Mama. And thank you, Bubu.
+> fx sparkle bubu
+narrator: And Papa remembered something important. Listen to the little ones too. They notice things.
+> k prop:img:key 1050,700 0.6
+> k2 prop:img:key 1150,700 1.6
+papa (think): Now, which key opens the biscuit tin? This one, or this one?
+bubu (happy): The small one, Papa!
+papa (joy): Thank you, Bubu! Everybody, listen to Bubu!
+> sfx tada
+> fx confetti
+> wait 1.5

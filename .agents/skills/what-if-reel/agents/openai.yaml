@@ -1,0 +1,4 @@
+interface:
+  display_name: "What If Reels"
+  short_description: "Make a short, narrated science cartoon for Reels"
+  default_prompt: "Use $what-if-reel to create a 15–20 second animated science reel about what would happen if gravity halved."

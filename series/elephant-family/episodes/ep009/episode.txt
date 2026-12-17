@@ -1,0 +1,204 @@
+title: A Day at the Beach
+description: Papa puts his sunhat down for one second and it scuttles away across the sand. Who keeps taking it? The wind? A seagull? Ellie plans the biggest sandcastle, Bubu collects shells, and Papa falls asleep. Then the family finds out who really wanted that hat.
+moral: Before you get cross, find out why. Sometimes someone just needs a little help.
+tags: Elephant Family, kids cartoon, cartoon for kids, beach cartoon for kids, sandcastle, funny cartoon, moral story for kids, kindness, helping others, preschool, toddler cartoon, 2D animation
+thumb: Who keeps taking my hat
+pace: fast
+speed: 1.12
+outro: Papa is going shopping tomorrow. What could go wrong? Come back and see! Bye bye!
+
+== beach day | Gone
+> music happy
+> papa at 600
+> hat prop:img:sunhat 900,880 1.5
+papa (joy): I am an expert at guarding hats! I will put it down. And watch it.
+> papa face left
+> sfx slide
+> hat to 1750 1.2 steady
+> hat hide
+narrator: Psst. Did you see that? The hat is going for a walk!
+> papa face right
+> papa emote ?
+papa (surprised): Hmm? Where is my sunhat?
+narrator: Who took Papa's sunhat? What do you think?
+
+== kitchen day | Earlier that morning
+> card Earlier that morning...
+> mama at 450
+> papa at 850
+> ellie at 1250
+> bubu at 1550
+> kHat prop:img:sunhat 700,565 1.2
+mama (happy): The beach bag is packed. Towels, snacks and Papa's sunhat.
+bubu (surprised): Why do we need a sunhat?
+papa (joy): Because the sun is hot, and I am an expert at beach trips!
+> papa hop
+ellie (joy): I have a plan! We will build the biggest sandcastle in the world.
+bubu (joy): Me too! I will find shells.
+> bubu hop
+bubu (happy): And I will bring my bucket. Buckets are the best thing ever.
+mama (happy): Papa, do not forget the sunhat. It is right here on the table.
+papa (happy): Got it! I am an expert at remembering.
+papa (joy): And I will carry the beach bag. I am an expert at carrying.
+> papa hop
+> sfx pop
+mama (love): Then everybody into the car.
+> sfx whoosh
+
+== road day | Off we go
+> papa at 960
+> mama at 960
+> ellie at 960
+> bubu at 960
+> papa hide
+> mama hide
+> ellie hide
+> bubu hide
+> car prop:familycar -500,905 3
+> sfx whoosh
+> car to 960,905 1.5 steady
+bubu (happy): Are we there yet?
+papa (happy): Not yet. I am an expert at driving.
+ellie (think): Papa, is that a bump?
+papa (surprised): Whoa!
+> shake
+bubu (joy): Again, again!
+mama (happy): Let us sing a song. Row, row, row the car.
+papa (joy): Gently down the road! Honk, honk, honk, honk!
+bubu (joy): Papa, you are singing too loud!
+bubu (joy): Why a car? Why not a boat?
+ellie (happy): Because the sea is coming up, Bubu. Look, there is the sand!
+> car to 2500,905 2 steady
+narrator: Beep beep! Next stop, the sea!
+
+== beach day | The biggest castle
+> mama at 700
+> ellie at 1000
+> bubu at 1250
+> papa at 1550
+ellie (happy): I have a plan! Big buckets for the walls. Little buckets for the towers.
+> fx dust 850,880
+> bubu hop
+bubu (happy): Why do castles have towers?
+ellie (think): So kings can see the sea.
+mama (love): And a king needs a flag. Bubu, can you find one?
+ellie (happy): Mama, the moat goes here. And the bridge goes there.
+mama (happy): What a clever plan, Ellie. It is the biggest castle I have ever seen.
+bubu (joy): Me too! I mean, I will find shells.
+> topHat prop:img:sunhat 400,700 1.5
+> wait 0.3
+> sfx pop
+> cam wide
+papa (surprised): My hat! It is on top of the castle!
+> papa emote !
+papa (angry): It must be the wind! That naughty wind!
+mama (think): Hmm. The wind did not put it so neatly on the top.
+> cam auto
+> topHat hide
+> papa hop
+papa (happy): I will guard it better. I am an expert at hat guarding.
+> sfx slide
+> wait 0.6
+narrator: Wait. Where did it go now? Let us look for shells and see.
+> mama to 400
+> bubu to 700
+> ellie to 1100
+> papa to 1600
+> bubu face left
+bubu (joy): Look! A shell! A pink shell!
+> s prop:img:shell 900,880 1.5
+> sfx sparkle
+> bubu hop
+ellie (happy): Put it in the bucket, Bubu.
+> b prop:img:bucket 1350,880 1.5
+> wait 0.5
+bubu (think): Why is my bucket wearing a hat?
+> hat prop:img:sunhat 1350,770 1.5
+papa (surprised): My hat! On your bucket!
+papa (angry): A seagull took it! That sneaky seagull!
+> papa shake
+mama (think): I do not see a seagull anywhere.
+> hat hide
+> sfx slide
+papa (sad): Now it is gone again. Who keeps taking my hat?
+papa (sad): Maybe it is me. Maybe I do not guard hats at all.
+bubu (happy): I have nine shells now. One, two, three, four, five, six, seven, eight, nine!
+bubu (love): Papa, you can have my pink shell.
+papa (love): Thank you, Bubu. That is very kind.
+ellie (think): Do not worry, Papa. We will find out who it is.
+narrator: Is it the wind? Is it a seagull? Or is it Papa? Shh. Let us keep watching.
+
+== beach day | Nap time
+> mama at 500
+> ellie at 850
+> bubu at 1150
+> papa at 1500
+> papa mood sleepy
+papa (sleepy): I will have a little rest. Just one tiny rest.
+> papa tilt 20 1
+> papa emote zzz
+ellie (happy): I have a plan! We bury Papa in the sand.
+> fx dust 1500,880
+bubu (joy): Me too!
+mama (love): Gently, gently. Just up to his tummy.
+> fx dust 1450,880
+> wait 0.6
+bubu (happy): Papa is a sandcastle!
+> papa emote zzz
+ellie (think): Shh. Papa snores like a boat.
+mama (happy): Let him sleep. He worked so hard guarding.
+bubu (think): Mama, why does Papa blow bubbles when he sleeps?
+mama (love): Because he is dreaming of ice cream, Bubu.
+narrator: And what is that, creeping over the sand?
+
+== beach day | The surprise
+> mama at 350
+> ellie at 700
+> bubu at 1100
+> papa at 1600
+> rHat prop:img:sunhat 880,880 1.5
+> rHat to 940,880 1.5 steady
+bubu (surprised): Look! The hat is walking to the sea!
+> papa mood surprised
+papa (surprised): Hey! Stop that hat!
+> papa jump
+mama (think): Wait. Let us see who is under it.
+> rHat shake
+> wait 0.4
+> c prop:img:crab 900,880 1.5
+> rHat hide
+> sfx pop
+ellie (surprised): A little crab!
+bubu (love): He is so small! Why did he take the hat?
+> c hop
+ellie (think): Maybe he is shy. Let us be very quiet.
+mama (happy): Look. The sun is very hot. The crab only wants some shade.
+papa (love): Oh. I was so cross. I never asked why.
+> papa mood sad
+papa (sad): I am sorry, little crab.
+> c hop
+ellie (joy): I have a plan! We build him a tiny shade house.
+bubu (joy): With my bucket! And my pink shell!
+> sh prop:img:shell 1400,880 2
+> sfx pop
+> c to 1290 0.8
+> fx sparkle 1400,880
+> sfx tada
+bubu (happy): Now he has a roof. Like a hat, but better.
+> endHat prop:img:sunhat 1500,880 1.5
+> endHat on papa
+papa (love): And I got my hat back. Thank you, everybody.
+mama (love): And you said sorry to a crab. That was a kind thing to do.
+papa (happy): Next time I will ask first. I am an expert at asking.
+> fx hearts papa
+narrator: Before you get cross, find out why. Sometimes someone just needs a little help.
+> wait 0.5
+papa (joy): Everybody, toot toot!
+> ellie hop
+> bubu hop
+> mama hop
+> papa hop
+> sfx tada
+> fx confetti
+narrator: And the little crab said, toot toot, too.
+> wait 1

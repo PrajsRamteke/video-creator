@@ -1,0 +1,16 @@
+{
+  "name": "noodle-the-snake",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Code-rendered 2D kids cartoon pipeline (script -> voices -> animation -> mp4)",
+  "scripts": {
+    "snake3d": "node engine/snake3d/render.mjs",
+    "miso": "node series/miso-and-fizz/build.js",
+    "episode": "node engine/build.js",
+    "draft": "node engine/build.js --draft",
+    "voices": "node engine/build.js --voices"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1"
+  }
+}

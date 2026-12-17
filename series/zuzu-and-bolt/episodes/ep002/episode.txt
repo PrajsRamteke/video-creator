@@ -1,0 +1,189 @@
+title: Who Ate the Moon?
+description: Zuzu looks out of the window and gasps. Somebody took a big bite out of the moon! Was it Captain Whiskers, who has crumbs on his chin? Was it a tiny space mouse with a piece of cheese? Zuzu, Bolt and Mimi fly to the moon to look for teeth marks and solve the mystery.
+moral: Check before you blame your friends.
+thumb: Somebody ate the moon
+tags: Zuzu and Bolt, kids cartoon, cartoon for kids, space cartoon for kids, who ate the moon, moon for kids, detective story for kids, mystery for kids, funny cartoon, robot cartoon, alien cartoon, moral story for kids, saying sorry, preschool, toddler cartoon, 2D animation
+pace: fast
+speed: 1.15
+outro: Bolt has the hiccups tomorrow, and every hic is a surprise! Come back and see! Bye bye!
+
+== ship day | A bite out of the moon
+> music happy
+> m prop:img:moon 1350,420 2.8
+> whiskers at 250
+> bolt at 600
+> mimi at 1000,520
+> zuzu at 1500
+> sfx pop
+zuzu (surprised): Gasp! Look out of the window! The moon has a bite missing!
+> zuzu jump
+& bolt emote !
+bolt (scared): Beep! A moon with a bite? I calculate a very hungry somebody.
+mimi (surprised): Twinkle! Gone!
+> whiskers at 250
+whiskers (sleepy): Do not shout. I was dreaming about fish. Now. What is all this about the moon?
+zuzu (think): Somebody ate the moon! Who would do such a thing?
+mimi (sad): Twinkle... hungry.
+bolt (think): Beep. Mimi is right. Someone was very, very hungry.
+> bolt to 900 0.6
+bolt (think): Beep. Wait. Captain, you have crumbs on your chin.
+> whiskers emote !
+whiskers (scared): Crumbs? Me? These are not moon crumbs. These are fish cracker crumbs.
+zuzu (think): That is exactly what a moon eater would say.
+whiskers (angry): A captain does not eat the moon! A captain eats fish!
+narrator: Did Captain Whiskers eat the moon? Or was it somebody else? What do you think?
+
+== iceplanet day | Bolt calculates
+> music sneaky
+> m prop:img:moon 1350,420 2.8
+> whiskers at 250
+> bolt at 600
+> mimi at 1000,520
+> zuzu at 1500
+> bolt tilt 15 0.5
+bolt (think): Beep. I have calculated three theories. Theory one. A giant space whale ate the moon.
+> w prop:img:whale 700,420 1.5
+> sfx pop
+zuzu (surprised): A whale? In space?
+> w hide
+bolt (think): Theory two. A hungry comet took a bite while passing by.
+> c prop:img:comet 1100,380 1.5
+> sfx whoosh
+> c to 1800,300 0.8 steady
+bolt (think): Theory three. A very small cow jumped over the moon, and bumped a piece off.
+whiskers (surprised): A cow? Bolt. Are you sure?
+bolt (happy): I am only ninety nine percent sure. One percent might be pizza.
+mimi (joy): Twinkle! Pizza!
+> zuzu emote idea
+zuzu (joy): Zip, zap, zoom! Let us look for clues!
+> mimi to 1000,300 0.6
+mimi (surprised): Twinkle! Squeak!
+> sfx pop
+narrator: Mimi heard a squeak! Who is squeaking? Let us go and look!
+
+== glowforest day | The tiny suspect
+> music sneaky
+> m prop:img:moon 1350,420 2.8
+> whiskers at 250
+> bolt at 600
+> zuzu at 1000
+> mimi at 1300,520
+> mouse prop:img:mouse 1700,880 1.2
+> cheese prop:img:cheese 1760,880 1
+> sfx pop
+mimi (surprised): Twinkle! Look!
+zuzu (surprised): A tiny space mouse! And it is holding a piece of cheese!
+> mouse hop
+> sfx pop
+bolt (think): Beep. Cheese. The moon is round and yellow. Just like cheese.
+whiskers (think): That is it! The mouse ate the moon!
+zuzu (angry): Aha! Mouse! You have cheese. You are the moon thief!
+> mouse shake
+bolt (think): Beep. I calculate a ninety nine percent chance this mouse is guilty.
+mimi (think): Twinkle... maybe?
+zuzu (think): Wait. Mouse, where did you get the cheese?
+> sfx pop
+mimi (happy): Twinkle! Lunch!
+bolt (surprised): Beep. Mimi says the mouse brought its own lunch. In a little bag.
+> mouse hop
+whiskers (surprised): Oh. A mouse with a lunch bag. That is not a moon thief.
+zuzu (think): So who did it? We do not have any more suspects.
+whiskers (scared): Do not look at me. I only have crackers.
+zuzu (happy): The mouse is very small. And the moon is very big. That would be a lot of cheese.
+narrator: Who ate the moon? Maybe we should look at the moon itself!
+
+== desert day | Everybody is a suspect
+> music sneaky
+> m prop:img:moon 1350,420 2.8
+> whiskers at 250
+> bolt at 600
+> zuzu at 1000
+> mimi at 1300,520
+bolt (think): Beep. Let us be fair. Everybody is a suspect. Even me.
+zuzu (surprised): You, Bolt? You do not even eat.
+whiskers (angry): Bolt! I have fish crackers. You have an oil can. That is just as suspicious.
+bolt (surprised): An oil can? I calculate that is not a moon snack.
+zuzu (think): It is hot. The two suns are shining on us. It is very bright. But the moon is dark.
+> zuzu emote ?
+mimi (think): Twinkle... dark?
+zuzu (happy): I do not know! Let us fly to the moon and look for teeth marks.
+whiskers (sleepy): Teeth marks. Yes. Good idea. I will wait in the rocket and keep my crackers safe.
+bolt (scared): Beep. Captain. A captain is never scared.
+whiskers (angry): I am only keeping the rocket warm. Fine. I will come.
+> sfx whoosh
+narrator: Off they go to the moon. What will they find?
+
+== moon day | Teeth marks
+> music sneaky
+> r prop:img:rocket -200,320 2.5
+> sfx whoosh
+& r to 2200,240 1.4 steady
+> whiskers pop 250
+> bolt pop 600
+> zuzu pop 1000
+> mimi pop 1300,520
+> f prop:img:flashlight 1700 1
+zuzu (joy): Zip, zap, zoom! We are on the moon! Now, where are the teeth marks?
+> zuzu to 1400 0.8
+zuzu (think): Hmm. Bumpy. Round. Bumpy.
+bolt (think): Beep. These craters are round, like bowls. I calculate teeth would make little lines.
+whiskers (think): This one looks like a bite.
+bolt (think): That is a crater, Captain. It is five thousand years old.
+whiskers (sleepy): Maybe it was a very old bite.
+zuzu (happy): I will taste it. Just to be sure.
+bolt (scared): Beep! Zuzu! Do not lick the moon!
+> zuzu shake
+zuzu (sad): It tastes like dust. Plain dust.
+> zuzu to 1700 0.6
+zuzu (think): No teeth marks. Not one. This moon is whole. It is not eaten at all!
+> mimi emote idea
+mimi (joy): Twinkle! Dark! Dark!
+narrator: Mimi thinks she knows! What is Mimi saying?
+
+== moon day | The answer
+> music happy
+> whiskers at 250
+> bolt at 600
+> zuzu at 1000
+> mimi at 1300,520
+bolt (think): Beep. Mimi is right. I have the answer.
+bolt (happy): The moon is round. Always. But the sun only lights a part of it.
+bolt (happy): The part with no light is in shadow. It only looks like a bite.
+zuzu (surprised): So the moon is all there?
+bolt (happy): Beep. Yes. And every night, a little more of it fills with light.
+> mimi to 1000,300 0.8
+> fx sparkle mimi
+whiskers (surprised): So nobody ate it. And I was a suspect!
+zuzu (sad): Captain, I am sorry. I should have checked before I blamed you.
+> zuzu to 950 0.5
+whiskers (sad): And I am sorry to the mouse. I said it was a thief.
+bolt (happy): Beep. A good detective checks first, and then says the answer.
+> fx hearts whiskers
+narrator: Check before you blame. Then there is no need to say sorry.
+
+== ship day | Last cracker
+> music happy
+> m prop:img:moon 1350,420 3.2
+> mouse prop:img:mouse 1700,880 1.2
+> cheese prop:img:cheese 1760,880 1
+> whiskers at 250
+> bolt at 600
+> zuzu at 1000
+> mimi at 1300,520
+mimi (joy): Twinkle! Moon! Bigger!
+zuzu (joy): Look! The bite is smaller already! Tomorrow it will be even smaller.
+> sfx sparkle
+whiskers (happy): The mouse is our friend. It gave me a piece of cheese.
+zuzu (happy): And I gave it a fish cracker. It went crunch, crunch, crunch.
+> mouse hop
+bolt (think): Beep. And we shared our fish crackers. I calculate a very happy tummy.
+whiskers (sleepy): It is a good thing to share. Now. Where is my last fish cracker?
+> whiskers emote ?
+bolt (think): Beep. Zuzu. You have crumbs on your face.
+> zuzu emote !
+zuzu (scared): Crumbs? Me? These are not moon crumbs. These are fish cracker crumbs.
+whiskers (angry): Zuzu!
+zuzu (joy): Zip, zap, zoom!
+> zuzu exit right
+> sfx tada
+> wait 1

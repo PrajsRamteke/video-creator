@@ -1,0 +1,100 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Snake Studio • 3D shot viewer</title>
+<!--THREE LICENSE-->
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f7eee4;background:#191918;font:15px/1.5 system-ui,sans-serif}
+main{max-width:1100px;min-height:100svh;display:flex;gap:clamp(24px,7vw,100px);margin:auto;justify-content:center;align-items:center;padding:24px}
+section{max-width:360px;flex:1}figure{margin:0;background:#272826;width:min(47vw,calc(51svh - 13px));aspect-ratio:9/16;overflow:hidden;border-radius:12px;box-shadow:0 10px 40px #0004}
+canvas{width:100%!important;height:100%!important;cursor:grab}canvas:active{cursor:grabbing}
+h1{font:500 46px/1.1 Georgia,serif;margin:4px 0 29px;letter-spacing:-1.5px}
+p{color:#bdb9ae;margin:12px 0 22px;font-size:14px}small{font-size:11px;color:#e7ba73;font-weight:bold;letter-spacing:2px}
+nav,header{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+header{justify-content:space-between;margin-bottom:8px}
+button{font:600 14px system-ui;border:1px solid #545551;color:inherit;padding:10px 15px;border-radius:8px;background:#282926;cursor:pointer}
+button:hover{background:#40423e}button[aria-pressed=true]{background:#fcda95;color:#292116;border-color:#fcda95}
+#play{background:#ecb264;color:#291709;border:0;min-width:88px}
+input{width:100%;accent-color:#ecb264;margin:10px 0 25px;cursor:pointer}output{font:14px monospace}
+textarea{display:block;width:100%;height:86px;resize:none;background:#10110f;color:#dfeace;border:0;border-radius:8px;padding:10px;margin-top:10px;font-size:13px}textarea[hidden]{display:none}
+@media(max-width:730px){main{flex-direction:column;padding:14px;gap:15px}figure{width:min(78vw,32svh)}section{width:100%}h1{font-size:30px;margin-bottom:12px}button{padding:7px 10px}p{margin:9px 0}input{margin-bottom:8px}}
+</style><script type="importmap">__MAP__</script></head>
+<body><main><figure></figure><section><small>SNAKE STUDIO &nbsp; / &nbsp; 3D</small><h1>Shot viewer</h1>
+<header><button id="play">Play</button><output>Loading scene…</output></header>
+<input aria-label="Animation time" type="range" min="0" step="0.001" value="0">
+<nav><button data-view="shot">Reel</button><button data-view="home">Home</button><button data-view="dad">Dad</button><button data-view="son">Son</button></nav>
+<p>Drag to orbit, scroll to zoom or right-drag to pan. Choose Reel to return to the original camera.</p>
+<button id="save">Get camera settings</button>
+<textarea hidden readonly aria-label="Current camera"></textarea>
+<audio preload="auto" src="data:audio/wav;base64,__TRACK__"></audio>
+</section></main>
+<script type="module">
+import {stage} from 'studio/stage.js'
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js'
+const data=__SHOT__, draw=await stage(data)
+const find=x=>document.querySelector(x), slider=find('input'),audio=find('audio'), label=find('output')
+const [begin,end]=data.config.preview||[0,data.config.cut/data.config.fps],max=end-begin
+slider.max=max-.001
+const village=data.config.set==='village'
+if(village){
+ find('nav').replaceChildren()
+ for(const [id,name] of Object.entries({shot:'Reel',home:'Courtyard',bihari:'Bihari',girl:'Girl',mummy:'Mummy'})){
+  const b=document.createElement('button')
+  b.dataset.view=id;b.textContent=name;find('nav').append(b)
+ }
+}
+const buttons=document.querySelectorAll('[data-view]')
+find('figure').append(draw.canvas)
+const controls=new OrbitControls(draw.camera,draw.canvas)
+controls.minDistance=1.4;controls.maxDistance=10.8;controls.maxPolarAngle=1.72
+let t=data.config.preview?0:Math.min(5.68,max*.51),view='shot',cam,editing=false
+if(village)t=Math.min(max-.001,7.55)
+function pose(){
+ return {eye:draw.camera.position.toArray(),at:controls.target.toArray(),fov:draw.camera.fov,aperture:74}
+}
+function render(){
+ label.textContent=t.toFixed(2)+' / '+max.toFixed(2)+' s'
+ slider.value=t
+ editing=true
+ cam=draw(begin+t,view==='shot'?null:pose(),false)
+ controls.target.set(...cam.at)
+ controls.update()
+ editing=false
+ for(const b of buttons)b.setAttribute('aria-pressed',String(view===b.dataset.view))
+ if(!find('textarea').hidden)code()
+}
+function code(){
+ const box=find('textarea');box.hidden=false
+ box.value=JSON.stringify(cam,(_,v)=>typeof v==='number'?+v.toFixed(3):v)
+}
+find('#save').onclick=()=>{code();find('textarea').select()}
+controls.addEventListener('change',()=>{if(!editing){view='free';render()}})
+for(const b of buttons)b.onclick=()=>{
+ view=b.dataset.view
+ if(view!=='shot'){
+  if(village && view==='mummy' && t<7.4){pause();t=Math.min(max-.001,7.55)}
+  const shot=draw.shot(begin+t),{dad,son}=shot
+  const pos=shot[view]?.xyz
+  const [x,y,z,dist]=village?(pos?[pos[0],pos[1]+(view==='girl'?1.21:1.67),pos[2],view==='girl'?4.11:5.11]:[0,1.87,2.15,10]):
+    view==='dad'?[dad.xyz[0],dad.xyz[1]+2.68,dad.xyz[2],4.8]:
+    view==='son'?[son.xyz[0],son.xyz[1]+2,son.xyz[2],4.35]:[0,1.98,(dad.xyz[2]+son.xyz[2])*.5,9]
+  controls.target.set(x,y,z)
+  draw.camera.position.set(x*.5,y+.73,z+dist);draw.camera.fov=view==='home'?51:42
+ }
+ render()
+}
+function pause(){audio.pause();find('#play').textContent='Play'}
+function tick(){
+ if(audio.paused)return
+ t=Math.min(max-.001,audio.currentTime);render()
+ if(t>=max-.003)pause()
+ else requestAnimationFrame(tick)
+}
+audio.onended=()=>{pause();t=max-.001;render()}
+find('#play').onclick=async()=>{
+ if(!audio.paused)return pause()
+ if(t>=max-.025)t=0
+ audio.currentTime=t;await audio.play();find('#play').textContent='Pause';tick()
+}
+slider.oninput=()=>{pause();t=+slider.value;render()}
+render();document.body.classList.add('ready')
+</script></body></html>

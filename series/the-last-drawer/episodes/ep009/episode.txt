@@ -1,0 +1,343 @@
+title: The Clock That Lost a Beat
+description: An extra click keeps tripping the dancers. The troupe follows the rhythm from the clocktower to a loose floorboard.
+tags: The Last Drawer, talking objects, kids adventure, funny animation
+thumb: One, two, three, click! Who put a fourth foot in my three-foot dance?
+thumbtext: ONE BEAT MISSING
+delivery: tour
+ending: scene
+
+== gears day | A dance with an extra foot
+> tour
+> music off
+> cut 960,555,1.06
+& nib enter 540,850 1.15 left
+& inch enter 1510,874 1.39 right
+> ding at 990,865
+> hero prop:floorbutton 970,840 2.05
+& cut 960,620,1.07
+& hero to 430,838 2.6 roll
+&+0.40 ding to 630,870 2.5
+& sfx roll
+&+2.90 hero to 970,785 1.7 roll
+&+2.90 ding tilt -14 0.35
+&+4.55 ding tilt 0 0.45
+&+4.55 ding face hero
+> wait 1.05
+ding: One, two, three, click! Who put a fourth foot in my three-foot dance?
+& nib to 540,856 1.25
+& inch to 1510,890 1.25
+& ding to 990,870 1.25
+> cam auto
+nib: You haven't even got three feet. That's why I liked it.
+& cut 730,638,1.58
+& hero to 730,730 .6
+& nib face hero
+&+0.70 hero tilt -50 .65
+&+1.35 hero tilt 55 .6
+&+1.95 hero tilt -45 .55
+&+2.50 hero tilt 53 .5
+&+3.00 sfx brush
+&+3.00 hero tilt 0 .7
+> wait 1.65
+> cut 960,595,1.13
+& inch nod
+inch: Listen to the tower. Tick, tock, tick, click. There's a little sound between the big ones.
+& nib to 540,856 1.25
+& inch to 1510,890 1.25
+& ding to 990,870 1.25
+ding: The buttons follow the clock for the lantern dance. When it clicks, everybody skips into their neighbour.
+> cam auto
+nib: Before we fix a perfectly good neighbour, let's find out where that click comes from.
+> wait 0.8
+
+== platform day | The timetable test
+> tour
+> music drawer
+> cut 960,555,1.06
+& nib enter 1440,850 1.15 right
+> inch at 520,865
+& ding enter 940,898 1.63 left
+> hero prop:img:clock 970,840 1.65
+& hero on inch 80,-122
+& inch to 1490,845 3.6
+& cam 1490,620,1.36 3.6
+&+3.70 hero off
+&+3.70 hero to 1330,855 .8
+&+3.70 inch nod
+> wait 1.05
+inch: The station clock uses the same gears as the tower. If a gear's broken, it should click here too.
+& nib to 1440,856 1.25
+& inch to 520,890 1.25
+& ding to 940,870 1.25
+> cam auto
+nib: Count with me. One, two, three. One, two, three. No spare foot.
+> second prop:img:train 1180,840 1.65
+& cut 960,620,1.07
+& second to 1490,838 2.6 roll
+&+0.40 ding to 1290,870 2.5
+& sfx roll
+&+2.90 second to 970,785 1.7 roll
+&+2.90 ding tilt 14 0.35
+&+4.55 ding tilt 0 0.45
+&+4.55 ding face second
+> wait 1.65
+> cut 960,595,1.13
+& ding nod
+ding: I tried it beside the train. The train thinks my dance is a luggage trolley.
+& nib to 1440,856 1.25
+& inch to 520,890 1.25
+& ding to 940,870 1.25
+inch: Then the extra sound lives somewhere between the tower and the stage.
+> cam auto
+nib: Good. We've just made our search smaller than the entire world.
+> wait 0.8
+
+== horn day | The longest ear
+> tour
+> music sneaky
+> cut 960,555,1.06
+> nib at 570,865
+& inch enter 1410,874 1.39 right
+& ding enter 980,898 1.63 right
+> hero prop:img:spoon 970,840 1.65
+& cut 760,656,1.62
+& nib to 878,865 1
+& hero to 760,735 1
+&+1.15 nib tilt -15 .55
+&+1.15 hero tilt 22 .6
+&+2.55 nib tilt 0 .5
+&+2.55 hero tilt 0 .5
+&+2.55 hero to 760,845 .9
+> wait 1.05
+nib: This brass tunnel points right at the stage. Put an ear near its mouth.
+& nib to 570,856 1.25
+& inch to 1410,890 1.25
+& ding to 980,870 1.25
+> cam auto
+ding: An ear? I brought the rest of my head as well. Is that too much?
+> sfx tick
+> wait .55
+> sfx tick
+> wait .45
+> sfx clack
+> second prop:floorbutton 800,840 2.05
+& cut 960,605,1.1
+& second to 955,492 1.1
+& second tilt 65 1
+& sfx whoosh
+&+1.10 second to 430,719 1 fall
+&+2.10 inch face second
+&+2.10 second tilt 0 .5
+&+2.75 second to 1430,600 1.75
+&+2.75 cam 950,610,1.23 1.7
+> wait 1.65
+> cut 960,595,1.13
+& inch nod
+inch: There! The little click comes after the third tick. What else happens on the third tick?
+& nib to 570,856 1.25
+& inch to 1410,890 1.25
+& ding to 980,870 1.25
+nib: That's when Ding lands on his left foot.
+> cam auto
+ding: My left foot would like to have its lawyer present.
+> wait 0.8
+
+== linens day | A pair of extremely soft shoes
+> tour
+> music calm
+> cut 960,555,1.06
+> nib at 1280,865
+& inch enter 660,874 1.39 left
+& ding enter 1590,898 1.63 right
+> hero prop:drawersock 970,840 2.05
+& cut 960,605,1.1
+& hero to 955,492 1.1
+& hero tilt 65 1
+& sfx whoosh
+&+1.10 hero to 430,719 1 fall
+&+2.10 nib face hero
+&+2.10 hero tilt 0 .5
+&+2.75 hero to 1430,600 1.75
+&+2.75 cam 950,610,1.23 1.7
+> wait 1.05
+nib: Try dancing in a sock. If it's your shoe making the noise, the wool ought to hush it.
+& nib to 1280,856 1.25
+& inch to 660,890 1.25
+& ding to 1590,870 1.25
+& hero size 0.75 0.4
+> hero on ding -45,1
+> socktwo prop:drawersock 1580,840 0.75
+> socktwo on ding 45,1
+> cut 1450,700,1.45
+ding: One sock over each shoe. I feel like two little sofas going for a stroll.
+& ding to 430,845 3.6
+& cam 430,620,1.36 3.6
+&+3.70 ding nod
+> wait 1.65
+> cut 960,595,1.13
+& inch nod
+inch: One, two, three... click. Same click. Softer dancer.
+& nib to 1280,856 1.25
+& inch to 660,890 1.25
+& ding to 1590,870 1.25
+nib: Let's try without Ding. You can be the audience this time.
+> cam auto
+ding: I'd like a seat with room for both sofas, please. My feet have grown accustomed to luxury.
+> wait 0.8
+
+== wings day | Step on the chalk mark
+> tour
+> music off
+> cut 960,555,1.06
+& nib enter 680,850 1.15 left
+> inch at 1160,865
+& ding enter 360,898 1.63 left
+> hero prop:stripe 970,840 2.05
+& cut 970,656,1.62
+& inch to 852,865 1
+& hero to 970,735 1
+&+1.15 inch tilt 15 .55
+&+1.15 hero tilt -22 .6
+&+2.55 inch tilt 0 .5
+&+2.55 hero tilt 0 .5
+&+2.55 hero to 970,845 .9
+> wait 1.05
+inch: I put a mark where your left foot lands. Nib, step there while Ding stands still.
+> sfx clack
+& nib hop
+& nib to 680,856 1.25
+& inch to 1160,890 1.25
+& ding to 360,870 1.25
+> cam auto
+nib: I felt it! This board goes down a little, then springs back up. Try dropping a button here.
+> second prop:floorbutton 1180,840 2.05
+& cut 960,620,1.07
+& second to 1490,838 2.6 roll
+&+0.40 nib to 1290,870 2.5
+& sfx roll
+&+2.90 second to 970,785 1.7 roll
+&+2.90 nib tilt 14 0.35
+&+4.55 nib tilt 0 0.45
+&+4.55 nib face second
+> wait 1.65
+> cut 960,595,1.13
+& ding nod
+ding: Click! My foot has an alibi. And so do both sofas.
+& nib to 680,856 1.25
+& inch to 1160,890 1.25
+& ding to 360,870 1.25
+inch: Under the board there's a tiny gap. Each time it bends, the wood taps against the frame.
+> cam auto
+nib: We can quiet it with something soft. Or... could we play it?
+> wait 0.8
+
+== windhill day | Practice in the open
+> tour
+> music drawer
+> cut 960,555,1.06
+& nib enter 425,850 1.15 left
+& inch enter 1040,874 1.39 right
+> ding at 1550,865
+> hero prop:floorbutton 970,840 2.05
+& cut 960,605,1.1
+& hero to 955,492 1.1
+& hero tilt 65 1
+& sfx whoosh
+&+1.10 hero to 430,719 1 fall
+&+2.10 ding face hero
+&+2.10 hero tilt 0 .5
+&+2.75 hero to 1430,600 1.75
+&+2.75 cam 950,610,1.23 1.7
+> wait 1.05
+ding: I do the three steps. You bring in the click when I lift my foot. Ready?
+& nib to 425,856 1.25
+& inch to 1040,890 1.25
+& ding to 1550,870 1.25
+> cam auto
+inch: That's asking me to put a sound exactly where a sound used to annoy me.
+> second prop:img:drum 800,840 1.65
+& cut 850,638,1.58
+& second to 850,730 .6
+& inch face second
+&+0.70 second tilt -50 .65
+&+1.35 second tilt 55 .6
+&+1.95 second tilt -45 .55
+&+2.50 second tilt 53 .5
+&+3.00 sfx brush
+&+3.00 second tilt 0 .7
+> wait 1.65
+> cut 960,595,1.13
+& nib nod
+nib: Before, nobody knew it was coming. Now it's part of the tune. Listen for the space.
+> sfx tick
+> wait .45
+> sfx tick
+> wait .45
+> sfx clack
+& nib to 425,856 1.25
+& inch to 1040,890 1.25
+& ding to 1550,870 1.25
+inch: Oh! Two ticks and a click. It feels like a wink at the end of a sentence.
+> cam auto
+ding: Excellent. My left foot has gone from suspect to musical director.
+> wait 0.8
+
+== lanterns day | A floorboard takes a bow
+> tour
+> music off
+> cut 960,555,1.06
+& nib enter 470,850 1.15 left
+& inch enter 1390,874 1.39 right
+> ding at 960,865
+> hero prop:img:drum 970,840 1.65
+& hero on ding 80,-122
+& ding to 1490,845 3.6
+& cam 1490,620,1.36 3.6
+&+3.70 hero off
+&+3.70 hero to 1330,855 .8
+&+3.70 ding nod
+> wait 1.05
+> dancer prop:floorbutton 400,902 1.3
+> partner prop:floorbutton 1500,902 1.35
+& dancer to 680,900 2 roll
+& partner to 1200,900 2 roll
+&+2 dancer hop
+&+2.45 partner hop
+&+3 ding tilt 12 .35
+&+3.45 ding tilt -12 .35
+&+3.9 ding tilt 0 .35
+&+0.05 cut 960,596,1.03
+nib: All right, lantern dancers! Step, step, tap the board. Leave room for the little sound.
+> sfx tick
+> wait .45
+> sfx tick
+> wait .45
+> sfx clack
+> music parade
+& nib to 470,856 1.25
+& inch to 1390,890 1.25
+& ding to 960,870 1.25
+> cam auto
+inch: Look at the square buttons. They've put the click on the corner of their turn.
+> cut 960,595,1.13
+& ding nod
+ding: And nobody skipped into anybody else's neighbour! That was my favourite neighbour, too.
+> second prop:floorbutton 800,840 2.05
+& cut 960,620,1.07
+& second to 430,838 2.6 roll
+&+0.40 inch to 630,870 2.5
+& sfx roll
+&+2.90 second to 970,785 1.7 roll
+&+2.90 inch tilt -14 0.35
+&+4.55 inch tilt 0 0.45
+&+4.55 inch face second
+> wait 1.65
+& nib to 470,856 1.25
+& inch to 1390,890 1.25
+& ding to 960,870 1.25
+nib: Who gets the bow? The clock? The dancers? The clever pair of socks?
+> cam auto
+inch: The floorboard. Although it's going to need a hand standing up.
+& ding nod
+ding: Leave it where it is. That was the best supporting part in the whole show.
+> wait 0.8

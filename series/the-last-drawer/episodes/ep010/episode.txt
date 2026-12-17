@@ -1,0 +1,328 @@
+title: The Night the Stars Took the Train
+description: The lanterns vanish before the last show of the tour. The smallest lights in the drawer help the troupe find its way home.
+tags: The Last Drawer, talking objects, kids adventure, funny animation
+thumb: Catch that lantern! It wasn't supposed to leave until after the bows!
+thumbtext: STARS ON BOARD
+delivery: tour
+ending: scene
+
+== lanterns day | An empty patch of sky
+> tour
+> music off
+> cut 960,555,1.06
+> nib at 680,865
+& inch enter 1160,874 1.39 right
+& ding enter 360,898 1.63 left
+> hero prop:lantern 970,840 2.05
+& cut 970,550,1.05
+& hero to 995,367 2.3
+& nib to 830,863 2
+& sfx slide
+&+2.40 cam 990,434,1.44 1.2
+&+3.20 hero to 1490,605 1.6
+&+3.20 nib face hero
+> wait 1.05
+nib (surprised): Catch that lantern! It wasn't supposed to leave until after the bows!
+& nib to 680,856 1.25
+& inch to 1160,890 1.25
+& ding to 360,870 1.25
+> cam auto
+ding: That's the third light gone. At this rate my big entrance will be a small noise in the dark.
+& cut 960,555,1.08
+& sfx whoosh
+& hero to 1040,305 1.3
+& hero tilt 33 1.2
+& ding to 850,850 1.6
+&+1.60 hero to 1490,470 1.3
+&+1.60 hero tilt -25 1.3
+&+2.90 hero to 550,730 1.1 fall
+&+4.00 hero tilt 0 .6
+&+4.00 ding face hero
+> wait 1.65
+> cut 960,595,1.13
+& inch nod
+inch: Look at the line above us. All the lantern hooks are empty on the same side.
+& nib to 680,856 1.25
+& inch to 1160,890 1.25
+& ding to 360,870 1.25
+nib: And there's a gold speck moving away down the tracks. Does anybody else see that?
+> cam auto
+ding: Yes. I'd wave, but I don't want it to think this is a scheduled departure.
+> wait 0.8
+
+== platform day | The last train out
+> tour
+> music parade
+> cut 960,555,1.06
+& nib enter 425,850 1.15 left
+> inch at 1040,865
+& ding enter 1550,898 1.63 right
+> hero prop:lantern 970,840 2.05
+& hero on inch 80,-122
+& inch to 430,845 3.6
+& cam 430,620,1.36 3.6
+&+3.70 hero off
+&+3.70 hero to 590,855 .8
+&+3.70 inch nod
+> wait 1.05
+inch: The luggage trolley came through with a long blue ribbon over its handle. Look at the knot.
+& nib to 425,856 1.25
+& inch to 1040,890 1.25
+& ding to 1550,870 1.25
+> cam auto
+nib: That's our lantern cord! It caught on the trolley. The whole row's gone for a ride.
+> second prop:img:train 800,840 1.65
+& cut 960,620,1.07
+& second to 430,838 2.6 roll
+&+0.40 ding to 630,870 2.5
+& sfx roll
+&+2.90 second to 970,785 1.7 roll
+&+2.90 ding tilt -14 0.35
+&+4.55 ding tilt 0 0.45
+&+4.55 ding face second
+> wait 1.65
+> cut 960,595,1.13
+& ding nod
+ding: Excuse me, train! Your passengers don't have tickets. They're also mostly made of paper.
+& nib to 425,856 1.25
+& inch to 1040,890 1.25
+& ding to 1550,870 1.25
+inch: It's a little clockwork train. It rolls all the way to the mail depot, then stops.
+> cam auto
+nib: Then we'll meet it there. We know a shortcut through the folded hills.
+> wait 0.8
+
+== canyon day | A familiar crossing
+> tour
+> music sneaky
+> cut 960,555,1.06
+> nib at 470,865
+& inch enter 1390,874 1.39 right
+& ding enter 960,898 1.63 right
+> hero prop:longticket 970,840 1.32
+& cut 960,605,1.1
+& hero to 955,492 1.1
+& hero tilt 65 1
+& sfx whoosh
+&+1.10 hero to 1490,719 1 fall
+&+2.10 nib face hero
+&+2.10 hero tilt 0 .5
+&+2.75 hero to 490,600 1.75
+&+2.75 cam 950,610,1.23 1.7
+> wait 1.05
+ding: This is the bridge where the little button crossed our enormous ticket. Remember the sandwich seat?
+& nib to 470,856 1.25
+& inch to 1390,890 1.25
+& ding to 960,870 1.25
+> cam auto
+inch: I remember its passenger vanished under mysterious lunch-related circumstances.
+> second prop:lantern 1180,840 2.05
+& cut 970,550,1.05
+& second to 995,367 2.3
+& ding to 830,863 2
+& sfx slide
+&+2.40 cam 990,434,1.44 1.2
+&+3.20 second to 1490,605 1.6
+&+3.20 ding face second
+> wait 1.65
+> cut 960,595,1.13
+& nib nod
+nib: There's one lantern caught on the corner. Hold my hand, Inch. Got it!
+& nib to 470,856 1.25
+& inch to 1390,890 1.25
+& ding to 960,870 1.25
+ding: One light for three travellers. I can already see enough to avoid the pointy bit.
+> cam auto
+inch: The lanterns were spread out along the cord. Let's collect the rest one stop at a time.
+> wait 0.8
+
+== fireflies day | The tiny lights
+> tour
+> music tide
+> cut 960,555,1.06
+& nib enter 540,850 1.15 left
+& inch enter 1510,874 1.39 right
+> ding at 990,865
+> hero prop:lantern 970,840 2.05
+& hero on ding 80,-122
+& ding to 430,845 3.6
+& cam 430,620,1.36 3.6
+&+3.70 hero off
+&+3.70 hero to 590,855 .8
+&+3.70 ding nod
+> wait 1.05
+nib: I can see dozens more down by the water! Wait. Those lights are moving on their own.
+& nib to 540,856 1.25
+& inch to 1510,890 1.25
+& ding to 990,870 1.25
+> cam auto
+inch: Fireflies. See how they blink? Our lantern stays steady, like a little round moon.
+> second prop:paperboat 1180,840 2.05
+& cut 960,605,1.1
+& second to 955,492 1.1
+& second tilt 65 1
+& sfx whoosh
+&+1.10 second to 1490,719 1 fall
+&+2.10 nib face second
+&+2.10 second tilt 0 .5
+&+2.75 second to 490,600 1.75
+&+2.75 cam 950,610,1.23 1.7
+> wait 1.65
+> cut 960,595,1.13
+& ding nod
+ding: Hello, little lights. We'll stay on the path. The pond is your stage tonight.
+& nib to 540,856 1.25
+& inch to 1510,890 1.25
+& ding to 990,870 1.25
+nib: Look at their reflections. One little light looks like two when there's still water underneath.
+> cam auto
+inch: We might be able to use that. I can't carry another whole sky back in my pockets.
+> wait 0.8
+
+== postoffice day | The train has stopped
+> tour
+> music parade
+> cut 960,555,1.06
+& nib enter 1440,850 1.15 right
+> inch at 520,865
+& ding enter 940,898 1.63 left
+> hero prop:img:train 970,840 1.65
+& cut 960,620,1.07
+& hero to 1490,838 2.6 roll
+&+0.40 inch to 1290,870 2.5
+& sfx roll
+&+2.90 hero to 970,785 1.7 roll
+&+2.90 inch tilt 14 0.35
+&+4.55 inch tilt 0 0.45
+&+4.55 inch face hero
+> wait 1.05
+ding: Last stop! Parcels, postcards, and anybody who's secretly a lamp, please get off here.
+& nib to 1440,856 1.25
+& inch to 520,890 1.25
+& ding to 940,870 1.25
+> cam auto
+nib: Here's the cord. Four lanterns left on it. A few paper covers tore on the corners.
+> second prop:lantern 1180,840 2.05
+& cam 940,600,1.44 1.2
+& second to 940,440 1.45
+& ding tilt -9 .6
+&+1.50 second on ding 0,-276
+&+1.50 ding to 1130,862 1.5
+&+1.50 ding tilt 8 1.2
+&+3.10 ding tilt 0 .6
+&+3.10 second off
+&+3.10 second to 970,843 1 fall
+> wait 1.65
+> cut 960,595,1.13
+& inch nod
+inch: We've only got five good lanterns for a plaza that used to have ten.
+& nib to 1440,856 1.25
+& inch to 520,890 1.25
+& ding to 940,870 1.25
+ding: Then half the audience will see me bow and half will think I've dropped a biscuit.
+> cam auto
+nib: We don't need a whole new set of lights. Come on. There's something shiny at the next stop.
+> wait 0.8
+
+== planets day | Borrowing another sky
+> tour
+> music off
+> cut 960,555,1.06
+> nib at 570,865
+& inch enter 1410,874 1.39 right
+& ding enter 980,898 1.63 right
+> hero prop:lantern 970,840 2.05
+& cut 970,550,1.05
+& hero to 995,367 2.3
+& nib to 830,863 2
+& sfx slide
+&+2.40 cam 990,434,1.44 1.2
+&+3.20 hero to 1490,605 1.6
+&+3.20 nib face hero
+> wait 1.05
+inch: The star room uses little mirrors. Turn one towards the lantern and look across the room.
+& nib to 570,856 1.25
+& inch to 1410,890 1.25
+& ding to 980,870 1.25
+> cam auto
+ding: A second lantern! I'll fetch it. Oh. Hello, remarkably handsome bell.
+> second prop:img:mirror 800,840 1.65
+& cut 1220,638,1.58
+& second to 1220,730 .6
+& inch face second
+&+0.70 second tilt -50 .65
+&+1.35 second tilt 55 .6
+&+1.95 second tilt -45 .55
+&+2.50 second tilt 53 .5
+&+3.00 sfx brush
+&+3.00 second tilt 0 .7
+> wait 1.65
+> cut 960,595,1.13
+& nib nod
+nib: That's you in the mirror. The light bounces too. Five lanterns and five reflections.
+& nib to 570,856 1.25
+& inch to 1410,890 1.25
+& ding to 980,870 1.25
+inch: Let's tilt them down a little. We want a warm glow on the floor where the buttons dance.
+> cam auto
+ding: And if I happen to look handsome, we can all agree that's an unfortunate side effect.
+> wait 0.8
+
+== wings day | One more opening night
+> tour
+> music parade
+> cut 960,555,1.06
+& nib enter 1280,850 1.15 right
+> inch at 660,865
+& ding enter 1590,898 1.63 right
+> hero prop:img:mirror 970,840 1.65
+& hero on inch 80,-122
+& inch to 1490,845 3.6
+& cam 1490,620,1.36 3.6
+&+3.70 hero off
+&+3.70 hero to 1330,855 .8
+&+3.70 inch nod
+> wait 1.05
+ding: Welcome to our final show of the tour. Tonight the stars took the train, and some came home by boat.
+& nib to 1280,856 1.25
+& inch to 660,890 1.25
+& ding to 1590,870 1.25
+> cam auto
+> visitor prop:bunnyclip 380,922 1.5
+> hat prop:pomhat 1050,922 1.1
+& visitor nod
+nib: There's our little rabbit clip in the front row. And the hat with the pink pompom!
+> cut 960,595,1.13
+& inch nod
+> cut 960,545,1
+& lamp1 prop:lantern 270,400 1.25
+&+0.25 lamp2 prop:lantern 555,376 1.25
+&+0.5 lamp3 prop:lantern 875,350 1.25
+&+0.75 lamp4 prop:lantern 1225,376 1.25
+&+1 lamp5 prop:lantern 1550,400 1.25
+&+1.2 fx sparkle 1220,495
+inch: Lights up. One real lantern, one reflected lantern. Look at all those bright faces.
+> fx sparkle 950,450
+> sfx ding
+> second prop:lantern 800,840 2.05
+& cut 970,550,1.05
+& second to 995,367 2.3
+& ding to 830,863 2
+& sfx slide
+&+2.40 cam 990,434,1.44 1.2
+&+3.20 second to 430,605 1.6
+&+3.20 ding face second
+> wait 1.65
+& nib to 1280,856 1.25
+& inch to 660,890 1.25
+& ding to 1590,870 1.25
+ding: Friends, lift your buttons, your pencils, your spoons. This last dance belongs to all of you.
+> cam auto
+> seat prop:stub 730,907 1.25
+& seat tilt 14 .65
+nib: Inch, why's there a tiny ticket under your seat?
+& inch nod
+inch: I saved a place for my sandwich this time.
+> cam auto
+ding: Good. Give it a programme. It's missed nine episodes.
+> wait 0.8

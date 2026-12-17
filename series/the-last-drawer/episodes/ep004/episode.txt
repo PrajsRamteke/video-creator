@@ -1,0 +1,331 @@
+title: The Applause Machine
+description: Ding builds a fan that claps for an empty stage. Its funniest discovery happens when the band goes quiet.
+tags: The Last Drawer, talking objects, kids adventure, funny animation
+thumb: Thank you! Thank you! Which one of you loved my entrance?
+thumbtext: WHO CLAPPED?
+delivery: tour
+ending: scene
+
+== wings day | The empty audience
+> tour
+> music off
+> cut 960,555,1.06
+& nib enter 1440,850 1.15 right
+& inch enter 520,874 1.39 left
+> ding at 940,865
+> hero prop:bluefan 970,840 2.05
+& cut 1130,638,1.58
+& hero to 1130,730 .6
+& ding face hero
+&+0.70 hero tilt -50 .65
+&+1.35 hero tilt 55 .6
+&+1.95 hero tilt -45 .55
+&+2.50 hero tilt 53 .5
+&+3.00 sfx clap
+&+3.00 hero tilt 0 .7
+> wait 1.05
+ding (surprised): Thank you! Thank you! Which one of you loved my entrance?
+& nib to 1440,856 1.25
+& inch to 520,890 1.25
+& ding to 940,870 1.25
+> cam auto
+nib: Neither of us was here yet. That's a fairly adventurous review.
+& cut 960,605,1.1
+& hero to 955,492 1.1
+& hero tilt 65 1
+& sfx whoosh
+&+1.10 hero to 430,719 1 fall
+&+2.10 nib face hero
+&+2.10 hero tilt 0 .5
+&+2.75 hero to 1430,600 1.75
+&+2.75 cam 950,610,1.23 1.7
+> wait 1.65
+> cut 960,595,1.13
+& inch nod
+inch: There's your audience, Ding. Two paper fans tied to the same little hinge.
+& nib to 1440,856 1.25
+& inch to 520,890 1.25
+& ding to 940,870 1.25
+ding: They meet in the middle and clap! Oh, I could take these two on tour.
+> cam auto
+nib: Could you ask them to stop while we're talking? My ears are trying to sit down.
+> wait 0.8
+
+== windhill day | Borrowing a breeze
+> tour
+> music drawer
+> cut 960,555,1.06
+> nib at 570,865
+& inch enter 1410,874 1.39 right
+& ding enter 980,898 1.63 right
+> hero prop:bluefan 970,840 2.05
+& cut 970,550,1.05
+& hero to 995,367 2.3
+& nib to 830,863 2
+& sfx slide
+&+2.40 cam 990,434,1.44 1.2
+&+3.20 hero to 1490,605 1.6
+&+3.20 nib face hero
+> wait 1.05
+nib: Point the fans at the windmill. A little breeze should give us a little clap.
+& nib to 570,856 1.25
+& inch to 1410,890 1.25
+& ding to 980,870 1.25
+> cam auto
+ding: Ladies and gentlemen, I shall now balance an invisible pea on my nose.
+& cut 790,638,1.58
+& hero to 790,730 .6
+& ding face hero
+&+0.70 hero tilt -50 .65
+&+1.35 hero tilt 55 .6
+&+1.95 hero tilt -45 .55
+&+2.50 hero tilt 53 .5
+&+3.00 sfx clap
+&+3.00 hero tilt 0 .7
+> wait 1.65
+> cut 960,595,1.13
+& inch nod
+inch: That's a lot of clapping for a pea nobody can verify.
+& nib to 570,856 1.25
+& inch to 1410,890 1.25
+& ding to 980,870 1.25
+ding: Wait. The wind stopped. I haven't finished. My pea is still up there!
+> cam auto
+inch: Does the machine know about the pea, or does it only know about the wind?
+> wait 0.8
+
+== scoops day | A sticky review
+> tour
+> music sneaky
+> cut 960,555,1.06
+& nib enter 1280,850 1.15 right
+> inch at 660,865
+& ding enter 1590,898 1.63 right
+> hero prop:bluefan 970,840 2.05
+& hero on inch 80,-122
+& inch to 1490,845 3.6
+& cam 1490,620,1.36 3.6
+&+3.70 hero off
+&+3.70 hero to 1330,855 .8
+&+3.70 inch nod
+> wait 1.05
+ding: A fine scoop for a fine afternoon. Allow me to demonstrate the first lick.
+& nib to 1280,856 1.25
+& inch to 660,890 1.25
+& ding to 1590,870 1.25
+> cam auto
+nib: It clapped for the scoop before you even opened your mouth.
+> cut 960,595,1.13
+& inch nod
+inch: It clapped for the cone. It clapped for the napkin. It clapped for that empty patch of air.
+> second prop:img:icecream 800,840 1.65
+& cam 1590,600,1.44 1.2
+& second to 1590,440 1.45
+& ding tilt 9 .6
+&+1.50 second on ding 0,-276
+&+1.50 ding to 1400,862 1.5
+&+1.50 ding tilt -8 1.2
+&+3.10 ding tilt 0 .6
+&+3.10 second off
+&+3.10 second to 1560,843 1 fall
+> wait 1.65
+& nib to 1280,856 1.25
+& inch to 660,890 1.25
+& ding to 1590,870 1.25
+ding: Well, the air has been working very hard holding up my pea.
+> cam auto
+nib: Ding. Your ice cream.
+& ding nod
+ding: Oh. It's a milkshake now. Of course the fans like that too.
+> wait 0.8
+
+== horn day | Clap comes back
+> tour
+> music off
+> cut 960,555,1.06
+& nib enter 680,850 1.15 left
+> inch at 1160,865
+& ding enter 360,898 1.63 left
+> hero prop:bluefan 970,840 2.05
+& cut 970,638,1.58
+& hero to 970,730 .6
+& inch face hero
+&+0.70 hero tilt -50 .65
+&+1.35 hero tilt 55 .6
+&+1.95 hero tilt -45 .55
+&+2.50 hero tilt 53 .5
+&+3.00 sfx clap
+&+3.00 hero tilt 0 .7
+> wait 1.05
+inch: Try it in this brass tunnel. One clap. Everybody listen to what comes back.
+> sfx clap
+> wait .45
+> sfx clap
+> wait .8
+& nib to 680,856 1.25
+& inch to 1160,890 1.25
+& ding to 360,870 1.25
+> cam auto
+nib: Two! The second clap is smaller. Like the first one's little sister.
+& hero on nib 80,-122
+& nib to 1490,845 3.6
+& cam 1490,620,1.36 3.6
+&+3.70 hero off
+&+3.70 hero to 1330,855 .8
+&+3.70 nib nod
+> wait 1.65
+> cut 960,595,1.13
+& ding nod
+ding: Hello, little sister! Would you like to hear my pea joke?
+& nib to 680,856 1.25
+& inch to 1160,890 1.25
+& ding to 360,870 1.25
+inch: The tunnel sends our sound back to us. It does that even if the joke is terrible.
+> cam auto
+ding: So far my audience is two fans, some wind and a very polite hole.
+> wait 0.8
+
+== linens day | Under the quilt
+> tour
+> music calm
+> cut 960,555,1.06
+& nib enter 425,850 1.15 left
+& inch enter 1040,874 1.39 right
+> ding at 1550,865
+> hero prop:bluefan 970,840 2.05
+& cut 1360,656,1.62
+& ding to 1242,865 1
+& hero to 1360,735 1
+&+1.15 ding tilt 15 .55
+&+1.15 hero tilt -22 .6
+&+2.55 ding tilt 0 .5
+&+2.55 hero tilt 0 .5
+&+2.55 hero to 1360,845 .9
+> wait 1.05
+ding: Maybe I wanted all that clapping because I'm worried the real audience will sit there quietly.
+& nib to 425,856 1.25
+& inch to 1040,890 1.25
+& ding to 1550,870 1.25
+> cam auto
+nib: Sometimes quiet means we're leaning in. Tell me the pea joke again.
+> cut 960,595,1.13
+& ding nod
+ding: Well. An invisible pea walks into a spoon. The spoon says, who's there?
+> music off
+> wait 1.3
+> second prop:img:scarf 1180,840 1.65
+& cam 425,600,1.44 1.2
+& second to 425,440 1.45
+& nib tilt -9 .6
+&+1.50 second on nib 0,-276
+&+1.50 nib to 615,862 1.5
+&+1.50 nib tilt 8 1.2
+&+3.10 nib tilt 0 .6
+&+3.10 second off
+&+3.10 second to 455,843 1 fall
+> wait 1.65
+& nib to 425,856 1.25
+& inch to 1040,890 1.25
+& ding to 1550,870 1.25
+inch: Go on. I'm right at the edge of my measuring tape.
+> cam auto
+ding: That's it. The pea doesn't answer. It's got a mouthful of soup.
+& nib nod
+nib: Oh! I was still trying to see the pea. Do that pause again.
+> wait 0.8
+
+== gears day | A pedal for the punch line
+> tour
+> music drawer
+> cut 960,555,1.06
+& nib enter 470,850 1.15 left
+> inch at 1390,865
+& ding enter 960,898 1.63 right
+> hero prop:bluefan 970,840 2.05
+& cut 1200,638,1.58
+& hero to 1200,730 .6
+& inch face hero
+&+0.70 hero tilt -50 .65
+&+1.35 hero tilt 55 .6
+&+1.95 hero tilt -45 .55
+&+2.50 hero tilt 53 .5
+&+3.00 sfx clap
+&+3.00 hero tilt 0 .7
+> wait 1.05
+inch: Let's take it off the wind and put the hinge on this button instead.
+& nib to 470,856 1.25
+& inch to 1390,890 1.25
+& ding to 960,870 1.25
+> cam auto
+nib: When your foot presses down, the fans meet. Lift it up and they wait.
+> second prop:floorbutton 1180,840 2.05
+& cut 1150,656,1.62
+& ding to 1268,865 1
+& second to 1150,735 1
+&+1.15 ding tilt -15 .55
+&+1.15 second tilt 22 .6
+&+2.55 ding tilt 0 .5
+&+2.55 second tilt 0 .5
+&+2.55 second to 1150,845 .9
+> wait 1.65
+> cut 960,595,1.13
+& ding nod
+ding: So for once I get to decide when somebody claps for my trouser situation?
+& nib to 470,856 1.25
+& inch to 1390,890 1.25
+& ding to 960,870 1.25
+inch: Yes. Although, to be fair, you aren't wearing trousers.
+> cam auto
+ding: Exactly. It's been quite a situation. Right. Everybody ready for the quiet bit?
+> wait 0.8
+
+== lanterns day | A round of almost applause
+> tour
+> music off
+> cut 960,555,1.06
+> nib at 540,865
+& inch enter 1510,874 1.39 right
+& ding enter 990,898 1.63 right
+> hero prop:bluefan 970,840 2.05
+& hero on nib 80,-122
+& nib to 1490,845 3.6
+& cam 1490,620,1.36 3.6
+&+3.70 hero off
+&+3.70 hero to 1330,855 .8
+&+3.70 nib nod
+> wait 1.05
+ding: An invisible pea walks into a spoon. The spoon says, who's there?
+> wait 1.6
+& nib to 540,856 1.25
+& inch to 1510,890 1.25
+& ding to 990,870 1.25
+> cam auto
+> cut 960,630,1.13
+nib: The whole front row is leaning forward. Inch, your eyebrows are in the next seat.
+> cut 960,595,1.13
+& ding nod
+ding: The pea says nothing. It's got a mouthful of soup.
+> sfx tada
+& ding bounce
+& cut 800,638,1.58
+& hero to 800,730 .6
+& ding face hero
+&+0.70 hero tilt -50 .65
+&+1.35 hero tilt 55 .6
+&+1.95 hero tilt -45 .55
+&+2.50 hero tilt 53 .5
+&+3.00 sfx clap
+&+3.00 hero tilt 0 .7
+> wait 1.65
+& nib to 540,856 1.25
+& inch to 1510,890 1.25
+& ding to 990,870 1.25
+> cut 960,605,1.17
+inch: That laugh came from the audience. Your foot's nowhere near the button!
+> cam auto
+ding: I know. I think I'll save the machine for somebody who really needs encouragement.
+& nib nod
+nib: Like who?
+> cam auto
+ding: My other foot. It's been standing here doing absolutely splendid work.
+> wait 0.8

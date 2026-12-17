@@ -1,0 +1,214 @@
+title: Papa Makes Pancakes
+description: Papa Elephant says he is an expert at pancakes. He flips the first one so high that it never comes down! Ellie has a plan, Bubu asks why, Grandpa tells a tall tale, and the whole family looks in the living room, the garden and the bedroom. Where did the pancake go?
+moral: Everybody makes mistakes, so laugh at your own, and it is always fine to ask for help.
+tags: Elephant Family, kids cartoon, cartoon for kids, pancakes, mystery for kids, funny cartoon, family cartoon, elephant cartoon, moral story for kids, asking for help, preschool, toddler cartoon, 2D animation
+thumb: Watch this. A super high flip
+thumbtext: Where Did It Go?
+pace: fast
+speed: 1.12
+outro: Next time, the family is off to the beach, but the car will not start. Bye bye!
+
+== kitchen day | A super high flip
+> music happy
+> pan prop:img:pan 1150,800 1.6
+> mama at 350
+> papa at 800
+> bubu at 1450
+> ellie at 1700
+papa (joy): Good morning, family! Today I make pancakes. I am an expert at pancakes!
+bubu (happy): Me too! I am an expert at eating them!
+> bubu hop
+ellie (happy): I will watch. Somebody has to be in charge.
+mama (happy): Be gentle with the pan, dear.
+papa (joy): Watch this. A super high flip!
+> cam wide
+> p prop:img:pancakes 1150,740 1.4
+> papa hop
+> sfx slide
+> p to 1150,-400 0.7
+> wait 1
+narrator: Pancakes for everybody. Even for hats.
+> wait 1.5
+> cam auto
+> bubu emote ?
+bubu (surprised): Why is it not coming down?
+papa (think): It will come down any second now. Pancakes always come down.
+> wait 1.2
+> papa emote ?
+papa (surprised): Any second... now?
+> wait 0.8
+narrator: Uh oh. Where did the pancake go?
+ellie (joy): I have a plan! We will look in every room.
+> ellie hop
+mama (love): That sounds like a very good plan. I will keep the pan warm.
+> wait 0.8
+
+== livingroom day | Under the cushions
+> music happy
+> papa at 1400
+> ellie at 450
+> bubu at 800
+ellie (think): A pancake cannot just vanish. It is hiding. We look under the cushions.
+> bubu to 1000 0.6
+> bubu squash
+> sfx pop
+bubu (joy): I found something!
+bubu (joy): A biscuit! It was hiding under the cushion!
+> sfx munch
+ellie (angry): Bubu! That is not a pancake.
+bubu (happy): Why not? It is round too.
+papa (think): An expert looks everywhere. Not under the rug. Not behind the lamp.
+> papa squash
+papa (happy): Not under the sofa. Only a sock.
+bubu (surprised): Why is there a sock under the sofa?
+ellie (happy): Because socks like to go on adventures too.
+> papa emote ?
+papa (happy): Maybe it is up on the ceiling.
+ellie (think): Papa, we cannot see the ceiling from here.
+> papa tilt -15 0.5
+papa (think): True. I would need a very tall ladder.
+narrator: Not in the living room. Where could the pancake be? What do you think?
+
+== house day | Plop
+> music happy
+> papa at 600
+> ellie at 1000
+> bubu at 1350
+> p prop:img:pancakes 600,-250 1.1
+> sfx fall
+> p to 600,560 0.9 fall
+> sfx bonk
+> p on papa
+narrator: Oh my! The pancake came down. Plop! Right on top of Papa's head.
+narrator: Shh. Do not tell Papa.
+papa (surprised): Did anybody feel a breeze?
+papa (think): My head feels warm. And a little buttery.
+ellie (think): Maybe the pancake is in the garden. I have a plan! Check the tree.
+bubu (surprised): Why would a pancake go in a tree?
+ellie (happy): Birds love pancakes. Everybody knows that.
+> grandpa enter 1750
+grandpa (happy): Hello, my dears! What are you all looking for?
+bubu (joy): A pancake! Papa flipped it very high!
+grandpa (happy): When I was a little elephant, I flipped a pancake so high, it landed on the moon.
+papa (surprised): Really, Dad? What happened next?
+grandpa (sleepy): The moon said thank you, and then... zzz.
+> grandpa emote zzz
+ellie (surprised): He is asleep!
+bubu (think): Why is Grandpa asleep?
+ellie (happy): Because his stories make him sleepy.
+> grandpa nod
+narrator: Is the pancake on the moon? What do you think?
+
+== kitchen day | Flip number two
+> music happy
+> pan prop:img:pan 1000,800 1.6
+> mama at 350
+> papa at 700
+> bubu at 1300
+> ellie at 1650
+> p prop:img:pancakes 700,560 1.1
+> p on papa
+mama (happy): Papa, would you like some help with the next one?
+papa (joy): No, thank you. I am an expert at pancakes!
+> papa hop
+> p2 prop:img:pancakes 1000,740 1.4
+> sfx slide
+> p2 to 130,400 0.8
+> sfx bonk
+bubu (surprised): It stuck to the fridge!
+papa (surprised): Hmm. That flip went sideways.
+> papa mood happy
+papa (happy): Number three! Watch this!
+> p3 prop:img:pancakes 1000,740 1.4
+> sfx slide
+> p3 to 1000,100 0.5
+> p3 to 1000,880 0.6 fall
+> sfx womp
+bubu (happy): Splat! A pancake rug!
+ellie (think): I have a plan. Papa, you flip, and I will catch.
+papa (happy): Too late. It is a rug now.
+mama (love): Everybody makes mistakes, Papa. Even experts.
+> mama nod
+papa (happy): Ha ha! You are right. Let us find the first one, together.
+> wait 0.6
+
+== bedroom day | Under the beds
+> music happy
+> papa at 600
+> ellie at 900
+> bubu at 1150
+> p prop:img:pancakes 600,560 1.1
+> p on papa
+ellie (think): Now my plan is to look under the beds.
+bubu (surprised): Why under the beds?
+ellie (happy): Because that is where things hide.
+> papa squash
+papa (think): Nothing under the pink bed.
+> bubu to 1250 0.5
+bubu (think): Papa, why do you smell like breakfast?
+papa (happy): It is the pancakes, Bubu. I am an expert.
+bubu (surprised): I found a sock under this bed too!
+ellie (angry): Bubu, we are looking for a pancake, not socks.
+> grandma enter 1650
+grandma (happy): Is anybody hungry? I have a biscuit in my bag.
+bubu (joy): Me too! Thank you, Grandma!
+> sfx munch
+> grandma to 1620 0.5
+grandma (surprised): Oh! Papa.
+> grandma mood love
+grandma (love): I will not say a word.
+> grandma emote heart
+> grandma nod
+> wait 0.6
+narrator: Where is the pancake? Does Grandma know? What do you think?
+
+== kitchen day | Found it
+> music happy
+> mama at 350
+> papa at 800
+> ellie at 1150
+> bubu at 1400
+> grandma at 1700
+> p prop:img:pancakes 800,560 1.1
+> p on papa
+papa (sad): I looked everywhere. The first pancake is gone forever.
+mama (happy): Papa, would you like some help looking?
+papa (sad): Yes, please. I do not know where else to look.
+mama (love): Bubu, what do you see?
+bubu (joy): Papa has a pancake on his head!
+> papa emote !
+papa (surprised): What? Where?
+> p off
+> p to 800,880 0.4 fall
+> sfx pop
+ellie (joy): On your head, Papa! It was there all the time!
+> papa mood joy
+papa (joy): Ha ha ha! I looked everywhere. And it was on my own head!
+> papa hop
+> fx sparkle papa
+papa (happy): Everybody makes mistakes. It is good to laugh at them.
+
+mama (happy): And it is fine to ask for help. Shall we make the next batch together?
+papa (joy): Yes, please! Thank you, Mama.
+> ellie hop
+ellie (joy): I will stir. That is my plan.
+bubu (happy): Me too! I will taste.
+grandma (happy): And I will clap. A biscuit helps everybody think.
+> grandma hop
+> mama hop
+> sfx slide
+> sfx ding
+mama (joy): Here comes a nice, gentle flip.
+> sfx tada
+> fx confetti
+papa (joy): It came back down! Toot toot!
+ellie (joy): Toot toot!
+bubu (joy): Toot toot!
+narrator: Everybody makes mistakes, and it is fine to ask for help.
+> p4 prop:img:pancakes 1400,560 1.1
+> p4 on bubu
+> bubu hop
+bubu (happy): Me too! Look, I have a pancake hat!
+> wait 1
+narrator: Pancakes for everybody. Even for hats.
+> wait 1.5

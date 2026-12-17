@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="160" viewBox="0 0 200 160" stroke-linejoin="round" stroke-linecap="round"><defs>
+ <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#8bd7e9"/><stop offset="1" stop-color="#e2f2dd"/></linearGradient>
+ <linearGradient id="night" x2="0" y2="1"><stop stop-color="#454469"/><stop offset="1" stop-color="#80759a"/></linearGradient>
+ <linearGradient id="beam" x1="0" x2="1" y2="0"><stop stop-color="#fff3a7" stop-opacity=".29"/><stop offset="1" stop-color="#fff3a7" stop-opacity=".05"/></linearGradient>
+ <pattern id="cloth" width="36" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(4)"><rect width="36" height="36" fill="#fff0ce"/><path d="M0 0h18v36H0Z M0 0h36v18H0Z" fill="#ee8a80" fill-opacity=".68"/><rect width="18" height="18" fill="#d86661" opacity=".6"/></pattern>
+ <pattern id="wall" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M32 35l3 -5l3 5l-3 5Z" fill="#e8b7ad"/></pattern>
+ <clipPath id="light-disc"><circle cx="868" cy="240" r="142"/></clipPath>
+ </defs><ellipse cx="101" cy="139" rx="32" ry="4" fill="#72596023" stroke="none" stroke-width="4"/><ellipse cx="100" cy="133" rx="26" ry="6" fill="#b9875d" stroke="#514353" stroke-width="2.1"/><path d="M90 130Q99 119 96 84h7q-3 37 8 46Z" fill="#d3ab78" stroke="#514353" stroke-width="1.8"/><path d="M77 37Q97 31 119 37L139 84Q99 94 58 84Z" fill="#edaa88" stroke="#514353" stroke-width="2.3"/><path d="M85 38L77 84Q88 86 95 85L98 37Z" fill="#f7c89f" stroke="none" stroke-width="4"/><path d="M64 81q31 6 69 -2" fill="none" stroke="#bc806f" stroke-width="1.6"/></svg>

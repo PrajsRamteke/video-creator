@@ -1,0 +1,203 @@
+title: Grandpa's Treasure Map
+description: An old map falls out of Grandpa's hat, and it has a big red X. Ellie has a plan, Bubu asks why, and Grandpa keeps falling asleep before the important part. Is the treasure gold? A dinosaur bone? One hundred biscuits? The Elephant Family follow the clues from the garden to the park to find out.
+moral: The fun is in doing it together.
+tags: Elephant Family, kids cartoon, cartoon for kids, elephant cartoon, treasure map for kids, treasure hunt, family cartoon, grandpa story, moral story for kids, doing things together, preschool, toddler cartoon, 2D animation
+thumb: A big red X
+pace: fast
+speed: 1.12
+outro: Tomorrow the lights go out and a big shape moves on the wall. Who is it? Bye bye!
+
+== livingroom day | The old map
+> music happy
+> grandpa at 1350
+> ellie at 450
+> bubu at 800
+> map prop:img:map 1350,250 1.6
+> sfx fall
+> map to 1050,880 0.7 fall
+> sfx bonk
+> grandpa emote !
+bubu (surprised): Whoa! Something fell out of Grandpa's hat!
+ellie (surprised): It is a map! And look. A big red X!
+bubu (think): Why is there an X?
+grandpa (happy): Ah. My old treasure map. The X marks the treasure.
+bubu (surprised): Treasure?
+> bubu hop
+ellie (surprised): Real treasure? Like pirates have?
+bubu (think): Why do pirates have treasure?
+grandpa (happy): Hm. Good question, Bubu.
+grandpa (happy): When I was a little elephant, I hid the greatest treasure in the whole world.
+grandpa (happy): It was shiny. It was sweet. And it was...
+> grandpa mood sleepy
+> grandpa emote zzz
+grandpa (sleepy): Zzz...
+bubu (think): Grandpa? Why did he stop?
+ellie (happy): I have a plan! We follow the map and find it ourselves!
+> ellie jump
+bubu (joy): Me too!
+ellie (happy): Grandpa, wake up! You are coming too!
+> grandpa shake
+grandpa (surprised): Treasure? Wonderful! I will bring my hat.
+> sfx ding
+narrator: What is the treasure? Gold? A crown? What do you think?
+> wait 1.5
+
+== house day | The garden clue
+> music sneaky
+> ellie at 400
+> bubu at 700
+> grandpa at 1050
+> map prop:img:map 560,700 1
+ellie (happy): The map says, walk to the biggest tree.
+bubu (think): Why the biggest tree?
+ellie (think): Because the map is old and so is the tree. They are friends.
+bubu (happy): Hello, tree! Do you know where the treasure is?
+> sfx whoosh
+ellie (happy): Bubu, trees do not talk. Look around the roots.
+grandpa (happy): When I was a little elephant, I climbed this tree to see a lion...
+> grandpa emote zzz
+grandpa (sleepy): Zzz...
+> sfx boing
+> bubu to 1300 0.8
+bubu (surprised): I found something under the tree!
+> key prop:img:key 1500,880 1.4
+> sfx ding
+ellie (joy): A key! A shiny golden key!
+bubu (joy): Is it the treasure?
+> bubu hop
+ellie (think): No. A key opens something. The treasure must be inside.
+> grandpa face right
+grandpa (surprised): Hm? Key? Treasure! Off we go!
+narrator: A key! What will it open? Maybe you know!
+> wait 1.5
+
+== park day | Wrong guesses
+> music happy
+> ellie at 650
+> bubu at 1000
+> grandpa at 1450
+> tobi at 330
+tobi (joy): Bubu! Why are you at the park with a map?
+> tobi hop
+bubu (happy): We are looking for treasure. Me too!
+ellie (think): The next clue says, dig where little elephants play.
+> ellie to 700 0.6
+tobi (surprised): It is gold! It must be gold!
+bubu (surprised): Or a dinosaur bone!
+> sfx roll
+ellie (happy): I have a plan. Everybody dig!
+> fx dust 900,880
+> bubu shake
+bubu (sad): I only found sand. It is in my ears.
+tobi (joy): Giggle. I found a shell!
+bubu (happy): Or maybe one hundred biscuits! Me too!
+tobi (surprised): One hundred? That is a lot of biscuits!
+ellie (think): Maybe. But I only see sand.
+ellie (sad): That is not the treasure. My plan only half worked.
+grandpa (happy): When I was a little elephant, I dug a hole so deep, I found...
+> grandpa emote zzz
+grandpa (sleepy): Zzz...
+bubu (think): Why does Grandpa always fall asleep before the good part?
+ellie (think): The map has another clue. Look. It shows our house.
+> sfx ding
+narrator: Not gold and not a bone. Where is the treasure? What do you think?
+> wait 1.5
+
+== house sunset | Papa the expert
+> music sneaky
+> papa at 450
+> ellie at 800
+> bubu at 1050
+> grandpa at 1400
+papa (happy): I am an expert at maps! Give it here.
+> papa nod
+> map prop:img:map 450,640 1.2
+> map spin
+papa (surprised): Hm. It says the treasure is under the sky.
+ellie (think): Papa, you are holding it upside down.
+papa (happy): Ha ha! That is how experts hold them.
+> papa shake
+bubu (think): Why are you laughing, Papa?
+papa (love): Because I love a good mistake. Turn it around, Ellie.
+bubu (think): Why is the sky on the floor?
+papa (happy): Because I am upside down. Ha ha!
+> map spin
+ellie (surprised): The X is inside the house! The kitchen!
+bubu (joy): Biscuits! Me too!
+grandpa (surprised): Biscuits? Did somebody say biscuits?
+> grandpa emote !
+papa (happy): Thank you for turning it, Ellie.
+ellie (happy): You are welcome, Papa. Everybody, follow me!
+> ellie hop
+> wait 1
+narrator: The kitchen! What could be in there?
+> wait 1.5
+
+== kitchen day | The locked tin
+> music sneaky
+> grandma at 500
+> ellie at 850
+> bubu at 1100
+> grandpa at 1450
+> tin prop:img:gift 1150,565 1.2
+grandma (happy): Hello, my darlings. What are you doing with that old map?
+> grandma nod
+ellie (happy): Grandma, the X is in your kitchen!
+bubu (think): Why is there a locked box on the counter?
+grandma (think): That old thing? It was stuck at the back of the cupboard.
+ellie (joy): I have a plan! The key!
+> ellie hop
+> key prop:img:key 850,700 1
+> key to 1150,560 0.8
+> sfx ding
+> tin shake
+> sfx bonk
+> tin hide
+> c1 prop:img:cookie 900,565 1.6
+> c2 prop:img:cookie 1100,565 1.6
+> c3 prop:img:cookie 1300,565 1.6
+> sfx tada
+> fx sparkle 1100,565
+> wait 1
+bubu (surprised): Biscuits! Hundreds of biscuits!
+> bubu jump
+> wait 1
+grandma (surprised): My old biscuits! I baked these for Grandpa years ago.
+grandpa (surprised): And I hid them from myself, so I would not eat them all in one day!
+> grandpa hop
+grandma (happy): Then you forgot where. Oh, Grandpa.
+grandpa (sad): I am sorry, my dear. I fell asleep.
+grandma (love): It is all right. Thank you for the treasure hunt.
+bubu (think): Why did you hide biscuits from yourself, Grandpa?
+grandpa (happy): Because I am a very clever elephant. Sometimes too clever.
+ellie (joy): And now we can all share them!
+grandma (happy): There is a biscuit for everyone.
+> sfx munch
+> wait 1.5
+
+== livingroom sunset | The real treasure
+> music happy
+> grandpa at 1500
+> ellie at 300
+> bubu at 650
+> grandma at 1100
+> sfx munch
+bubu (joy): The biscuits are so sweet!
+grandpa (happy): The true treasure was not the biscuits.
+ellie (think): Then what was the treasure, Grandpa?
+grandpa (happy): Hunting for it together. That was the best part.
+bubu (love): Me too, Grandpa.
+ellie (love): Next time I will bring a bigger bag, Grandpa.
+grandpa (happy): Next time, I will stay awake. Maybe.
+> wait 1
+narrator: The fun is in doing it together.
+> ellie jump
+> bubu hop
+> grandpa hop
+ellie (joy): Toot toot!
+> sfx tada
+> fx confetti
+> grandpa mood sleepy
+> grandpa emote zzz
+grandpa (sleepy): When I was a little elephant... zzz.
+> wait 1

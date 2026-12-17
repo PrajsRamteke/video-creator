@@ -1,0 +1,256 @@
+title: Captain Whiskers Goes Fishing
+description: Captain Whiskers sits down to fish on the ice planet. Then something huge yanks his line and drags him across the ice! Zuzu, Bolt and Mimi grab on and pull. First comes a sock, then a tiny fish, then an old key. But what is the big thing on the hook? And why does it pull the rocket crew from planet to planet?
+moral: Big does not mean scary. Say hello before you run away.
+tags: Zuzu and Bolt, kids cartoon, space cartoon for kids, space whale, fishing story, funny cartoon, cat cartoon, robot cartoon, moral story for kids, friendship, preschool, toddler cartoon, 2D animation
+thumb: A giant space whale
+pace: fast
+speed: 1.15
+outro: Tomorrow Zuzu turns gravity off. Where will lunch float away to? Come back and see! Bye bye!
+
+== iceplanet day | A big yank
+> music happy
+> cam wide
+> whiskers at 700
+> whiskers face right
+> whiskers emote zzz
+> sfx whoosh
+> whiskers to 1500 0.5
+> sfx slide
+> shake
+> whiskers mood scared
+whiskers (scared): Meow! Something has my fishing line! Something very, very big!
+> whiskers to 400 0.6
+> sfx slide
+> shake
+& zuzu enter 900 1 right
+& bolt enter 1250 1 right
+> mimi at 1600,520
+zuzu (surprised): Captain! You are sliding on the ice!
+whiskers (angry): I am not sliding. I am... going for a walk. A fast one.
+> whiskers to 1700 0.5
+> sfx slide
+bolt (scared): Beep. I calculate that you are going to hit a very big icicle.
+> whiskers to 1000 0.5
+> sfx bonk
+zuzu (joy): Zip, zap, zoom! It must be a giant fish! What is on the hook?
+bolt (think): Beep. I calculate it is bigger than the rocket. Or smaller. I am not sure.
+mimi (surprised): Twinkle! Pull!
+narrator: What is on the end of the line? What do you think?
+> wait 0.8
+
+== iceplanet day | Everybody pull
+> music sneaky
+> cam wide
+> whiskers at 1500
+> whiskers face right
+> zuzu at 1150
+> zuzu face right
+> bolt at 800
+> bolt face right
+> mimi at 450,520
+zuzu (joy): One, two, three, pull! Heave!
+> zuzu to 1100 0.5
+> bolt to 750 0.5
+> whiskers shake
+> sfx slide
+bolt (think): Beep. Pulling is hard work. I calculate a ninety percent chance of sore arms.
+> sock prop:img:sock 1700,100 1.6
+> sock to 1700,800 0.8 fall
+> sfx bonk
+> fx dust 1700,880
+zuzu (surprised): Something is coming up! It is... a sock!
+whiskers (angry): A sock? That is not mine. Mine is red, with a tiny star. I lost my red sock last week.
+bolt (think): Beep. It is a very wet sock. I calculate a ninety nine percent chance that it is smelly.
+zuzu (happy): Maybe it is a space sock. From a space foot.
+> sock hide
+> zuzu to 1150 0.4
+> zuzu shake
+> fish prop:img:fish 1700,100 1.5
+> fish to 1700,800 0.8 fall
+> sfx pop
+whiskers (love): A fish! A tiny fish! Dinner!
+> whiskers to 1650 0.7
+> whiskers emote heart
+mimi (sad): Twinkle! Baby!
+whiskers (sad): It has a little face. It has a little family. I will let it go. But I am still hungry.
+mimi (love): Twinkle! Kind!
+whiskers (happy): Even a captain has a soft heart. Only on Tuesdays.
+> fish to 2200,700 0.8
+> sfx splash
+> fx splash 1700,880
+> key prop:img:key 1700,100 1.2
+> key to 1700,800 0.8 fall
+> sfx ding
+zuzu (surprised): And a key! A big golden key! What does this one open?
+whiskers (think): Perhaps a treasure box. Or a snack cupboard.
+bolt (think): Beep. An old rocket. Or a very old door.
+> shake
+whiskers (scared): The line is still pulling! Something big is still on the end!
+narrator: A sock, a fish and a key. But what is pulling the line?
+
+== candyland day | Dragged to candy land
+> music happy
+> cam wide
+> r prop:img:rocket -200,320 2.5
+> sfx whoosh
+> r to 2200,240 1.4 steady
+> whiskers at -300
+> zuzu at -600
+> bolt at -900
+> mimi at -1200,520
+> whiskers face right
+> zuzu face right
+> bolt face right
+> mimi face right
+> whiskers to 1100 0.5 steady
+> zuzu to 800 0.5 steady
+> bolt to 500 0.5 steady
+> sfx slide
+> shake
+whiskers (scared): Candy land! We are flying across the candy!
+zuzu (joy): Look! A lollipop on the ground! Can I have a lick?
+> zuzu to 1300 0.4
+> sfx pop
+> fx dust 1300,880
+bolt (scared): Beep. I calculate a ninety nine percent chance of sticky. Hold on to me!
+> bolt shake
+whiskers (angry): A captain is never scared. I am only... holding on very tight. With both paws.
+zuzu (happy): It is okay to be scared, Captain.
+whiskers (angry): I am not scared. I have a cold tail.
+mimi (surprised): Twinkle! Faster!
+> whiskers to 1700 0.5
+> sfx slide
+> shake
+whiskers (scared): The line is getting tighter! Pull! Pull!
+narrator: The thing is pulling them to another planet! Where will they go next?
+> wait 1
+
+== desert day | Hot sand
+> music sneaky
+> cam wide
+> zuzu at 400
+> bolt at 700
+> whiskers at 1000
+> mimi at 1300,520
+> whiskers face right
+> zuzu face right
+> bolt face right
+> sfx whoosh
+> zuzu to 1300 0.7 steady
+> bolt to 1600 0.7 steady
+> whiskers to 1900 0.7 steady
+> sfx slide
+> shake
+bolt (scared): Beep. Hot sand! And no water. Please, someone find me some oil.
+> bolt shake
+zuzu (surprised): Whiskers! Is it a big monster fish? With a big mouth?
+whiskers (scared): A captain does not believe in monsters. Whatever it is, it is just... maybe... big.
+> whiskers emote ?
+whiskers (think): Perhaps if I do not look at it, it will go away.
+> whiskers face left
+mimi (surprised): Twinkle! Hot!
+bolt (sad): Beep. I calculate that we will be on the next planet in three seconds.
+> sfx whoosh
+narrator: Something big is pulling and pulling! Who could it be?
+
+== glowforest day | The glowing forest
+> music sneaky
+> cam wide
+> whiskers at 1500
+> zuzu at 1150
+> bolt at 800
+> mimi at 450,520
+> whiskers face right
+> zuzu face right
+> bolt face right
+> sfx slide
+> whiskers to 1000 0.6
+> zuzu to 650 0.6
+> bolt to 300 0.6
+> shake
+zuzu (surprised): The glow forest! The mushrooms are so bright. They glow like giant birthday cakes.
+whiskers (scared): I am not scared. I am only checking... what is behind that giant mushroom.
+> whiskers hop
+bolt (scared): Beep. Something is in the sky. Something is big and round.
+> mimi emote !
+mimi (surprised): Twinkle! Look! Up!
+zuzu (surprised): Look! A shadow! A big shadow!
+> sfx whoosh
+> shake
+whiskers (scared): I am running away. I mean, I am running toward the rocket.
+> whiskers hop
+zuzu (think): Wait, Captain. If we run away, we will never know what it is.
+whiskers (think): That is true. But if we stay, we might know it too well.
+bolt (think): Beep. I calculate that Zuzu is right. Again.
+narrator: Should they run? Or say hello?
+> wait 1.2
+
+== moon day | Where the line leads
+> music sneaky
+> cam wide
+> zuzu at 300
+> bolt at 600
+> whiskers at 900
+> mimi at 1150,400
+> whiskers face right
+> zuzu face right
+> bolt face right
+zuzu (happy): The moon. The line goes up into the sky.
+> whiskers to 1000 0.4
+> whiskers shake
+> sfx slide
+whiskers (scared): It is pulling me! Hold my tail!
+> zuzu to 450 0.4
+> bolt to 700 0.4
+> sfx slide
+> shake
+bolt (scared): Beep. Whatever is on the other end, it is bigger than my calculator.
+> w prop:img:whale 1480,560 5
+> sfx whoosh
+> fx sparkle w
+> shake
+whiskers (scared): Meow! A monster! A huge one! A fish with a very, very big mouth!
+bolt (scared): Beep. I calculate that we should all run. Right now.
+> whiskers to 200 0.4
+> sfx slide
+zuzu (surprised): Wait. It is a whale. A space whale!
+mimi (love): Twinkle! Hello!
+narrator: A giant space whale! Is it a monster? Or is it a friend? What do you think?
+
+== iceplanet day | Say hello
+> music happy
+> cam wide
+> w prop:img:whale 1480,600 5
+> sock prop:img:sock 1400,300 1.4
+> zuzu at 300
+> bolt at 600
+> whiskers at 900
+> mimi at 1150,400
+zuzu (joy): Hello, big whale. We are Zuzu and Bolt. Did you want to play with us?
+> w bounce
+> sfx ding
+mimi (joy): Twinkle! Play!
+bolt (think): Beep. I calculate a one hundred percent chance that it only wanted tug of war.
+whiskers (sad): All this time, it only wanted to play? And it was holding something in its mouth.
+> sock to 900,880 1
+> sock on whiskers
+> sfx pop
+zuzu (happy): Look! It is a red sock, with a tiny star!
+whiskers (joy): My lost sock! The whale found it! Thank you, Mister Whale.
+> fx hearts w
+> fx hearts whiskers
+> w bounce
+whiskers (happy): A captain is never scared. But a captain says hello. Next time, I will say hello first.
+> wait 0.6
+bolt (joy): Beep. I calculate that the whale is the biggest friend we have ever made.
+mimi (happy): Twinkle! Friend!
+zuzu (happy): Big does not mean scary. Say hello before you run away.
+> wait 0.8
+> fx confetti
+whiskers (happy): Mister Whale, would you like to play again tomorrow? We can play on the moon.
+> w bounce
+> wait 0.6
+whiskers (sleepy): Now, can I finish my fishing? I did not catch anything. Except a sock.
+> whiskers emote zzz
+narrator: And the whale went tug, tug, tug. And the captain was dragged right out of bed.
+> wait 1

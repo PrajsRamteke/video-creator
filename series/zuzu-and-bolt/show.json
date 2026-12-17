@@ -1,0 +1,20 @@
+{
+  "channel": "Tiny Wiggle TV",
+  "handle": "@TinyWiggleTV",
+  "show": "Zuzu and Bolt",
+  "logo": ["ZUZU", "and Bolt"],
+  "outro": ["BYE BYE!", "See you tomorrow!", "Tiny Wiggle TV"],
+  "theme": { "title": ["#2b2d7a", "#3a3fa3"], "outro": ["#5b2d9a", "#7440bd"], "mound": ["#a9aec0", "#5f6580"] },
+  "blurb": "Zuzu and Bolt is a funny 2D space cartoon for little kids. Zuzu the curious little alien, Bolt the careful robot, sleepy Captain Whiskers and tiny Mimi the star zoom from planet to planet in their rocket, solving silly space mysteries and learning to be good friends.",
+  "fps": 30,
+  "intro": false,
+  "tts": { "model": "KittenML/kitten-tts-nano-0.8-int8", "sample": "Hello! I am Zuzu. Do you want to fly to the moon with me?" },
+  "cast": {
+    "narrator": { "name": "", "color": "#8a6d3b", "voice": "Bella", "pitch": 1.0, "speed": 1.2, "tempo": 1.15 },
+    "zuzu": { "name": "Zuzu", "rig": "alien", "color": "#b388ff", "size": 1.1, "voice": "Luna", "pitch": 1.32, "speed": 1.08 },
+    "bolt": { "name": "Bolt", "rig": "robot", "color": "#ff8c42", "size": 1.0, "voice": "Jasper", "pitch": 1.08, "speed": 1.0 },
+    "whiskers": { "name": "Captain Whiskers", "rig": "cat", "color": "#e9edf5", "tag": "#5b8cff", "size": 1.0, "voice": "Hugo", "pitch": 1.0, "speed": 0.95 },
+    "mimi": { "name": "Mimi", "rig": "twinkle", "color": "#ffe45c", "size": 0.9, "fly": true, "y": 520, "voice": "Kiki", "pitch": 1.55, "speed": 1.1 },
+    "noodle": { "name": "Noodle", "rig": "snake", "color": "#6fd44a", "size": 1.1, "voice": "Kiki", "pitch": 1.22, "speed": 1.08 }
+  }
+}

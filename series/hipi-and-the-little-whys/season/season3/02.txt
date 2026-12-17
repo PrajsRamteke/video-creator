@@ -1,0 +1,72 @@
+The Sideways Thief|kitty
+@cove
+K Hipi. Your bag is walking away.
+H My bag? I left it right there on the sand!
+K It's made it halfway to the sea. Should we wave goodbye?
+H Hey! That's got my drawing of the missing chime in it!
+K Hold on. Look at those little dots behind it.
+H Bags don't have feet.
+K This one seems to have quite a few.
+@beach
+H I only put it down to draw the little red boat on the hook.
+K And you didn't notice it growing legs?
+H I was concentrating on the windows.
+K Something's under that bag. Let's give it some room.
+H It's stopped.
+K So have we. Hmm. Let's turn our backs.
+H Can I peek?
+K On three. One, two...
+H It's off again!
+@cove
+K Time to put my excellent detective nose to work.
+H Does your nose do footprints?
+K My eyes do. See those two deep dents? Yours.
+H And those neat little flowers?
+K Mine. Lovely, aren't they?
+H And the tiny rows of prickles?
+K They start right under the bag. Can you point which way they go?
+H Towards the rock pool. But the front of the bag is facing us.
+@beach
+K I'll try walking that way. Toes facing you. One foot out, other foot in.
+H Sideways! Can you do it with your fingers? Make two little legs.
+K Step, together. Step, together.
+H Look at that. The bag's doing it too!
+K I have a suspect. Eight walking legs. Two more with pincers.
+H A crab? In my nice dry bag?
+K Under it, I think. See that bit of orange?
+@cove
+H Oh. I put my bag on somebody's front door.
+K And now the front door's going for a stroll.
+H I'm sorry, little crab. I didn't see you.
+K Let's wait over here. He might come out if we're quiet.
+H I'll just get my drawing.
+K Hipi, wait!
+H What?
+K Look how he's tucked himself in. I think he's scared.
+@beach
+H When I get scared, I like a place to hide.
+K Me too.
+H You? But you went first into that dark little room at school.
+K Yes. I was looking for a place to hide.
+H Oh! Here's a nice shady rock. He's almost there.
+K One more sideways step...
+H There he goes! Under the ledge.
+K And there's your bag. Absolutely exhausted.
+@cove
+H Listen to the dry sand trickling out.
+K A little scratchy sound. Like his feet.
+H Kitty, could you do that at the welcome concert?
+K Walk sideways under a bag?
+H No! That little shuffle. Before the three notes.
+K I could brush my paws together. Like this.
+H Yes! Mimi could hear the beach before she even steps off the boat.
+@beach
+K Your drawing's come out.
+H Oh no. There's a hole right across the hook!
+K Turn it over. The paper's just folded.
+H Hey, I drew something I didn't even notice. A little round thing beside the boat.
+K A wheel? A doughnut?
+H Rocky's got a workshop full of round things. I'll ask him.
+K Good. And Hipi?
+H Yes?
+K Your bag's stopped walking. You have to carry it now.

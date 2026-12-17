@@ -1,0 +1,20 @@
+{
+  "channel": "Tiny Wiggle TV",
+  "handle": "@TinyWiggleTV",
+  "show": "Noodle the Snake",
+  "logo": ["NOODLE", "the Snake"],
+  "outro": ["BYE BYE!", "See you tomorrow!", "Tiny Wiggle TV"],
+  "blurb": "Noodle the Snake is a gentle, funny 2D cartoon for little kids. Every day Noodle and his friends Pip the frog, Bibi the bird and Momo the turtle go on a new wiggly adventure and learn something kind.",
+  "fps": 30,
+  "intro": false,
+  "tts": { "model": "KittenML/kitten-tts-nano-0.8-int8", "sample": "Hello! I am Noodle the snake. Do you want to play with me?" },
+  "cast": {
+    "narrator": { "name": "", "color": "#8a6d3b", "voice": "Bella", "pitch": 1.0, "speed": 1.2, "tempo": 1.15 },
+    "noodle": { "name": "Noodle", "rig": "snake", "color": "#6fd44a", "size": 1.1, "voice": "Kiki", "pitch": 1.22, "speed": 1.08 },
+    "pip": { "name": "Pip", "rig": "frog", "color": "#35c4bd", "size": 1.0, "voice": "Leo", "pitch": 1.35, "speed": 1.05 },
+    "bibi": { "name": "Bibi", "rig": "bird", "color": "#ffcf33", "size": 1.0, "fly": true, "y": 560, "voice": "Rosie", "pitch": 1.3, "speed": 1.05 },
+    "peep": { "name": "Peep", "rig": "bird", "color": "#ff9ecb", "size": 0.5, "voice": "Kiki", "pitch": 1.5, "speed": 1.1 },
+    "mama": { "name": "Mama Bird", "rig": "bird", "color": "#ff7fa8", "size": 1.2, "fly": true, "y": 520, "voice": "Luna", "pitch": 1.12, "speed": 1.0 },
+    "momo": { "name": "Momo", "rig": "turtle", "color": "#c98a4f", "size": 1.05, "voice": "Bruno", "pitch": 0.9, "speed": 0.8 }
+  }
+}

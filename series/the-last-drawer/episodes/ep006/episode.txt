@@ -1,0 +1,327 @@
+title: The Letter That Came Home
+description: Ding sends a thank-you letter to a stranger. It keeps finding him first.
+tags: The Last Drawer, talking objects, kids adventure, funny animation
+thumb: A letter for me? Somebody knows how much I enjoy a small dramatic opening.
+thumbtext: RETURN TO DING
+delivery: tour
+ending: scene
+
+== postoffice day | Special delivery for the sender
+> tour
+> music drawer
+> cut 960,555,1.06
+& nib enter 570,850 1.15 left
+& inch enter 1410,874 1.39 right
+> ding at 980,865
+> hero prop:envelope 970,840 2.05
+& cut 960,555,1.08
+& sfx whoosh
+& hero to 1040,305 1.3
+& hero tilt 33 1.2
+& ding to 850,850 1.6
+&+1.60 hero to 430,470 1.3
+&+1.60 hero tilt -25 1.3
+&+2.90 hero to 790,730 1.1 fall
+&+4.00 hero tilt 0 .6
+&+4.00 ding face hero
+> wait 1.05
+ding (surprised): A letter for me? Somebody knows how much I enjoy a small dramatic opening.
+& nib to 570,856 1.25
+& inch to 1410,890 1.25
+& ding to 980,870 1.25
+> cam auto
+nib: Hang on. That's your handwriting. You posted that yesterday.
+& hero on inch 80,-122
+& inch to 430,845 3.6
+& cam 430,620,1.36 3.6
+&+3.70 hero off
+&+3.70 hero to 590,855 .8
+&+3.70 inch nod
+> wait 1.65
+> cut 960,595,1.13
+& ding nod
+ding: Then I'd like to congratulate yesterday's me on a very handsome capital letter.
+& nib to 570,856 1.25
+& inch to 1410,890 1.25
+& ding to 980,870 1.25
+inch: Read the front. To the one who held the door when my hands were full.
+> cam auto
+ding: That's all I saw. One kind hand. I wanted the owner to get a proper thank-you.
+> wait 0.8
+
+== thimbles day | The wrong red roof
+> tour
+> music sneaky
+> cut 960,555,1.06
+> nib at 1280,865
+& inch enter 660,874 1.39 left
+& ding enter 1590,898 1.63 right
+> hero prop:envelope 970,840 2.05
+& cut 960,605,1.1
+& hero to 955,492 1.1
+& hero tilt 65 1
+& sfx whoosh
+&+1.10 hero to 430,719 1 fall
+&+2.10 nib face hero
+&+2.10 hero tilt 0 .5
+&+2.75 hero to 1430,600 1.75
+&+2.75 cam 950,610,1.23 1.7
+> wait 1.05
+nib: What else do you remember? A shop? A sign? Anything by the door?
+& nib to 1280,856 1.25
+& inch to 660,890 1.25
+& ding to 1590,870 1.25
+> cam auto
+ding: A red roof. A squeak. The smell of something enormous and sweet.
+> cut 960,595,1.13
+& inch nod
+inch: There's a red roof at the market. Under it, one delighted hat seller.
+> second prop:img:sunhat 800,840 1.65
+& cam 1590,600,1.44 1.2
+& second to 1590,440 1.45
+& ding tilt 9 .6
+&+1.50 second on ding 0,-276
+&+1.50 ding to 1400,862 1.5
+&+1.50 ding tilt -8 1.2
+&+3.10 ding tilt 0 .6
+&+3.10 second off
+&+3.10 second to 1560,843 1 fall
+> wait 1.65
+& nib to 1280,856 1.25
+& inch to 660,890 1.25
+& ding to 1590,870 1.25
+ding: Excuse me, did you hold the door for a bell carrying three towers of teacups?
+> cam auto
+nib: That's a hat stand, Ding. You've just thanked a stick.
+& ding nod
+ding: Good. It's been holding things all morning.
+> wait 0.8
+
+== scoops day | The sweet clue
+> tour
+> music drawer
+> cut 960,555,1.06
+& nib enter 680,850 1.15 left
+> inch at 1160,865
+& ding enter 360,898 1.63 left
+> hero prop:envelope 970,840 2.05
+& hero on inch 80,-122
+& inch to 430,845 3.6
+& cam 430,620,1.36 3.6
+&+3.70 hero off
+&+3.70 hero to 590,855 .8
+&+3.70 inch nod
+> wait 1.05
+inch: Sweet smell, red roof. The waffle stand has both. Does the door squeak?
+& nib to 680,856 1.25
+& inch to 1160,890 1.25
+& ding to 360,870 1.25
+> cam auto
+nib: Waffle stand hasn't got a door. I rather like the way it solves the squeaking problem.
+> second prop:img:icecream 1180,840 1.65
+& cam 680,600,1.44 1.2
+& second to 680,440 1.45
+& nib tilt -9 .6
+&+1.50 second on nib 0,-276
+&+1.50 nib to 870,862 1.5
+&+1.50 nib tilt 8 1.2
+&+3.10 nib tilt 0 .6
+&+3.10 second off
+&+3.10 second to 710,843 1 fall
+> wait 1.65
+> cut 960,595,1.13
+& ding nod
+ding: Wait! I had sprinkles on my shoes that day. Maybe I came THROUGH here.
+& nib to 680,856 1.25
+& inch to 1160,890 1.25
+& ding to 360,870 1.25
+inch: You can't post a letter to through here. It'll just keep coming home.
+> cam auto
+nib: Then let's walk yesterday's walk. This time Ding can carry something a bit lighter.
+> wait 0.8
+
+== snowlift day | Cold crumbs
+> tour
+> music tide
+> cut 960,555,1.06
+& nib enter 425,850 1.15 left
+& inch enter 1040,874 1.39 right
+> ding at 1550,865
+> hero prop:envelope 970,840 2.05
+& cut 970,550,1.05
+& hero to 995,367 2.3
+& ding to 830,863 2
+& sfx slide
+&+2.40 cam 990,434,1.44 1.2
+&+3.20 hero to 430,605 1.6
+&+3.20 ding face hero
+> wait 1.05
+ding: Off the lift, past the snow, left at the pointy lump. My cups rattled like teeth.
+& nib to 425,856 1.25
+& inch to 1040,890 1.25
+& ding to 1550,870 1.25
+> cam auto
+nib: These crumbs are pink. They're bits of felt from the little seat cushions.
+> second prop:img:cookie 1180,840 1.65
+& cut 960,605,1.1
+& second to 955,492 1.1
+& second tilt 65 1
+& sfx whoosh
+&+1.10 second to 1490,719 1 fall
+&+2.10 nib face second
+&+2.10 second tilt 0 .5
+&+2.75 second to 490,600 1.75
+&+2.75 cam 950,610,1.23 1.7
+> wait 1.65
+> cut 960,595,1.13
+& inch nod
+inch: Pink felt stuck to your envelope. That explains the colour. Where did the squeak come from?
+> sfx brush
+> wait .65
+& nib to 425,856 1.25
+& inch to 1040,890 1.25
+& ding to 1550,870 1.25
+ding: There! It's the lift wheel. So the squeak wasn't the door at all.
+> cam auto
+nib: We've been looking for the wrong kind of door. What exactly shut behind you?
+> wait 0.8
+
+== newsboat day | A door without a house
+> tour
+> music off
+> cut 960,555,1.06
+> nib at 470,865
+& inch enter 1390,874 1.39 right
+& ding enter 960,898 1.63 right
+> hero prop:envelope 970,840 2.05
+& cut 960,555,1.08
+& sfx whoosh
+& hero to 1040,305 1.3
+& hero tilt 33 1.2
+& nib to 850,850 1.6
+&+1.60 hero to 1490,470 1.3
+&+1.60 hero tilt -25 1.3
+&+2.90 hero to 660,730 1.1 fall
+&+4.00 hero tilt 0 .6
+&+4.00 nib face hero
+> wait 1.05
+ding: It didn't slam. It flapped like this. And everything tilted a little under my feet.
+& nib to 470,856 1.25
+& inch to 1390,890 1.25
+& ding to 960,870 1.25
+> cam auto
+inch: You're standing on a boat now. Does that feel familiar?
+> second prop:paperboat 1180,840 2.05
+& second on ding 80,-122
+& ding to 1490,845 3.6
+& cam 1490,620,1.36 3.6
+&+3.70 second off
+&+3.70 second to 1330,855 .8
+&+3.70 ding nod
+> wait 1.65
+> cut 960,595,1.13
+& ding nod
+ding: Yes! The boat had a little red awning. The sweet smell was my teacups. I'd filled them with cocoa!
+& nib to 470,856 1.25
+& inch to 1390,890 1.25
+& ding to 960,870 1.25
+nib: Now we've got an address. The red awning boat, by the lagoon.
+> cam auto
+ding: But there were six little buttons on board. Which one gets the letter?
+> wait 0.8
+
+== lagoon day | Six hands
+> tour
+> music drawer
+> cut 960,555,1.06
+& nib enter 540,850 1.15 left
+> inch at 1510,865
+& ding enter 990,898 1.63 right
+> hero prop:floorbutton 970,840 2.05
+& cut 960,620,1.07
+& hero to 430,838 2.6 roll
+&+0.40 inch to 630,870 2.5
+& sfx roll
+&+2.90 hero to 970,785 1.7 roll
+&+2.90 inch tilt -14 0.35
+&+4.55 inch tilt 0 0.45
+&+4.55 inch face hero
+> wait 1.05
+> buttona prop:floorbutton 620,925 1
+> buttonb prop:floorbutton 950,925 1.15
+> buttonc prop:floorbutton 1280,925 1
+& buttona nod
+&+1 buttonb nod
+&+2 buttonc nod
+inch: This button held the flap. That one steadied a cup. The next one made a space on the bench.
+& nib to 540,856 1.25
+& inch to 1510,890 1.25
+& ding to 990,870 1.25
+> cam auto
+ding: I only saw one hand because I was mostly looking at cocoa.
+> second prop:envelope 1180,840 2.05
+& cut 960,605,1.1
+& second to 955,492 1.1
+& second tilt 65 1
+& sfx whoosh
+&+1.10 second to 1490,719 1 fall
+&+2.10 nib face second
+&+2.10 second tilt 0 .5
+&+2.75 second to 490,600 1.75
+&+2.75 cam 950,610,1.23 1.7
+> wait 1.65
+> cut 960,595,1.13
+& nib nod
+nib: They passed the job along. Maybe the letter could travel the same way.
+& nib to 540,856 1.25
+& inch to 1510,890 1.25
+& ding to 990,870 1.25
+ding: To everyone who got a very wobbly bell and three cups of cocoa safely home.
+> cam auto
+inch: Start with the first button. Read a bit, pass it on. That's a pretty good address.
+> wait 0.8
+
+== lanterns day | The reply
+> tour
+> music tide
+> cut 960,555,1.06
+& nib enter 1440,850 1.15 right
+& inch enter 520,874 1.39 left
+> ding at 940,865
+> hero prop:envelope 970,840 2.05
+& hero on ding 80,-122
+& ding to 1490,845 3.6
+& cam 1490,620,1.36 3.6
+&+3.70 hero off
+&+3.70 hero to 1330,855 .8
+&+3.70 ding nod
+> wait 1.05
+ding: Look what's come back. If that's my own handwriting again, I'm moving to a different bell.
+& nib to 1440,856 1.25
+& inch to 520,890 1.25
+& ding to 940,870 1.25
+> cam auto
+nib: Six round marks inside. A little picture of a boat. And one sticky brown circle.
+> cut 960,595,1.13
+& inch nod
+inch: Six button signatures. The circle's the bottom of a teacup.
+& cut 960,555,1.08
+& sfx whoosh
+& hero to 1040,305 1.3
+& hero tilt 33 1.2
+& inch to 850,850 1.6
+&+1.60 hero to 1490,470 1.3
+&+1.60 hero tilt -25 1.3
+&+2.90 hero to 710,730 1.1 fall
+&+4.00 hero tilt 0 .6
+&+4.00 inch face hero
+> wait 1.65
+& nib to 1440,856 1.25
+& inch to 520,890 1.25
+& ding to 940,870 1.25
+ding: An invitation! Tomorrow, cocoa on deck. And this time I'll hold the door.
+> cam auto
+nib: What about the cups?
+& ding nod
+ding: Oh, I've learned my lesson. One tower of cups. Two towers of biscuits.
+> wait 0.8

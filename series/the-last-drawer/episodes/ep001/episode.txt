@@ -1,0 +1,168 @@
+title: The Bell That Went Plop
+description: Ding has one job at the opening of the Button Ball. When his beautiful ring turns into a plop, Nib and Inch follow a very small woolly clue.
+tags: talking objects, kids cartoon, musical mystery, The Last Drawer
+thumb: A duet with my sock
+thumbtext: WHO STOLE MY DING?
+outro: Somewhere in the drawer, a sock is looking for its shoe.
+
+== ballroom day | A very important plop
+> music drawer
+> nib at 520
+> inch at 1430
+> ding at 960
+> wool prop:drawersock 1050,834 1
+> cam 960,650,1.42
+& ding bounce
+> sfx plop
+ding (surprised): Plop?
+nib: Excellent plop. A round one, with a little tail on the end.
+ding: Thank you. Unfortunately, I am a bell.
+inch: The Button Ball starts when you ring. All the buttons are waiting.
+ding: Then allow me to present my second attempt. Kindly stand back from the beautiful sound.
+& ding hop
+> sfx plop
+> wait 0.6
+inch (think): Same tail.
+nib: Where does a ding go when it falls out of a bell?
+> cam 970,646,2.1
+ding: Probably back to bed. I should have warmed it up first.
+
+== cubbies day | The lost sound counter
+> nib at 540
+> inch at 980
+> ding at 1460
+> music sneaky
+> wool prop:drawersock 1545,834 1
+> cam 900,610,1.28
+nib: Lost sound counter! Has anybody handed in a small shiny noise?
+> cam 957,640,1.85
+inch: Let's hear the noises we found this morning. Tell us when you hear yours.
+> sfx roll
+> wait 0.9
+> cam 1400,650,1.92
+ding: That's a marble going down a hill, regretting every decision.
+> sfx boing
+& nib jump
+ding: That's a spring getting out of bed. I wish I got out of bed like that.
+> sfx ding
+> wait 1
+ding (joy): That's me! Where did you find it?
+inch: That was the counter. I pressed the little button to call for help.
+ding: Your furniture sounds more like me than I do.
+> cam 840,650,1.35
+nib: Wait. When you hopped, something pink peeked out from under your rim.
+ding: My blush. It's been a difficult morning.
+
+== spoolhall day | Three sizes of loud
+> inch at 550
+> nib at 1450
+> ding at 1000
+> wool prop:drawersock 1090,834 1
+> music drawer
+inch: A scientist would test three sizes of ring. Tiny, medium and mind your hat.
+> cam 1420,623,1.9
+nib: I haven't got a hat.
+> cam 730,630,1.56
+inch: Good. You're ready for number three.
+> cam 990,680,1.65
+& ding nod
+> sfx plop
+ding (think): Tiny.
+& ding bounce
+> sfx plop
+ding: Medium.
+& ding jump
+& wool to 1100,620 0.55
+&+0.55 wool to 1030,833 0.5 fall
+> sfx plop
+> wait 1.2
+nib (surprised): Did you see that? Your blush jumped all by itself.
+> cam 640,655,1.8
+inch: It has stripes. I've measured plenty of blushes and none of them had stripes.
+ding: How many blushes?
+inch: One. It was mine. I had been measuring a sandwich upside down.
+
+== paperbay day | The quiet test
+> music calm
+> nib at 530
+> ding at 960
+> inch at 1450
+> wool prop:drawersock 1090,834 1
+nib: We keep trying to make you louder. What if we tried being really, really quiet?
+ding: I trained for this. I once stayed quiet through almost an entire sneeze.
+> music off
+> cam 995,740,1.7
+> wait 1
+> sfx brush
+> wait 1.4
+inch: Did you hear that little swish? Every time Ding wiggles, something brushes the metal.
+& ding shake
+> sfx brush
+nib: There it is again. Like a mouse drying a plate.
+> cam 960,665,2.18
+ding (sad): What if I never ring again? They picked me to open the ball.
+> cam 756,630,1.58
+nib: I picked you because you make an entrance feel like somebody was waiting for us.
+inch: You did that even when you went plop.
+ding: I did get a very nice review of my tail.
+
+== cubbies day | A foot under the bell
+> music sneaky
+> ding at 880
+> nib at 490
+> inch at 1400
+> wool prop:drawersock 895,834 1
+> cam 935,701,1.58
+nib: May I take a look underneath? You can say stop.
+ding: Lift on three. One, two, actually I am ready now.
+& ding to 885,585 1.1
+> wool to 1090,853 1.1
+> wait 0.4
+ding (surprised): My bell has grown a foot!
+> cam 1120,710,1.62
+inch: One sock. Pink heel. No foot inside. Exceptionally well behaved.
+nib: That's the sock you wore on your head when the drawer got cold!
+ding: It kept sliding over my eyes. I tucked it under my rim for safekeeping.
+inch: The wool was hugging the metal. The metal couldn't wiggle to make a ring.
+> ding to 860,880 0.8
+> sfx ding
+> wait 1
+ding (joy): There I am! Oh, I missed that fellow.
+
+== ballroom day | The Button Ball
+> nib at 525
+> inch at 1410
+> ding at 950
+> wool prop:drawersock 1320,860 1
+> music off
+nib: Everybody take a button partner. The small holes go in the middle.
+inch: Wait. Can we keep the plop? It's a lovely little drum.
+ding: A duet with my sock? Finally, a musician who understands my feet.
+> sfx ding
+& nib hop
+> wait 0.65
+> sfx plop
+& inch nod
+> wait 0.65
+> sfx ding
+> wait 0.5
+> sfx plop
+> music drawer
+> cam wide
+& b1 prop:floorbutton 230,820 1
+& b2 prop:floorbutton 1610,824 1.15
+&+0.5 b1 to 670,810 3 roll
+&+0.5 b2 to 1130,805 3 roll
+&+4 b1 hop
+&+4.4 b2 hop
+&+5 b1 to 260,810 3 roll
+&+5 b2 to 1640,805 3 roll
+& fx confetti 950,490
+ding: The Button Ball is open! Round ones roll. Square ones do whatever feels comfortable.
+nib: Look at the sock! Pink heel forward, pink heel back. It knows the steps.
+& wool hop
+> cam 1370,667,1.72
+inch: I have measured that dance. It is exactly one foot long.
+> wait 0.65
+ding: Inch. You waited all morning to say that.
+inch (joy): All morning, and three quarters of a minute.

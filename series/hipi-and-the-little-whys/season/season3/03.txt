@@ -1,0 +1,69 @@
+A Wheel With No Middle|rocky
+@shop
+R Stand back, Hipi. I'm about to roll a square.
+H A square?
+R Yes. I've made a cart for the concert. Only I ran out of round.
+H Oh, Rocky. That's a beautiful cart.
+R Thank you. Watch it go!
+H Is that it?
+R That's the first corner. There are three more.
+@yard
+H I came to ask about this circle I drew. Next to the ferry.
+R That's a life ring. The red and white one on the rail.
+H Oh. I thought it was a wheel.
+R I'd love a wheel. Even one with a great big hole in the middle.
+H Why's the cart so heavy?
+R I'm taking my whole drum to the pier. It was this or invite everybody into the shed.
+H Would we fit?
+R Only if I went out.
+@shop
+H Let's try pushing the square wheel over the corner.
+R Get your shoulders ready. Push with us!
+H One, two, three... push!
+R Up it goes!
+H And down with a bump. Oh! The drum just played itself!
+R At this rate we'll get there in time for Mimi's next trip.
+H Why does it take such a big push?
+@yard
+R Keep your eye on the little gold dot in the middle.
+H It's going up. Down. Up. Down.
+R Each time we go over a corner we have to lift the whole cart.
+H Including that enormous drum.
+R Well, I like a big sound.
+H What about your round wooden hoop? We could roll that.
+R It's got no middle to fix it to!
+@shop
+H What if we made it a middle?
+R I'd need a stick that goes right across. Like the line across your drawing.
+H Here's one. And another, across the other way.
+R A cross inside a circle. That's where my dot can go.
+H Right where the sticks meet.
+R I think that's called a hub.
+H Hello, Hub. I hope you like going round.
+@yard
+R Let's try the hoop on its own. Will that gold dot go up and down?
+H Show us with a finger. Follow the dot.
+R Rolling!
+H It stays the same height!
+R All the way across. And no corners to climb over.
+H Can we put it on the cart?
+R You can do the honours. I've been looking at that square for three days.
+@pier
+H Here we are! Already?
+R Smooth as custard.
+H Something's missing.
+R The drum! Oh, it's still there. You frightened me.
+H I mean that lovely bump. It used to play when the cart moved.
+R I spent three days trying to get rid of that bump.
+H I know. Sorry.
+R No, wait. I miss it too.
+@pier
+R That square wheel. I could tap it against the drum.
+H Try two quick ones and a big one.
+R Like this?
+H That's the sound of us getting here!
+R You know what else has got a gold dot in the middle? That flower on the hill.
+H Oh! It's spinning.
+R Poppy made it. Says it can tell you something without a single word.
+H I think I'd like to meet that flower.
+R Take the cart. I'll walk. I want to hear it coming.

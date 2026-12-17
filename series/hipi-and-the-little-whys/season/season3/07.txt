@@ -1,0 +1,74 @@
+The Sea in a Teacup|ricky
+@beach
+T One ocean, slightly used. Yours for a sandwich.
+H Ricky, that's a shell.
+T Put it by your ear.
+H Oh! I can hear waves!
+T See? I've packed the whole bay in there. Mind you don't spill it.
+H Could it have caught a song? From a long time ago?
+T You're still looking for that last note?
+@cove
+H Everything else is ready. Well, nearly. We have sand, a drum, a bark and a pickle.
+T I do hope you're describing the band.
+H I thought the shell might remember what the harbour sounded like when I got here.
+T I found it this morning. Empty, except for the sea.
+H What if we take it inside? Somewhere far from the waves.
+T To my shop! Bring the ocean. I'll bring the sandwich.
+@shop
+H Still there. A little softer.
+T Let's put it on the shelf beside the cups.
+H Hey, your blue cup's about the same size. May I?
+T It's clean. I think.
+H Listen to that!
+T Oh no. The sea's got into my good china.
+H Did you take this cup to the beach?
+T Never. It gets terribly carsick.
+@shop
+H Try making a cup with your hand. Curve it round your ear, like this.
+T Nice and loose. What can you hear?
+H A soft rushing noise. Now take it away.
+T Gone! And I haven't even washed my hands in the sea today.
+H Maybe the sound's already here in the room.
+T In here? It's quiet.
+H There's the little fan. And the wind outside. And your tummy.
+T That last one's private.
+@yard
+H Let's try near the fountain.
+T Oh, much louder!
+H And back in the doorway?
+T Soft again. I think the shell changes the sounds around us.
+H It makes some of them stand out. Like when Ellie sang under the arch.
+T So I can't sell you the ocean.
+H No.
+T Half a sandwich for the cup?
+@shop
+H I was really hoping there'd be an old song in there.
+T What if you could put a new one in?
+H How?
+T Hold the cup near your mouth. Hum a little.
+H Mmm.
+T Hear that funny buzzy bit?
+H Like a tiny boat engine!
+T Exactly. We could be the engine in the concert.
+H Ricky, would you?
+T I'd be delighted. I've always wanted to be a boat.
+@pier
+H That hum. There was something low like that when I arrived.
+T The ferry motor?
+H Maybe. But it got louder after the motor stopped.
+T What else was there?
+H Windows. A crowd. Somebody holding a stripy umbrella.
+T Gina's got one. Orange and green?
+H Yes! With a little duck on top!
+T She brings it out every time a boat comes in.
+@pier
+H I'm going to find her.
+T Wait! You're forgetting your shell.
+H I haven't got a sandwich.
+T Keep it. For when you're somewhere else and you want to think of here.
+H Thanks, Ricky. I'll bring you something tomorrow.
+T Cheese, please.
+H How did you know?
+T I heard a little voice.
+H In the shell?
+T In my tummy.

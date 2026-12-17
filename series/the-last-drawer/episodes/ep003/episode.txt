@@ -1,0 +1,319 @@
+title: One Ticket for Everybody
+description: A roll of tickets gets loose on the way to the lantern show. Inch tries to save every last inch of it.
+tags: The Last Drawer, talking objects, kids adventure, funny animation
+thumb: Tickets, please! Especially the ticket currently leaving without its passengers.
+thumbtext: ONE BIG TICKET
+delivery: tour
+ending: scene
+
+== platform day | The passenger with five seats
+> tour
+> music drawer
+> cut 960,555,1.06
+& nib enter 680,850 1.15 left
+> inch at 1160,865
+& ding enter 360,898 1.63 left
+> hero prop:longticket 970,840 1.32
+& cut 960,620,1.07
+& hero to 430,838 2.6 roll
+&+0.40 inch to 630,870 2.5
+& sfx roll
+&+2.90 hero to 970,785 1.7 roll
+&+2.90 inch tilt -14 0.35
+&+4.55 inch tilt 0 0.45
+&+4.55 inch face hero
+> wait 1.05
+ding (surprised): Tickets, please! Especially the ticket currently leaving without its passengers.
+& nib to 680,856 1.25
+& inch to 1160,890 1.25
+& ding to 360,870 1.25
+> cam auto
+inch: That's mine! I made one ticket with a seat for you, a seat for Nib, and a seat for me.
+& cam 360,600,1.44 1.2
+& hero to 360,440 1.45
+& ding tilt -9 .6
+&+1.50 hero on ding 0,-276
+&+1.50 ding to 550,862 1.5
+&+1.50 ding tilt 8 1.2
+&+3.10 ding tilt 0 .6
+&+3.10 hero off
+&+3.10 hero to 390,843 1 fall
+> wait 1.65
+> cut 960,595,1.13
+& nib nod
+nib: And the two at the end?
+& nib to 680,856 1.25
+& inch to 1160,890 1.25
+& ding to 360,870 1.25
+inch: One for my bag. One for the sandwich in my bag.
+> cam auto
+ding: Lovely. Will the sandwich be getting on here, or does it live farther down the line?
+> wait 0.8
+
+== thimbles day | The door test
+> tour
+> music sneaky
+> cut 960,555,1.06
+> nib at 425,865
+& inch enter 1040,874 1.39 right
+& ding enter 1550,898 1.63 right
+> hero prop:longticket 970,840 1.32
+& hero on nib 80,-122
+& nib to 1490,845 3.6
+& cam 1490,620,1.36 3.6
+&+3.70 hero off
+&+3.70 hero to 1330,855 .8
+&+3.70 nib nod
+> wait 1.05
+nib: If we turn sideways, we can all go through the gate together. Breathe in.
+& nib to 425,856 1.25
+& inch to 1040,890 1.25
+& ding to 1550,870 1.25
+> cam auto
+ding: I'm a bell. This is already my breathed-in shape.
+& cut 850,638,1.58
+& hero to 850,730 .6
+& inch face hero
+&+0.70 hero tilt -50 .65
+&+1.35 hero tilt 55 .6
+&+1.95 hero tilt -45 .55
+&+2.50 hero tilt 53 .5
+&+3.00 sfx brush
+&+3.00 hero tilt 0 .7
+> wait 1.65
+> cut 960,595,1.13
+& inch nod
+inch: Wait. My end is inside. Ding's end is outside. Where's the middle?
+& nib to 425,856 1.25
+& inch to 1040,890 1.25
+& ding to 1550,870 1.25
+nib: Around that thimble. Twice. I think we've accidentally dressed it for a party.
+> cam auto
+ding: Looks good. Could use a hat. Could also use the rest of our afternoon back.
+> wait 0.8
+
+== canyon day | Paper bridge
+> tour
+> music drawer
+> cut 960,555,1.06
+& nib enter 470,850 1.15 left
+& inch enter 1390,874 1.39 right
+> ding at 960,865
+> hero prop:longticket 970,840 1.32
+& cut 960,605,1.1
+& hero to 955,492 1.1
+& hero tilt 65 1
+& sfx whoosh
+&+1.10 hero to 1490,719 1 fall
+&+2.10 ding face hero
+&+2.10 hero tilt 0 .5
+&+2.75 hero to 490,600 1.75
+&+2.75 cam 950,610,1.23 1.7
+> wait 1.05
+inch: Careful! That's a gap between the pages. I can see yesterday down there.
+& nib to 470,856 1.25
+& inch to 1390,890 1.25
+& ding to 960,870 1.25
+> cam auto
+nib: Lay the ticket across. Look, that little button can cross to its seat.
+> second prop:floorbutton 1180,840 2.05
+& cut 960,620,1.07
+& second to 1490,838 2.6 roll
+&+0.40 nib to 1290,870 2.5
+& sfx roll
+&+2.90 second to 970,785 1.7 roll
+&+2.90 nib tilt 14 0.35
+&+4.55 nib tilt 0 0.45
+&+4.55 nib face second
+> wait 1.65
+> cut 960,595,1.13
+& ding nod
+ding: Come along, round fellow. No toll. Unless you happen to be carrying a sandwich.
+& nib to 470,856 1.25
+& inch to 1390,890 1.25
+& ding to 960,870 1.25
+inch: Listen. That tiny crackle under the button sounded like paper starting to tear.
+> cam auto
+nib: Look down the ticket. There are little dots between all the seats. Who put those there?
+> wait 0.8
+
+== postoffice day | A stamp with teeth
+> tour
+> music calm
+> cut 960,555,1.06
+& nib enter 540,850 1.15 left
+> inch at 1510,865
+& ding enter 990,898 1.63 right
+> hero prop:longticket 970,840 1.32
+& cut 1320,656,1.62
+& inch to 1202,865 1
+& hero to 1320,735 1
+&+1.15 inch tilt 15 .55
+&+1.15 hero tilt -22 .6
+&+2.55 inch tilt 0 .5
+&+2.55 hero tilt 0 .5
+&+2.55 hero to 1320,845 .9
+> wait 1.05
+ding: The post office has things with dots. Stamps! Let's ask a stamp.
+& nib to 540,856 1.25
+& inch to 1510,890 1.25
+& ding to 990,870 1.25
+> cam auto
+nib: I think the stamp's waiting for you to go first.
+> cut 960,595,1.13
+& ding nod
+ding: Oh. Good afternoon. Dots. Thoughts?
+> second prop:envelope 1180,840 2.05
+& cut 730,656,1.62
+& nib to 848,865 1
+& second to 730,735 1
+&+1.15 nib tilt -15 .55
+&+1.15 second tilt 22 .6
+&+2.55 nib tilt 0 .5
+&+2.55 second tilt 0 .5
+&+2.55 second to 730,845 .9
+> wait 1.65
+& nib to 540,856 1.25
+& inch to 1510,890 1.25
+& ding to 990,870 1.25
+inch: Look at this corner. A stamp comes away where the holes make the paper thin.
+> cam auto
+nib: I could fold our ticket on those holes and give everybody a piece.
+& inch nod
+inch: But then my beautiful enormous ticket would be five ordinary little tickets.
+> wait 0.8
+
+== leaves day | Inch keeps hold
+> tour
+> music sneaky
+> cut 960,555,1.06
+& nib enter 1440,850 1.15 right
+> inch at 520,865
+& ding enter 940,898 1.63 left
+> hero prop:longticket 970,840 1.32
+& hero on inch 80,-122
+& inch to 1490,845 3.6
+& cam 1490,620,1.36 3.6
+&+3.70 hero off
+&+3.70 hero to 1330,855 .8
+&+3.70 inch nod
+> wait 1.05
+inch: I'll carry the whole thing myself. Nobody has to let go of anything.
+& nib to 1440,856 1.25
+& inch to 520,890 1.25
+& ding to 940,870 1.25
+> cam auto
+nib: Duck under that leaf! Your sandwich seat's up in the branches.
+& cut 960,555,1.08
+& sfx whoosh
+& hero to 1040,305 1.3
+& hero tilt 33 1.2
+& ding to 850,850 1.6
+&+1.60 hero to 1490,470 1.3
+&+1.60 hero tilt -25 1.3
+&+2.90 hero to 1130,730 1.1 fall
+&+4.00 hero tilt 0 .6
+&+4.00 ding face hero
+> wait 1.65
+> cut 960,595,1.13
+& ding nod
+ding: It's the first sandwich I know who's travelled first class.
+& nib to 1440,856 1.25
+& inch to 520,890 1.25
+& ding to 940,870 1.25
+inch: Oh, no. I wanted us to go together. All I've done is make everybody hold my paper.
+> cam auto
+nib: We can hold our own tickets and still sit together. I'll save the seat beside me.
+> wait 0.8
+
+== wings day | Pull on the dots
+> tour
+> music off
+> cut 960,555,1.06
+> nib at 570,865
+& inch enter 1410,874 1.39 right
+& ding enter 980,898 1.63 right
+> hero prop:longticket 970,840 1.32
+& cut 760,638,1.58
+& hero to 760,730 .6
+& nib face hero
+&+0.70 hero tilt -50 .65
+&+1.35 hero tilt 55 .6
+&+1.95 hero tilt -45 .55
+&+2.50 hero tilt 53 .5
+&+3.00 sfx brush
+&+3.00 hero tilt 0 .7
+> wait 1.05
+nib: Thumb on one side. Thumb on the other. Hear that little rip?
+& hero hide
+> sfx brush
+& nib to 570,856 1.25
+& inch to 1410,890 1.25
+& ding to 980,870 1.25
+> cam auto
+inch: One whole seat. It's got a picture of a button on it. Mine had five buttons before.
+> second prop:stub 800,840 2.05
+& cut 960,605,1.1
+& second to 955,492 1.1
+& second tilt 65 1
+& sfx whoosh
+&+1.10 second to 430,719 1 fall
+&+2.10 inch face second
+&+2.10 second tilt 0 .5
+&+2.75 second to 1430,600 1.75
+&+2.75 cam 950,610,1.23 1.7
+> wait 1.65
+> cut 960,595,1.13
+& ding nod
+ding: And mine has one. My sandwich will be relieved. It hates making conversation.
+& nib to 570,856 1.25
+& inch to 1410,890 1.25
+& ding to 980,870 1.25
+nib: Here comes another one. Catch it by the corner, Ding!
+> cam auto
+inch: Keep the last two. Maybe there's somebody outside who thought there wasn't room.
+> wait 0.8
+
+== lanterns day | The smallest ticket holder
+> tour
+> music drawer
+> cut 960,555,1.06
+& nib enter 1280,850 1.15 right
+& inch enter 660,874 1.39 left
+> ding at 1590,865
+> hero prop:stub 970,840 2.05
+& hero on ding 80,-122
+& ding to 430,845 3.6
+& cam 430,620,1.36 3.6
+&+3.70 hero off
+&+3.70 hero to 590,855 .8
+&+3.70 ding nod
+> wait 1.05
+ding: Lantern show, front row! Nib, Inch, one slightly dented bell. That's three.
+& nib to 1280,856 1.25
+& inch to 660,890 1.25
+& ding to 1590,870 1.25
+> cam auto
+nib: Here comes our little button from the bridge. And look, it's brought a friend.
+> cut 960,595,1.13
+& inch nod
+inch: Five seats. Five friends. I got the number right before I knew who they were for.
+> second prop:floorbutton 1180,840 2.05
+& cut 960,620,1.07
+& second to 1490,838 2.6 roll
+&+0.40 inch to 1290,870 2.5
+& sfx roll
+&+2.90 second to 970,785 1.7 roll
+&+2.90 inch tilt 14 0.35
+&+4.55 inch tilt 0 0.45
+&+4.55 inch face second
+> wait 1.65
+& nib to 1280,856 1.25
+& inch to 660,890 1.25
+& ding to 1590,870 1.25
+ding: Pardon me. There's still the delicate matter of where the sandwich will sit.
+> cam auto
+nib: I ate it on the train.
+& ding nod
+ding: Finally. A passenger who knows exactly where to get off.
+> wait 0.8

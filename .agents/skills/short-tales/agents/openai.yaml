@@ -1,0 +1,4 @@
+interface:
+  display_name: "Short Tales"
+  short_description: "Animate branded Hindi and Hinglish human-presenter reels"
+  default_prompt: "Use $short-tales to animate my supplied narration as a TinyWiggleTV Short Tales reel."

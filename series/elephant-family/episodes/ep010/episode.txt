@@ -1,0 +1,189 @@
+title: The Lost Shopping List
+description: Mama gives Papa the shopping list, and a moment later it is gone! Papa, Ellie and Bubu drive to the shop and try to remember what was on it. A bed? Some silk? Bears? Can you spot where the list is hiding? The season finale of The Elephant Family.
+moral: It is okay to say I forgot, and to ask again.
+tags: Elephant Family, kids cartoon, cartoon for kids, shopping cartoon for kids, lost list, funny cartoon, moral story for kids, season finale, family cartoon, preschool, toddler cartoon, 2D animation
+thumb: something on your back
+pace: fast
+speed: 1.12
+outro: The Elephant Family will be back with new stories soon. Toot toot! Bye bye!
+
+== kitchen day | The list
+> music happy
+> mama at 450
+> papa at 1000
+> list prop:img:list 650,700 1.2
+mama (happy): Papa, here is the shopping list. Please do not lose it.
+papa (joy): Do not worry. I am an expert at shopping!
+> list to 1000,700 0.6
+> sfx pop
+> list on papa -85,-70
+> papa hop
+mama (love): Thank you. I am off to water the garden. Back soon!
+> mama exit left
+> papa emote ?
+papa (surprised): Now, where is the list?
+> papa shake
+papa (think): Is it in my pocket? No. Under my hat? No. Behind my ear? No.
+narrator: Do you see it? Shh. Do not tell him!
+> ellie enter 1400
+> bubu enter 1700
+papa (sad): Ellie, Bubu, I have lost the list!
+bubu (surprised): Why?
+papa (think): I do not know why. But I am an expert. I will remember what is on it.
+papa (think): We will not bother Mama. She is busy with the flowers.
+ellie (happy): I have a plan! We say what we remember, and we sort it at the shop.
+> ellie hop
+narrator: What was on the shopping list? What do you think?
+
+== house day | Off to the shop
+> papa at 600
+> ellie at 950
+> bubu at 1250
+> car prop:familycar 1350,905 3
+> papa hide
+> ellie hide
+> bubu hide
+papa (joy): Everybody in the car! I remember the list. It is easy.
+bubu (happy): Me too! I remember biscuits.
+ellie (think): Papa, I do not think biscuits are on the list.
+bubu (sad): Not even one biscuit?
+papa (happy): We will see. I am an expert at biscuits too.
+> sfx whoosh
+> car to 2500,905 2 steady
+
+== road day | Remember, remember
+> papa at 960
+> ellie at 960
+> bubu at 960
+> papa hide
+> ellie hide
+> bubu hide
+> car prop:familycar -500,905 3
+> sfx whoosh
+> car to 960,905 1.5 steady
+ellie (think): Papa, what is the first thing?
+papa (happy): It starts with B, and you sleep on it. A bed!
+bubu (joy): A bed! Can I jump on it?
+ellie (surprised): A bed? On a shopping list?
+papa (happy): And the second thing is white, and you drink it. Silk!
+ellie (think): Hmm. Silk. That does not sound right.
+papa (joy): And the third thing is yummy and green. Bears!
+bubu (surprised): Bears are yummy?
+> shake
+ellie (happy): I have a plan! We sort it by colour. Brown things, white things, green things.
+> car to 2500,905 2 steady
+narrator: Papa is mixing it all up. What do you think was really on the list?
+
+== shop day | Bed, silk and bears
+> music sneaky
+> papa at 500
+> cart prop:img:cart 900,880 2.6
+> bubu at 900,740
+> ellie at 1400
+> list2 prop:img:list 500,700 1.2
+> list2 on papa -85,-70
+papa (joy): First, the bed! Here it is. A nice big bed.
+ellie (think): Papa, it is a very tiny bed. It is for dolls.
+papa (happy): Then it is the right size for the cart!
+> bed prop:img:bed 1700,880 1.5
+> sfx ding
+> papa to 800 1
+> cart to 1200 1
+> bubu to 1200,740 1
+> ellie to 1600 1
+bubu (happy): Papa! I am in the cart! Why am I in the cart?
+papa (happy): Because you are my best helper.
+bubu (think): Papa, there is something on your back!
+papa (think): My back? I do not have time for backs. I am shopping.
+narrator: Do you see it? Shh.
+> list2 shake
+ellie (surprised): Papa, it is right there!
+papa (happy): Ha ha! That is just my wings. Wings help with shopping. Next, silk!
+> silk prop:img:scarf 500,880 1.5
+> sfx sparkle
+papa (love): Oh, so soft and smooth. I am an expert at silk.
+ellie (think): Papa, I think Mama wanted milk. Not silk.
+papa (surprised): Milk? Silk? Oh dear.
+> papa emote ?
+narrator: Silk or milk? What do you think?
+
+== shop day | Sort it by colour
+> music happy
+> papa at 400
+> cart prop:img:cart 850,880 2.6
+> bubu at 850,740
+> ellie at 1350
+> list3 prop:img:list 500,700 1.2
+> list3 on papa -85,-70
+ellie (happy): Now my plan! Brown things first.
+> bread prop:img:bread 1650,880 1.5
+> sfx pop
+ellie (joy): Bread! Bread is brown. And it starts with B.
+papa (surprised): Bread! Not a bed! Mama wanted bread!
+> papa hop
+bubu (joy): Me too! Can the bread have a bed?
+ellie (happy): White things next!
+> milk prop:img:milk 1100,880 1.5
+> sfx pop
+ellie (joy): Milk! Not silk!
+papa (joy): I knew that. I am an expert.
+bubu (think): Papa, there is still something on your back.
+papa (happy): Yes, it is a very good back.
+narrator: Papa still has not seen it. What was the last thing on the list?
+ellie (think): Green things. Green and yummy.
+papa (joy): Bears!
+> teddy prop:img:teddy 1800,880 1.5
+> sfx boing
+bubu (love): My teddy! A friend for my teddy!
+papa (happy): Pears, bears. Let us take him too. A bear is a good surprise.
+> bubu hop
+ellie (happy): Time to go home. We got bread, milk, a bed, some silk and a bear!
+bubu (joy): Me too! I got a ride in the cart!
+
+== kitchen day | The surprise
+> music happy
+> mama at 450
+> papa at 1000
+> ellie at 1350
+> bubu at 1650
+> bag1 prop:img:bread 650,565 1.2
+> bag2 prop:img:milk 780,565 1.2
+> bag4 prop:img:bed 1200,565 1.2
+> bag5 prop:img:scarf 1320,565 1.2
+> bag3 prop:img:teddy 1440,565 1.2
+> list4 prop:img:list 1000,700 1.2
+> list4 on papa -85,-70
+mama (surprised): Welcome back! Did you get everything?
+papa (sad): Mama, I am sorry. I forgot the list. I forgot what was on it.
+mama (love): Oh, Papa. It is okay to say I forgot. Just ask again.
+mama (happy): Now turn around. Slowly.
+> papa face left
+> sfx pop
+> list4 off
+> list4 to 500,600 0.5
+papa (surprised): It was on my back the whole time!
+ellie (joy): We told you!
+bubu (joy): Why did nobody tell Papa?
+mama (happy): It said bread, milk and pears. You got bread and milk. Very good!
+> papa hop
+papa (joy): And the third one was a bear!
+mama (love): Pears, Papa. They are fruit. A bed, a scarf and a bear are a surprise. We will get pears tomorrow.
+ellie (happy): I have a plan! A silly supper. Bread, milk and a teddy guest.
+> bag3 hop
+bubu (joy): The bear can sit at the table. And the bread can sleep in the little bed.
+> bag4 hop
+mama (love): And the silk is a napkin, so nobody gets crumbs on their chin.
+> sfx munch
+papa (joy): Night night, bread. Yum, yum.
+papa (love): Thank you, everybody. And next time I will ask first.
+narrator: It is okay to say I forgot and to ask again.
+> fx hearts papa
+> wait 0.5
+mama (joy): Everybody, toot toot!
+> mama hop
+> papa hop
+> ellie hop
+> bubu hop
+> sfx tada
+> fx confetti
+> wait 2

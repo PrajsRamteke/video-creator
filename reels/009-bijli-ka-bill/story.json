@@ -1,0 +1,83 @@
+{
+  "lines": [
+    {
+      "who": "dad",
+      "text": "Ghar mein itna bijli ka bill kyun aa raha hai?",
+      "spoken": "घर में इतना बिजली का बिल क्यों आ रहा है?",
+      "pause": 0.29,
+      "speed": 1.23,
+      "pitch": [
+        152,
+        169,
+        171,
+        215,
+        229,
+        208,
+        187,
+        171,
+        201,
+        207,
+        174,
+        169,
+        143
+      ]
+    },
+    {
+      "who": "son",
+      "text": "Papa, main toh light band karke padhta hoon.",
+      "spoken": "पापा, मैं तो लाइट बंद करके पढ़्ता हूँ।",
+      "pause": 0.2,
+      "speed": 1.19,
+      "pitch": [
+        208,
+        206,
+        171,
+        206,
+        224,
+        238,
+        204,
+        182,
+        173,
+        221,
+        187,
+        166
+      ]
+    },
+    {
+      "who": "dad",
+      "text": "Andhere mein kaise padhta hai?",
+      "spoken": "अंधेरे में कैसे पढ़्ता है?",
+      "pause": 0.21,
+      "speed": 1.21,
+      "pitch": [
+        175,
+        184,
+        210,
+        221,
+        207,
+        182,
+        165,
+        152,
+        182,
+        167
+      ]
+    },
+    {
+      "who": "son",
+      "text": "Padhta hi nahi hoon.",
+      "spoken": "पढ़्ता ही नहीं हूँ।",
+      "pause": 0.447,
+      "speed": 1.18,
+      "pitch": [
+        192,
+        211,
+        228,
+        235,
+        196,
+        165,
+        142
+      ]
+    }
+  ],
+  "tail": 1.68
+}

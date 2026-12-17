@@ -1,0 +1,195 @@
+title: Mama's Birthday Surprise
+description: It is Mama's birthday and Papa, Ellie and Bubu are baking a secret cake. But the flour goes poof, the cake goes wobble, and Bubu keeps nearly telling. Can they keep the secret until teatime? Grandma helps, and Mama has a surprise of her own.
+moral: A present made with love is the best present.
+tags: elephant family, kids cartoon, cartoon for kids, birthday surprise, birthday cake for kids, family cartoon, funny cartoon, moral story for kids, secrets, preschool, toddler cartoon, 2D animation
+thumb: We made you a cake! It wobbles
+thumbtext: Secret Cake!
+pace: fast
+speed: 1.12
+outro: Tick, tick, tick. What is making that noise under Bubu's bed? Come back to find out! Bye bye!
+
+== kitchen day | A secret in the kitchen
+> music sneaky
+> papa at 500
+> ellie at 900
+> bubu at 1300
+> papa face right
+papa (happy): Shh. Mama is in the garden. Quiet as mice.
+ellie (think): I have a plan! Papa mixes. I read the recipe. Bubu helps.
+bubu (happy): Me too! Why are we whispering?
+ellie (happy): Because it is a secret, Bubu. A very big secret.
+bubu (happy): Why is it secret?
+ellie (think): Because it is a surprise. Shh!
+papa (joy): Do not worry. I am an expert at cakes!
+> papa hop
+> sfx pop
+> fx dust 500,800
+narrator: Poof! The flour bag went poof!
+> mama enter 1800 1 left
+mama (happy): Good morning, everybody. Why is Papa all white?
+papa (surprised): Snow! It is... indoor snow!
+> bubu emote !
+bubu (surprised): Mama, we are not making a... biscuit!
+mama (happy): Oh. Good. I will not look at any biscuits.
+> mama face left
+> mama exit right
+> wait 0.5
+ellie (surprised): Phew. That was close.
+papa (happy): I did not even feel the flour. Achoo!
+> fx dust 500,800
+bubu (happy): Papa is a sneezing snowman!
+ellie (think): Quick, Papa. Wipe your face before Mama comes back.
+narrator: Will they keep the secret until teatime? What do you think?
+
+== livingroom day | Balloons
+> music happy
+> ellie at 600
+> bubu at 1000
+> b1 prop:img:balloon 900,600 1.5
+> g1 prop:img:gift 1500,880 1.2
+ellie (happy): Blow, Bubu. Big breath!
+> b1 size 1.5 0.8
+> sfx pop
+bubu (surprised): It went pop! Why did it pop?
+ellie (happy): Because you blew too much. Try a smaller breath.
+> sfx pop
+> mama enter 1800 1 left
+mama (surprised): What is all that noise?
+> ellie emote !
+ellie (scared): It is a... exercise class!
+> bubu tilt 20 0.4
+bubu (happy): Mama, I love you. Happy birth...
+> ellie jump
+ellie (angry): Bubu!
+bubu (surprised): ...birthday... bag! A bag is a nice thing!
+mama (love): Hmm. I did not hear anything. I am looking at the ceiling.
+> mama face left
+> mama exit right
+> g1 shake
+ellie (think): That was two times, Bubu.
+bubu (sad): Sorry, Ellie. My mouth ran away.
+ellie (love): It is okay. Try to keep it in. Like a biscuit in your pocket.
+narrator: Poor Bubu. Did you hear what he nearly said?
+
+== kitchen day | The wobbly cake
+> music sneaky
+> cake prop:img:birthdaycake 1000,565 2
+> papa at 500
+> ellie at 800
+> bubu at 1400
+> cake hide
+papa (joy): Now! Behold my cake!
+> cake show
+> cake shake
+> sfx boing
+> shake
+papa (surprised): It is growing!
+> cake size 3 0.8
+> cake tilt 20 0.6
+ellie (surprised): It is leaning like a tower!
+bubu (happy): Wobble wobble wobble!
+> sfx womp
+papa (sad): It is a little bit wobbly. And the candles melted into a puddle.
+> cake tilt -20 0.4
+bubu (surprised): Now it leans the other way!
+papa (think): Maybe it just needs a tiny poke.
+> papa to 700 0.5
+> sfx bonk
+> cake shake
+papa (surprised): Oh no. The top fell off!
+ellie (think): It is not so bad. It looks like a hat.
+bubu (joy): A cake hat! Me too!
+ellie (think): I have a plan! We will go to the shop for new candles.
+bubu (joy): And biscuits! Me too!
+papa (happy): Quick! Before teatime!
+> papa exit left
+> ellie exit left
+> bubu exit left
+narrator: Off they dash! Can you run as fast as an elephant?
+
+== shop day | The candle dash
+> music happy
+> papa at 400
+> ellie at 700
+> bubu at 1000
+> c1 prop:img:candle 1550,880 1.5
+ellie (happy): Candles! I see candles!
+> ellie to 1250 0.8
+> sfx ding
+papa (think): Do we need a new cake as well?
+bubu (think): Why is the old cake wobbly?
+papa (sad): Because I put in too much of everything.
+ellie (happy): Then we keep it, and we make it pretty. That is my plan.
+> mama enter 1800 1 left
+mama (surprised): Oh, hello! I am buying milk.
+> bubu emote !
+bubu (scared): Mama, we are not making a... potato!
+papa (scared): Bubu!
+mama (love): A potato? I love potatoes. I will look at the milk. Very slowly.
+> mama exit right
+> sfx tada
+ellie (joy): Mama is very bad at seeing us.
+papa (happy): Or very good at pretending.
+bubu (surprised): Three times! I did it three times!
+ellie (happy): But you did not say the secret. That is a good job.
+narrator: Hmm. Does Mama know the secret?
+
+== house day | Grandma helps
+> music happy
+> grandma enter 1500
+> papa at 400
+> ellie at 800
+> bubu at 1100
+grandma (happy): I heard there is a wobbly cake. I have a biscuit in my bag for every problem.
+> grandma hop
+bubu (joy): Biscuit! Me too!
+> sfx munch
+grandma (happy): Now, the cake. A little icing here, and a little bit more there.
+> sfx sparkle
+papa (joy): Grandma, you are an expert at cakes!
+grandma (love): No, dear. I am an expert at helping.
+ellie (happy): Thank you, Grandma!
+> fx hearts grandma
+grandma (think): Papa, hold the cake. Ellie, hold the candles. Bubu, hold your trunk.
+bubu (happy): I am holding it!
+ellie (happy): Grandma, does Mama like chocolate or vanilla?
+grandma (love): Mama likes anything that her family makes. She told me so when she was little.
+papa (happy): That is a good secret. I will not tell.
+> bubu emote !
+bubu (surprised): Mama is coming home! I can hear her feet!
+> sfx whoosh
+papa (scared): Run to the living room!
+narrator: It is almost teatime. Is the cake ready?
+
+== livingroom sunset | Surprise
+> music happy
+> party prop:img:party 1620,880 1.3
+> b1 prop:img:balloon 120,880 1.5
+> papa at 330
+> ellie at 620
+> bubu at 900
+> grandma at 1400
+> mama enter 1800 1 left
+papa (joy): Surprise! Happy birthday, Mama!
+> fx confetti
+> sfx tada
+> cake prop:img:birthdaycake 1150,880 2
+> cake tilt 15 0.4
+mama (joy): Oh my! What a lovely surprise!
+bubu (happy): We made you a cake! It wobbles!
+mama (love): I knew all along. Papa had flour on his ears.
+papa (surprised): I did not feel a thing!
+mama (love): And I love this wobbly cake best. You made it with love.
+ellie (happy): Even with the melted candles?
+mama (happy): Especially the candles.
+> fx hearts mama
+narrator: A present made with love is the best present.
+> papa hop
+> ellie hop
+> bubu hop
+papa (joy): Toot toot!
+> sfx tada
+bubu (happy): Can I have the biggest slice?
+mama (happy): Only if you tell me what you nearly said about the biscuit.
+bubu (happy): It was a very secret biscuit!
+> wait 1

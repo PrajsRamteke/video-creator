@@ -1,0 +1,185 @@
+title: Bubu's Wobbly Tooth
+description: Bubu bites a biscuit and his tooth starts to wobble! Papa has a string and a door. Ellie has a crunchy apple. Grandpa has a tall tale, Tobi says jump, and Miss Tilly says wait. When will the wobbly tooth fall out? And will it hurt? Join the elephant family to find out.
+moral: Some things happen when they are ready, and it is okay to feel a little scared of something new.
+tags: Elephant Family, kids cartoon, cartoon for kids, wobbly tooth, loose tooth for kids, first tooth, family cartoon, funny cartoon, moral story for kids, being brave, patience, preschool, toddler cartoon, 2D animation
+thumb: A tooth is like a flower
+thumbtext: Wobbly Tooth!
+pace: fast
+speed: 1.12
+outro: Something is wiggling in Ellie's backpack. What is it? Come back tomorrow! Bye bye!
+
+== kitchen day | Crunch!
+> music happy
+> bubu at 600
+> ellie at 950
+> mama at 1250
+> papa at 1600
+> bis prop:img:cookie 600,880 1
+> bis on bubu
+> sfx munch
+> bis hide
+> bubu hop
+bubu (surprised): Ow! Wait! My tooth is moving!
+> bubu emote !
+ellie (surprised): Your tooth? Show me!
+bubu (scared): Look. It goes wiggle, wiggle.
+> bubu shake
+ellie (think): Does it hurt?
+bubu (sad): No. But what if it hurts when it comes out?
+mama (love): Oh Bubu. That is a wobbly tooth. Your very first one.
+bubu (think): Why is it wobbly?
+mama (happy): Because a big new tooth is coming to take its place.
+bubu (joy): A big new tooth? I want one now!
+papa (joy): I am an expert at teeth! Leave it to me!
+> papa hop
+> mama emote idea
+mama (think): Hmm. I think we should be careful.
+narrator: Wobble, wobble! When will the wobbly tooth fall out? What do you think?
+
+== livingroom day | Papa has a plan
+> bubu at 800
+> papa at 450
+> ellie at 1150
+> door prop:img:door 1600,880 2.5
+papa (joy): Step one. A string on the tooth. Step two. The string on the door handle.
+bubu (scared): Will it hurt?
+papa (happy): Not one bit. I am an expert. Now stand back.
+> papa tilt -25 0.5
+> sfx whoosh
+> door shake
+> sfx bonk
+> shake
+> papa tilt 70 0.3
+> fx dust papa
+papa (surprised): Whoa! The door handle came off in my hand!
+> papa tilt 0 0.5
+ellie (happy): Papa, the door won. And the tooth is still wobbly.
+papa (sad): Sorry, Bubu. The door was not an expert.
+bubu (happy): That is okay, Papa. Thank you for trying.
+ellie (joy): I have a plan! A crunchy apple! Crunch makes teeth fall out.
+> a1 prop:img:apple 980,880 1.2
+> sfx munch
+> a1 hide
+> bubu mood think
+bubu (think): Crunch, crunch. It wiggles more. But it is still here.
+ellie (happy): My plan only half worked. Let me try a carrot!
+> sfx munch
+bubu (happy): Crunch, crunch, crunch. Still wiggly, Ellie.
+ellie (sad): Oh. Sorry, Bubu. I will think of a new plan.
+narrator: Papa tried a door. Ellie tried an apple. Will the tooth fall out now?
+
+== house day | Grandpa's tusk
+> bubu at 1100
+> grandpa at 1550
+bubu (sad): Grandpa, my tooth is wobbly. It will not come out.
+grandpa (happy): When I was a little elephant, I had a wobbly tusk.
+grandpa (surprised): It was so wobbly that I sneezed, and it flew to the moon!
+bubu (surprised): To the moon?
+grandpa (happy): A cow had to bring it back. She said, moo. Is this yours?
+> bubu hop
+bubu (joy): Ha ha! Was it hard to wait?
+bubu (think): Did it hurt, Grandpa?
+grandpa (happy): Hurt? Not a bit. I only remember the cow. It took a very long... zzz.
+> grandpa emote zzz
+> grandpa mood sleepy
+> wait 0.8
+bubu (happy): Grandpa? Grandpa!
+> grandpa mood surprised
+grandpa (surprised): Hm? Oh yes. The moon. Good night.
+> bubu nod
+
+== park day | Tobi says jump
+> bubu at 800
+> tobi at 1150
+tobi (joy): Bubu! You have a wobbly tooth! Cool!
+bubu (happy): Yes! How do I make it fall out?
+tobi (joy): Jump! Jump, jump, jump! Everything falls off when you jump.
+> bubu jump
+> sfx boing
+> tobi hop
+tobi (joy): Higher!
+> bubu jump
+> bubu spin
+bubu (surprised): Whoa. I am dizzy. The tooth is still here.
+tobi (happy): Oh. Maybe tomorrow.
+tobi (think): I do not have teeth like you. I only have a big long tongue.
+bubu (joy): Ha ha! Me too!
+tobi (happy): No, you do not.
+narrator: Jumping did not work either! What will Bubu try next?
+
+== school day | Miss Tilly says wait
+> bubu at 700
+> tilly at 1250
+bubu (sad): Miss Tilly, I tried a string, an apple and jumping. Nothing worked.
+tilly (happy): Oh Bubu... that is a lot of trying.
+tilly (think): A tooth is like a flower... It opens... when it is ready.
+bubu (think): So I just wait?
+tilly (happy): Yes... you wait. And it will come out... all by itself.
+bubu (scared): But what if it hurts?
+tilly (love): Then Mama is... right there for you. But I do not think... it will hurt.
+bubu (sad): I am a little scared.
+tilly (love): That is okay... Feeling scared of something new... is a very normal thing.
+> bubu mood happy
+bubu (happy): Okay. I will wait. Just a little.
+> sfx ding
+
+== kitchen sunset | Silly Papa
+> music happy
+> bubu at 700
+> mama at 1100
+> papa at 1500
+> ellie at 950
+mama (happy): Dinner time. Papa, please can you carry the pot?
+papa (joy): I am an expert at pots! Watch this!
+> pot prop:img:pot 1500,880 1
+> pot on papa
+> papa to 1300 0.8
+> papa mood surprised
+papa (surprised): Hey! I cannot see. The pot is stuck on my head!
+> sfx bonk
+> papa to 1500 0.5
+> shake
+> bubu hop
+bubu (joy): Ha ha ha! Papa has a pot hat!
+ellie (joy): Ha ha! Bong! He hit the fridge!
+> bubu bounce
+bubu (joy): Ha ha ha ha ha!
+> sfx pop
+> t1 prop:img:tooth 600,500 1.3
+> t1 to 520,300 0.5
+> fx sparkle 560,500
+> t1 to 520,880 0.7 fall
+> bubu emote !
+bubu (surprised): Oh! My tooth! It popped out!
+ellie (joy): Look at the gap!
+mama (surprised): Bubu, it fell out all by itself!
+bubu (surprised): It did not hurt at all! Not even a little!
+> pot off
+> papa mood happy
+papa (joy): I knew it. I am an expert at pots. And at making people laugh.
+> sfx tada
+mama (joy): Bubu was laughing, and the tooth was ready. Toot toot!
+> bubu hop
+> ellie hop
+bubu (joy): Toot toot! Me too!
+narrator: It fell out when Bubu was not even trying. Did you guess?
+
+== bedroom night | Good night, tooth
+> music calm
+> bubu at 1150
+> mama at 800
+> tooth prop:img:tooth 1050,700 0.8
+> bubu mood sleepy
+bubu (sleepy): Mama, is my tooth okay under the pillow?
+mama (love): It is perfect. Tomorrow, a little surprise.
+bubu (happy): I was a bit scared today.
+mama (love): That is okay. You were scared, and you were brave anyway. Some things happen when they are ready.
+bubu (sleepy): Will my new tooth come soon?
+mama (happy): Soon. When it is ready. Some things just take a little time.
+bubu (sleepy): Good night, tooth.
+> fx hearts mama
+> papa at 1500
+> papa hide
+papa (sleepy): Good night, everybody! I am an expert at sleeping!
+> bubu emote zzz
+> wait 2

@@ -1,0 +1,9 @@
+{
+  "name": "snake3d",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "puppeteer-core": "^24.43.1",
+    "three": "^0.183.2"
+  }
+}

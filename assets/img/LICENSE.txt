@@ -1,0 +1,2 @@
+Pictures in this folder are from Noto Emoji by Google (https://github.com/googlefonts/noto-emoji, folder 2D/svg).
+Per that repository's README the image resources are under the Apache License 2.0 (its fonts are under the SIL Open Font License 1.1). Both allow commercial use.

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reel reactions</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff7e8;color:#1c2634;font:16px/1.38 system-ui,sans-serif}main{max-width:990px;margin:4vh auto;padding:0 20px}
+header{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap}h1{letter-spacing:-.055em;font-size:clamp(34px,5vw,54px);margin:0}a{color:#006052;font-weight:650}section{display:grid;grid-template-columns:minmax(210px,1fr) 2.5fr;gap:24px;align-items:start}aside{background:#163c3a;color:#fff9e9;padding:16px;border-radius:20px}video{width:100%;border-radius:12px}aside a{color:#ffe2a5}article{border-top:1px solid #cfbe9f;padding:13px 0}h2{font-size:18px;margin:0 0 5px}p{margin:5px 0 14px}audio{width:100%;height:37px}article a{float:right;font-size:14px}small{color:#525967;display:block;margin-bottom:7px}@media(max-width:640px){section{display:flex;flex-direction:column-reverse}aside{width:100%}video{max-height:50vh}section>div{width:100%}}
+</style>
+<main><header><h1>Reel reactions</h1><a href="laughs/">Browse files ↗</a></header>
+<p>One video and six sounds. Start with low volume for the two full reactions.</p>
+<section><aside><video controls playsinline preload="metadata" src="laughs/laughing-boy-01.mp4#t=0.4"></video>
+<h2>Laughing Boy 01</h2><p>Outdoor giggles · 5.37 s</p><a href="laughs/laughing-boy-01.mp4" download>Save video ↓</a></aside>
+<div id="tracks"></div></section></main>
+<script>
+const clips=[
+['laughing-boy-01','Laughing Boy 01','Outdoor giggles with a second burst','5.39'],
+['laughing-boy-02','Laughing Boy 02','Fast, high laugh with a musical cue · Audio only','2.59'],
+['laughing-table-03-short','Table laugh · Short','Straight into the laugh, then a thump','2.05'],
+['laughing-table-03','Table laugh · Full','Vocal lead-in, laugh and slap','2.56'],
+['christmas-full-reaction','Christmas · Full reaction','Impact, crowd and table laugh','4.25'],
+['january-full-reaction','January · Full reaction','Impact, crowd and a shorter laugh','3.48']
+]
+for(const [file,title,note,time] of clips){
+ const path='laughs/'+file+'.wav',item=document.createElement('article')
+ item.innerHTML='<a href="'+path+'" download>WAV ↓</a><h2>'+title+'</h2><small>'+note+' · '+time+' s</small><audio aria-label="'+title+'" preload="metadata" controls src="'+path+'"></audio>'
+ document.getElementById('tracks').append(item)
+}
+const players=document.querySelectorAll('audio,video')
+for(const player of players){
+ player.volume=.32
+ player.onplay=()=>players.forEach(other=>{if(player!==other)other.pause()})
+}
+</script></html>

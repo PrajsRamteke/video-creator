@@ -1,0 +1,173 @@
+title: Ellie's Show and Tell
+description: Ellie packs her backpack for show and tell, and the backpack wiggles! She does not notice, but you do. It wiggles on the way to school and it wiggles in class. What is inside? When Ellie's turn comes, a big surprise hops out and her plan goes upside down. Can something good still come of it? Join the elephant family to find out.
+moral: When a plan goes wrong, something good can still come of it.
+tags: Elephant Family, kids cartoon, cartoon for kids, show and tell, school cartoon for kids, backpack, frog, funny cartoon, moral story for kids, plans go wrong, family cartoon, preschool, toddler cartoon, 2D animation
+thumb: wiggled in Ellie's backpack
+thumbtext: What Is In The Bag?
+pace: fast
+speed: 1.12
+outro: Grandpa found an old map with a big red X. What is the treasure? Come back tomorrow! Bye bye!
+
+== bedroom day | Packing the bag
+> music happy
+> ellie at 800
+> bag prop:img:backpack 1100,880 1.6
+> shell prop:img:shell 380,640 1.3
+> bag shake
+> sfx boing
+narrator: Did you see that? Something wiggled in Ellie's backpack!
+ellie (joy): Today is show and tell! I have a plan!
+> ellie hop
+ellie (happy): Pencil, check. Book, check. Lunch, check. And my special shell is already in the bag!
+> bag shake
+> sfx boing
+ellie (think): Mmm. I wonder who will clap the loudest.
+> bubu enter 1550
+bubu (think): Ellie, have you seen Tobi? We are playing hide and seek.
+ellie (happy): No, Bubu. I am busy. I have a big plan.
+bubu (surprised): Why do you have a plan?
+ellie (happy): Because plans are important. Bye, Bubu!
+> bubu to 1700 0.5
+> bubu exit right
+> bag hop
+ellie (joy): Zip! All packed!
+> bag shake
+> sfx boing
+narrator: Backpacks do not wiggle by themselves. So what is inside? What do you think?
+
+== kitchen day | Lunch to go
+> mama at 700
+> ellie at 1300
+> bag prop:img:backpack 1600,880 1.6
+mama (love): Good morning, Ellie. Here is your lunch.
+ellie (joy): Thank you, Mama! Today is show and tell. And I have a plan.
+> bag shake
+> sfx boing
+> mama emote !
+mama (surprised): Oh! Did the backpack just move?
+ellie (happy): Moving? No. It is only a backpack. It is very good at standing still.
+mama (think): Is everything in there, Ellie? Maybe you should look.
+ellie (happy): No need, Mama. A good plan does not need looking.
+mama (think): Is it a good plan?
+ellie (happy): Yes. I checked twice. Once in my head.
+> mama nod
+mama (happy): I see. Then have a lovely day.
+narrator: Mama knows. But she is not telling! Do you know what is in the bag?
+
+== road day | Off to school
+> bag prop:img:backpack 700,880 1.6
+> ellie at 700
+> bag on ellie
+> rosie at 1250
+rosie (joy): Hello, Ellie! I am bringing my shiny crown today! Tra la la!
+> rosie hop
+ellie (happy): I am bringing a special surprise.
+> bag shake
+> sfx boing
+rosie (surprised): Did your head just go boing?
+ellie (think): No. It is the road. It is very bumpy today. Bump, bump, bump.
+rosie (think): What is your surprise?
+ellie (happy): I cannot tell. It is a big secret. It is shiny and it is from the beach.
+> bus prop:img:bus -400,880 2
+> sfx whoosh
+> bus to 2400,880 3 steady
+rosie (joy): Look! The school bus! Beep beep!
+> bag shake
+> sfx boing
+ellie (happy): That is the bus bumping the road. Come on, Rosie. Let us hurry.
+narrator: Wiggle, wiggle, boing! Ellie still has not noticed. Can you guess?
+
+== school day | Rosie's turn
+> tilly at 500
+> rosie at 1000
+> ellie at 1450
+> bag prop:img:backpack 1750,880 1.6
+tilly (happy): Good morning, class... It is time... for show and tell. Rosie... you go first.
+> crown prop:img:crown 1000,880 1.3
+> crown on rosie
+> fx sparkle rosie
+rosie (joy): Look! My crown! It sparkles like a thousand stars!
+tilly (love): How lovely... Who gave it to you?
+rosie (love): My grandma. She said, every bird needs a song, and a crown.
+> bag shake
+> sfx boing
+tilly (surprised): Did something... go boing?
+ellie (think): That is only a chair. It is a squeaky chair. Squeak.
+rosie (joy): Now I will sing my crown song! La la la, crown, crown, crown!
+> bag shake
+> rosie bounce
+tilly (happy): Thank you, Rosie... That was lovely. Now... Ellie. It is your turn.
+> ellie hop
+narrator: It is Ellie's turn! What is in the backpack? Let us see!
+
+== school day | Ellie's turn
+> tilly at 450
+> ellie at 900
+> bag prop:img:backpack 1200,880 1.6
+> tobi at 1200
+> tobi hide
+> rosie at 1550
+ellie (joy): My plan! I brought my special shell from the beach.
+> ellie to 950 0.5
+> bag shake
+> sfx boing
+> bag hop
+> sfx pop
+> tobi show
+> tobi jump
+> tobi to 1350 0.5
+tobi (joy): Ribbit! Surprise!
+> ellie emote !
+ellie (surprised): Tobi?! What are you doing in my bag?
+tobi (happy): Hide and seek with Bubu. Your bag was cosy, so I took a nap.
+ellie (sad): But my shell is not in there! I forgot it at home. My plan is ruined.
+> ellie mood sad
+tilly (love): Oh Ellie... Sometimes plans go wrong. But you can still... show us something.
+tobi (joy): I know! I can be your show and tell!
+ellie (think): You? Tobi... that is a great idea.
+> ellie mood happy
+ellie (happy): This is Tobi, my friend. He is a frog. Tobi, show us what frogs can do!
+tobi (joy): Frogs can jump really high! Watch!
+> tobi jump
+> tobi jump
+rosie (surprised): Wow!
+tobi (joy): Frogs can catch a fly with a sticky tongue. Zip!
+> sfx slide
+tilly (think): What does Tobi... like to eat?
+tobi (joy): Flies and yummy bugs! Yum, yum!
+rosie (surprised): Can I say hello to Tobi?
+tobi (happy): Hello, Rosie! Gently, please!
+tobi (happy): And frogs start as tiny tadpoles in the water.
+rosie (joy): Tadpoles! Tra la la!
+tilly (joy): That was... wonderful. The best show and tell... of the day.
+> fx confetti
+> sfx tada
+ellie (joy): My plan went wrong. But something good still came of it!
+narrator: When a plan goes wrong, something good can still come of it.
+narrator: And what a day! A frog came out of a backpack!
+
+== house sunset | A last surprise
+> music calm
+> bubu at 900
+> bubu face left
+> mama at 1750
+> tobi at 1200
+> ellie at 1500
+> tobi hide
+> ellie hide
+bubu (think): Ninety eight. Ninety nine. One hundred! Ready or not!
+> tobi show
+> ellie show
+tobi (joy): Here I am, Bubu! You found me!
+bubu (surprised): Where were you? I looked everywhere!
+tobi (happy): At school. In Ellie's backpack.
+bubu (joy): Me too! I want to go in a backpack!
+bubu (happy): Can we play hide and seek again?
+mama (happy): After dinner, Bubu.
+mama (happy): Ellie, your shell is on your bed.
+ellie (surprised): Oh! Tomorrow I have a plan. I will bring my shell.
+tobi (joy): And I will bring me!
+ellie (happy): Tobi, no.
+bubu (joy): Me too!
+> sfx tada
+> wait 1

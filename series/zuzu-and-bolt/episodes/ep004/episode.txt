@@ -1,0 +1,224 @@
+title: The Planet That Giggles
+description: The Wiggle Rocket lands on a strange planet and the ground giggles every time someone takes a step! Hee hee hee! Zuzu, Bolt, Captain Whiskers and Mimi search the glow forest, a rock and a cave of lollipops to find out who is laughing. Every suspect is innocent. So who is it? The answer is a big surprise, and it is very sweet.
+moral: Something that seems strange may just want a friend. Laugh with others, never at them.
+tags: Zuzu and Bolt, kids cartoon, space cartoon for kids, giggling planet, funny mystery for kids, cartoon for kids, moral story for kids, kindness, friendship, preschool, toddler cartoon, 2D animation
+thumb: A ticklish planet
+thumbtext: The Planet That Giggles!
+pace: fast
+speed: 1.15
+outro: Who will lose something in space tomorrow? Come back and see! Bye bye!
+
+== desert day | Hee hee hee
+> music happy
+> r prop:img:rocket 1550,-300 2.5
+> sfx whoosh
+> r to 1550,700 1.3 fall
+> shake
+> fx dust 1550,880
+narrator: Hee hee hee!
+> zuzu pop 500
+> bolt pop 850
+> whiskers pop 1200
+zuzu (surprised): Did you hear that?
+> zuzu hop
+narrator: Hee hee hee!
+bolt (surprised): Beep. I heard it. It came from the ground.
+> bolt to 700 0.8
+> shake
+narrator: Hee hee hee!
+whiskers (scared): A captain is never scared. I am only checking under my seat.
+> whiskers hop
+> shake
+narrator: Hee hee hee!
+> zuzu to 350 0.8
+narrator: Hee hee hee!
+zuzu (joy): Zip, zap, zoom! The ground giggles every time we step!
+bolt (think): Beep. I calculate a ninety nine percent chance of a laughing planet.
+> bolt emote ?
+narrator: Who is laughing? What do you think?
+zuzu (think): Let us find out! What does this one do?
+> zuzu jump
+narrator: Hee hee hee!
+
+== glowforest day | Ask the mushrooms
+> music sneaky
+> mimi at 420,520
+> zuzu at 550
+> bolt at 1000
+> whiskers at 1400
+zuzu (think): Maybe it is the giant mushrooms. They look like they tell jokes.
+> zuzu to 650 0.8
+> shake
+narrator: Hee hee hee!
+zuzu (happy): Hello, mushrooms! Are you laughing?
+> wait 1.2
+bolt (think): Beep. The mushrooms are quiet. They are not laughing.
+mimi (happy): Twinkle! Not mushrooms.
+> mimi to 1100,420 1.2
+whiskers (scared): Maybe the mushrooms are only pretending to be quiet.
+> whiskers to 1650 0.6
+> shake
+narrator: Hee hee hee!
+whiskers (surprised): Aaah! Who said that? Was it a mushroom monster? Was it a ghost?
+> whiskers jump
+bolt (think): Beep. It was the ground, Captain. The ground said that.
+whiskers (happy): I knew that. A captain is never scared. I only jumped to stretch.
+zuzu (joy): Not the mushrooms. Not the ghost. Let us look under a rock!
+mimi (happy): Twinkle. Rock!
+
+== moon day | Under the rock
+> music sneaky
+> rk prop:rock 900 2
+> mimi at 420,520
+> zuzu at 500
+> bolt at 1250
+> whiskers at 1650
+zuzu (think): A big rock. Someone could hide under there.
+> zuzu to 750 0.8
+> shake
+narrator: Hee hee hee!
+bolt (scared): Beep. What if a rock monster lives under the rock?
+zuzu (think): Rock monsters are very rare. I calculate... no, that is your job, Bolt.
+bolt (think): Beep. I calculate one chance in one million. But it is still a chance.
+whiskers (scared): Zuzu, you look first. A captain looks second.
+zuzu (joy): Zip, zap, zoom! One, two, three!
+> rk to 900,300 0.8
+> sfx whoosh
+> b1 prop:img:ladybug 900 1.2
+> wait 1
+bolt (surprised): Beep. It is a ladybug.
+zuzu (happy): Hello, little ladybug. Are you laughing?
+> wait 1
+bolt (think): Beep. She is not laughing. She is only eating a leaf.
+mimi (love): Twinkle. Sweet!
+> b1 hide
+> rk hide
+zuzu (sad): Not the ladybug. And she was so nice. So who is it?
+narrator: Hee hee hee! The giggling goes on. Where will they look next?
+
+== candyland day | The lollipop cave
+> music sneaky
+> mimi at 420,520
+> zuzu at 450
+> bolt at 850
+> whiskers at 1300
+zuzu (joy): Look! A cave of lollipops! Giant ones!
+> zuzu to 560 0.8
+> shake
+narrator: Hee hee hee!
+whiskers (surprised): It echoes! The cave is laughing!
+> whiskers hop
+bolt (think): Beep. Lollipops cannot laugh. They do not have mouths.
+> bolt to 950 0.8
+> shake
+narrator: Hee hee hee!
+zuzu (think): Then maybe it is the cave itself.
+whiskers (scared): A cave that laughs? A captain is never scared. But a captain can wait outside.
+> whiskers to 1700 0.6
+mimi (surprised): Twinkle! Ground!
+> mimi to 1200,700 1
+> mimi hop
+> shake
+narrator: Hee hee hee!
+mimi (surprised): Twinkle. Floor... giggles!
+bolt (think): Beep. Mimi is right. It is not the cave. It is the floor.
+zuzu (surprised): Not the cave and not the lollipops. We have looked everywhere!
+narrator: Not the mushrooms, not the ladybug and not the lollipops. So who is laughing?
+
+== iceplanet day | Is it Bolt?
+> music sneaky
+> bolt at 700
+> zuzu at 1150
+> whiskers at 1550
+zuzu (think): Wait. Maybe it is Bolt! Your knees squeak!
+bolt (angry): Beep. My knees do not giggle. My knees go creak.
+> bolt to 820 0.8
+> shake
+narrator: Hee hee hee!
+> sm prop:img:snowman 250 1.6
+whiskers (think): Perhaps it is the snowman?
+> wait 1
+bolt (think): Beep. The snowman does not move. And he is not even laughing.
+zuzu (think): Hmm. It only giggles when we move our feet. Why would it do that?
+bolt (think): Beep. I calculate that we must stop moving and listen.
+> zuzu emote idea
+zuzu (joy): Quick! Everybody stand still. Do not move a toe!
+> wait 1.5
+whiskers (sleepy): Zzz.
+> whiskers mood sleepy
+> wait 1.5
+narrator: Nothing. No giggle. They all stood still. What will happen if someone wiggles?
+bolt (think): Beep. I calculate a one hundred percent chance of Zuzu wiggling.
+zuzu (surprised): Not me. I did not...
+> zuzu hop
+narrator: Hee hee hee!
+
+== desert day | The ticklish planet
+> music calm
+> mimi at 420,520
+> zuzu at 600
+> bolt at 950
+> whiskers at 1300
+zuzu (think): The giggle comes when our feet touch the ground. And it stops when we stand still.
+whiskers (think): So the ground is laughing at our feet.
+mimi (think): Twinkle. Tickle?
+bolt (think): Beep. I calculate something. The planet is ticklish.
+whiskers (surprised): A ticklish planet? Nobody told me about that!
+> mimi to 780,740 1
+> mimi hop
+> shake
+narrator: Hee hee hee!
+mimi (joy): Twinkle! It is true! Tickly!
+> fx sparkle 700,880
+narrator: And the planet said, in a very tiny voice: Please stay. Everybody runs away when I giggle. I am lonely.
+> bolt mood sad
+bolt (sad): Beep. The planet is lonely.
+zuzu (sad): Oh no. We looked under rocks and in caves. We never said hello.
+> zuzu mood sad
+whiskers (sad): And I jumped and ran away. I am sorry, planet.
+> whiskers to 1500 0.6
+narrator: What do you think they should do?
+
+== meadow day | Tickle tickle
+> music happy
+> mimi at 420,520
+> zuzu at 600
+> bolt at 950
+> whiskers at 1300
+zuzu (joy): I know! We will tickle the planet on purpose!
+> zuzu hop
+bolt (joy): Beep. I will do the first tickle. Tickle, tickle, tickle!
+> bolt hop
+> shake
+narrator: Hee hee hee!
+> fx sparkle 950,880
+whiskers (joy): A captain is never ticklish. But a captain is very good at tickling feet!
+> whiskers hop
+> shake
+narrator: Hee hee hee! Hee hee hee!
+> f1 prop:img:flower 400 1.3
+> f2 prop:img:flower 1100 1.3
+> f3 prop:img:flower 1600 1.3
+> sfx sparkle
+> fx confetti
+zuzu (surprised): Flowers! Flowers are growing!
+mimi (joy): Twinkle! Pretty!
+> mimi to 700,420 1
+bolt (happy): Beep. The planet is laughing with joy. Not at us. With us.
+> fx hearts bolt
+narrator: Hee hee hee! And the planet was not lonely any more.
+zuzu (love): Something that seems strange may just want a friend. And we laugh with friends, not at them.
+
+> wait 1
+bolt (happy): Beep. That was the best planet ever. It even gave us flowers.
+zuzu (joy): We will visit again, planet! Goodbye!
+> zuzu hop
+> shake
+narrator: Hee hee hee! Goodbye, friends!
+whiskers (happy): A captain is never ticklish. Hee hee hee!
+> whiskers hop
+bolt (surprised): Beep. Captain, that was you.
+whiskers (joy): It was my tail. Somebody tickled my tail!
+> mimi hop
+> fx hearts whiskers
+narrator: Now who is giggling? What do you think?

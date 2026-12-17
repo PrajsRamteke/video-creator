@@ -1,0 +1,188 @@
+title: The Thing Under the Bed
+description: Bubu is nearly asleep when something under his bed goes tick, tick, tick. What is it? A mouse with a tiny clock? A ticklish monster? Bubu and Ellie tiptoe through the sleepy house for a flashlight and a brave biscuit, and look together. A cosy bedtime story for little ones.
+moral: When something worries you at night, tell someone and look together. It is usually something small.
+tags: elephant family, kids cartoon, bedtime story for kids, cartoon for kids, bedtime cartoon, monster under the bed, brave kids, funny cartoon, moral story for kids, preschool, toddler cartoon, 2D animation
+thumb: Tick, tick, tick
+thumbtext: Tick Tick Tick?
+pace: fast
+speed: 1.12
+outro: Who ate the last biscuit? Come back to find out! Bye bye!
+
+== bedroom night | Tick, tick, tick
+> music calm
+> bubu at 1100
+> ellie at 650
+> bubu mood sleepy
+> bubu tilt 15 0.5
+> bubu emote zzz
+bubu (sleepy): Goodnight, Ellie. Goodnight, moon. Goodnight, teddy... where is teddy?
+> wait 0.5
+narrator: Tick. Tick. Tick.
+> shake
+> bubu emote !
+bubu (surprised): Ellie! Did you hear that?
+ellie (sleepy): Hmm? Hear what?
+narrator: Tick. Tick. Tick.
+> bubu hop
+bubu (scared): There! Something is under my bed!
+ellie (think): Maybe it is a mouse.
+bubu (scared): A mouse with a tiny clock?
+ellie (surprised): Or a ticklish monster!
+bubu (sad): Why is it going tick?
+ellie (happy): I do not know. But I have a plan!
+> ellie hop
+bubu (think): Is the plan a big plan or a small plan?
+ellie (happy): It is a flashlight plan. We find a flashlight, and then we look.
+bubu (sad): Do we have to look? Why do we have to look?
+ellie (love): Because I will be right beside you. Come on, Bubu.
+narrator: What is under the bed? What do you think?
+
+== livingroom night | The flashlight
+> music sneaky
+> ellie at 400
+> bubu at 800
+> torch prop:img:flashlight 1500,880 1.3
+ellie (think): First, we need a flashlight. Tiptoe, Bubu.
+> ellie to 700 1.2
+> bubu to 1100 1.2
+bubu (happy): Tiptoe, tiptoe, tiptoe.
+> sfx bonk
+bubu (surprised): Ouch! The sofa bumped me!
+ellie (happy): Shh. It was just the sofa.
+bubu (happy): Sorry, sofa. Goodnight, sofa.
+> sfx ding
+ellie (think): The flashlight lives on the shelf. I can see it by the moon.
+> ellie to 1250 1
+> torch on ellie
+> sfx ding
+ellie (joy): I have the flashlight! Now we need a brave biscuit.
+bubu (joy): Me too! I am very brave when I have a biscuit.
+> fx sparkle ellie
+narrator: Click, click. Where do they find a brave biscuit?
+
+== house night | Grandpa's tall tale
+> music happy
+> grandpa at 1300
+> ellie at 400
+> bubu at 800
+> torch prop:img:flashlight 400,880 1.3
+> torch on ellie
+grandpa (happy): Well, hello. Little elephants out in the garden at night.
+ellie (happy): Grandpa! There is something under Bubu's bed. It goes tick, tick, tick.
+grandpa (think): Ah. When I was a little elephant, there was a bed monster.
+bubu (scared): A monster?
+grandpa (happy): A very big monster. Bigger than the moon. And it was... very friendly.
+> grandpa emote zzz
+grandpa (sleepy): It lived under my bed, and every night it said... zzz.
+> wait 0.8
+bubu (surprised): Grandpa! What did it say?
+> grandpa emote !
+grandpa (surprised): Oh! It said goodnight. It was just a sleepy monster.
+bubu (happy): A friendly monster!
+ellie (think): Thank you, Grandpa. We will look together.
+grandpa (love): Good plan. Elephants look together.
+grandpa (happy): When I was a little elephant, I was scared of my own shadow.
+bubu (surprised): Your shadow?
+grandpa (happy): Yes! It followed me everywhere. Then I waved, and it waved back. We became friends.
+ellie (joy): Grandpa, that is a lovely tale.
+narrator: A friendly bed monster? Do you think so?
+
+== kitchen night | The brave biscuit
+> music sneaky
+> papa at 1300
+> ellie at 500
+> bubu at 900
+> papa mood sleepy
+> papa emote zzz
+> torch prop:img:flashlight 400,880 1.3
+> torch on ellie
+ellie (think): The biscuit tin is on the counter. Grandma says a biscuit makes anyone brave.
+bubu (happy): Then I want a very big biscuit. Why is the tin so high?
+ellie (happy): Because Papa hides it. But I can reach.
+> papa to 1000 1.5
+> bubu emote !
+bubu (scared): Ellie! Someone is coming!
+ellie (surprised): It is a... sleepy shape!
+> papa to 700 1
+> sfx slide
+papa (sleepy): Fridge. I am going to the fridge. Just a tiny bit of cheese.
+bubu (surprised): Papa is asleep and walking!
+ellie (happy): Hello, Papa. Goodnight, Papa.
+papa (sleepy): Goodnight, little cheese.
+> papa to 400 1.2
+bubu (happy): He thinks the fridge is a cheese.
+ellie (happy): Do not wake him. Walk around him, very slowly.
+> papa to 150 1.5
+> sfx munch
+> ellie jump
+ellie (joy): Got it! One brave biscuit.
+bubu (love): Thank you, Ellie.
+> sfx munch
+bubu (joy): Now I am brave!
+narrator: Munch, munch. Are they ready to look under the bed?
+
+== bedroom night | Look together
+> music sneaky
+> ellie at 650
+> bubu at 1100
+> torch prop:img:flashlight 400,880 1.3
+> torch on ellie
+> clock prop:img:clock 900,880 1.2
+> sock prop:img:sock 1050,880 1.2
+> teddy prop:img:teddy 800,880 1.5
+> clock hide
+> sock hide
+> teddy hide
+ellie (think): Ready? One, two, three.
+> ellie tilt 25 0.5
+narrator: Tick. Tick. Tick.
+> bubu shake
+bubu (scared): It is still there!
+ellie (happy): Hold my trunk. We look together.
+bubu (think): Okay. I will look with one eye. Then two eyes.
+ellie (happy): That is very brave, Bubu. Shine the light, please.
+> sfx whoosh
+> clock show
+> sock show
+> teddy show
+> clock shake
+> sfx ding
+ellie (surprised): Look! It is your clock!
+bubu (surprised): My wind-up clock! It rolled under the bed!
+> teddy hop
+bubu (joy): And my lost sock! And my teddy!
+> bubu hop
+ellie (happy): It was not a mouse. It was not a monster.
+bubu (happy): It was only a tick, tick, tick.
+ellie (love): See? It was small. And you did not have to look by yourself.
+bubu (sad): I am sorry I woke you up, Ellie.
+ellie (happy): That is okay. I am glad you told me.
+> fx hearts bubu
+narrator: It was Bubu's own clock! Were you right?
+
+== bedroom night | Goodnight
+> music calm
+> ellie at 650
+> bubu at 1100
+> teddy prop:img:teddy 1000,880 1.5
+> clock prop:img:clock 1250,880 1
+> mama enter 1800 1 left
+mama (happy): What are you two doing up? It is very late.
+> bubu hop
+bubu (happy): We had a nighttime adventure! With a flashlight and a brave biscuit!
+bubu (sad): Mama, I heard a tick. I was a little scared.
+mama (love): You told Ellie and you looked together. That was very brave.
+ellie (happy): And it was only the clock.
+mama (happy): Usually it is something small. When you worry at night, tell someone.
+bubu (happy): Thank you, Mama. And Grandpa's monster said goodnight.
+mama (happy): Papa is asleep in the kitchen. I will carry him to bed after you.
+ellie (joy): Papa went for cheese in his sleep!
+mama (happy): He does that. He is a very sleepy expert.
+> bubu mood sleepy
+> bubu tilt 10 1
+mama (love): Goodnight, my little ones.
+> fx hearts mama
+> bubu emote zzz
+narrator: When something worries you at night, tell someone and look together.
+narrator: Shh. Goodnight. Tick, tick... oh, that is just Papa snoring.
+> wait 1.5
