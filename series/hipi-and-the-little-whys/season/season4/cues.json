@@ -1,0 +1,11 @@
+{
+  "02": "05 wood 010 drop 10 drop 13 rain 16 sand 24 wood 28 think 30 rain 32 plink 37 drop 310 flap 42 rain 46 drop 48 think 54 rain 59 drop 510 flap 62 sand 65 sand 69 plink 70 tune 78 rain",
+  "03": "04 wood 09 plink 13 drum 16 wood 18 plink 20 drum 22 plink 29 drum 210 drum 33 clap 35 drum 36 bump 39 solo 44 plink 47 drum 49 plink 52 march 54 march 56 drum 58 clap 63 drum 68 drum 69 drum 610 solo 70 clap 73 drum 74 drum 75 hum 710 plink",
+  "04": "05 plink 10 run 13 flap 17 wood 22 run 24 march 25 march 29 think 34 wind 36 wood 39 think 43 wood 45 plink 46 flap 51 wood 53 flap 56 sea 59 think 63 wind 66 sea 69 echo 74 run 78 plink",
+  "05": "04 plink 08 wood 10 sea 13 bump 18 plink 22 think 25 wood 27 sand 31 wood 35 roll 36 run 39 sand 43 sand 45 sand 48 think 51 roll 52 run 55 wood 57 drum 59 roll 60 plink 63 wood 65 roll 69 plink 72 sea 75 plink 78 tune 79 clap",
+  "06": "00 run 03 scuttle 06 think 12 wind 14 plink 16 scuttle 24 run 26 roll 27 bump 31 wind 35 roll 37 roll 41 flap 42 roll 45 run 49 think 51 wind 54 roll 56 bump 58 roll 59 clap 60 march 62 scuttle 65 think 66 plink 69 clap 75 clap 78 scuttle 711 plink",
+  "07": "02 wood 05 flap 09 think 11 sand 14 think 17 wind 19 flap 20 wind 25 wind 26 flap 27 bump 30 wind 31 flap 34 flap 37 plink 39 think 41 wood 43 flap 46 flap 50 wind 52 flap 54 wind 58 flap 60 wind 61 flap 63 wind 67 think 69 sea 71 flap 73 sand 75 wind 79 plink",
+  "08": "02 flap 04 wood 07 think 10 plink 12 run 15 think 17 wood 19 plink 21 flap 24 flap 26 sea 28 think 31 wind 33 flap 36 wind 38 flap 41 wood 44 wood 45 drum 47 plink 49 think 52 flap 54 sand 56 sand 59 wood 61 plink 64 wind 65 solo 69 think 72 flap 75 wood 78 plink 710 clap",
+  "09": "02 hum 04 think 09 rain 11 run 13 drop 16 wood 19 plink 20 plink 24 wood 26 flap 28 think 32 wood 34 flap 36 think 38 flap 41 wood 44 flap 46 hum 49 run 51 wood 52 drum 54 echo 58 march 59 plink 61 flap 64 plink 65 drum 69 clap 70 clap 73 wood 74 think 76 hum 78 plink 710 clap",
+  "10": "01 plink 04 flap 08 think 10 sea 12 plink 14 drop 17 sea 21 sand 23 rain 25 blow 28 plink 30 wood 32 think 34 plink 37 solo 39 think 40 tune 42 plink 45 hum 49 flap 50 wood 54 wood 56 sand 58 tune 61 plink 64 solo 66 sea 68 tune 69 sea 70 sea 72 plink 76 flap 79 hum 710 tune"
+}

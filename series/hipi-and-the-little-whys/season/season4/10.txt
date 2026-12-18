@@ -1,0 +1,92 @@
+A Hundred Little Lights|mum
+@kitchen
+A How many lanterns have we finished for the parade tonight?
+H One. But wait until you see the ears!
+A Hipi, that's a very handsome lantern. He looks just like you.
+H I had to make the left ear three times.
+A And what happened to the other nine sheets of paper?
+H Two ears, a tail, six practice noses, and a sandwich wrapper.
+A I see. Was the sandwich part of the lantern?
+H No, that was part of lunch.
+A Well, we promised to light the end of the pier.
+H One little paper hippo isn't going to be enough, is he?
+A Let's take him down there and find out.
+@pier
+H Look at all those posts. There must be a hundred of them!
+A We only need to mark the last bit where the boats turn.
+H I'll switch on the little light inside him. Ready?
+A Oh, his cheeks light up! I do like that.
+H Mum, look down. There's another one underneath the boards!
+A Do you think he fell through a gap?
+H No, mine's still here. The other one's hanging upside down.
+A What does he do when you move yours?
+H He moves too. And when a wave comes along he goes all wiggly.
+A That's his reflection in the water.
+@beach
+H Could we bring some of that water up onto the pier?
+A We could try a little in the blue tray. What do you think?
+H I'd like to see if I can make the other hippo hold still.
+A Set the tray on the sand. Let's wait for the ripples to settle.
+H There he is. I can see both ears and the little green bow.
+A What happens if you blow very gently across the top?
+H Oh! His ears have come apart. Now they're back together again.
+A What else can you see your face in at home?
+H The bathroom mirror. And sometimes the back of a spoon.
+A I think I know where we can borrow a mirror.
+@studio
+A Here we are. Two little mirrors from the dressing up box.
+H Let's try one behind him. Careful of his tail.
+A How many hippos can you see from where you're standing?
+H One real one and one looking out of the mirror.
+A Now I'll put the second mirror beside the first one.
+H Another hippo! Except that one's only got half a nose.
+A Step a little to the side. Is that any better?
+H Yes. Now they're all looking at me. Hello, everybody!
+A What if we turn the mirrors so they look at each other?
+H Wouldn't they just see another mirror?
+@studio
+H Mum! There's a whole tunnel behind his ears!
+A Shall we count how many little faces we can see?
+H One, two, three, four, five... they're getting smaller.
+A Try following the little green bows instead.
+H Six, seven, eight. I keep losing my place.
+A Each mirror shows us the picture in the other mirror.
+H And that one already has a picture of the first one inside?
+A That's right. A reflection of a reflection, over and over.
+H Can we see how far it goes if we peek round the edge?
+A Move slowly. Tell me when the little ones disappear.
+@shop
+H When I turn this mirror away, the whole tunnel goes round a corner.
+A And when I turn mine back, the line gets longer again.
+H I wish everyone in the parade could see this.
+A What if we made a little window for them to look through?
+H Like a tiny theatre with one seat right in the middle?
+A We can use the open side of that big cardboard box.
+H I'll draw a red curtain round the edge and a sign above it.
+A What are you going to call the show?
+H A hundred little lights. Do you think that's too many?
+A I think some people will stay a very long time counting.
+@pier
+A The box is on the bench. The mirrors are snug inside.
+H I've switched on the lantern. Can you see the tunnel?
+A From up here I can only see the top of his head.
+H Oh no! I made the window just high enough for me.
+A That's all right. I can bend my knees. How about now?
+H There you are! You've got a hundred little hippos waving at you.
+A And I can see a boat coming round the last post.
+H Mum, how will they see the end of the pier from out there?
+A Look up. They turned on the string of lights above the bench.
+H And look down! The water's made a second parade.
+@pier
+H All those boats, and every one has a friend underneath it.
+A You know which light I like best?
+H The big gold one on the front of the first boat?
+A No. The one with the slightly crooked left ear.
+H I tried very hard to get that ear right.
+A I know. That's how I can tell which one is yours.
+H Shall we take him home when the last boat goes by?
+A Yes. It's nearly bedtime for little hippos.
+H All of them? Even the tiny ones at the back of the tunnel?
+A Every last one. Would you like to tell them?
+H Good night, little lights. Good night, Mum.
+A Good night, Hipi.

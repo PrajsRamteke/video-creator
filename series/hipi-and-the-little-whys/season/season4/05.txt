@@ -1,0 +1,90 @@
+The Crooked Cake|mum
+@kitchen
+H Mum, is it all right if I taste the cake?
+A Of course. Which birthday will you be having today?
+H Well, I was thinking I could practise for my next one.
+A You'll have to practise with a banana. This one's for Grandpa.
+H Three whole layers! How old is he going to be?
+A A good deal older than three, thank you very much.
+H I made those little pink dots round the edge myself.
+A I know. There's a matching one on the tip of your nose.
+H Can we have the party down on the beach this year?
+A I think Grandpa would like to hear the waves while he eats.
+@beach
+A Here we are. Shall we try the spot beside the umbrellas?
+H Perfect. I'll open the little table. You bring the cake.
+A Hold on to that end while I set the tray down.
+H Mum? Has that top layer always been over there?
+A What do you mean, over there?
+H It's leaning out to get a better view of the sea!
+A Oh dear. It was perfectly straight when we left the kitchen.
+H Maybe it's the strawberry. That's an awfully big strawberry.
+A Let's lift it off and have another look.
+H Well? Does the cake look any straighter to you?
+@beach
+H No. Maybe we should take off the top layer as well.
+A And what would you do with that?
+H I could keep it somewhere very safe until we need it.
+A Somewhere just behind your teeth, I suppose.
+H How did you know?
+A A little pink dot told me. Let's move the whole cake instead.
+H I'll spread the picnic rug on the flat bit up here.
+A There. It's standing up straight again.
+H So there's nothing wrong with Grandpa's cake!
+A Then what else could have made it lean like that?
+@cove
+H What if we put the empty tray back on the table?
+A Good idea. Let's try a little experiment with this lime.
+H Are you going to make lemonade?
+A Later. Right now I want to know which way it'll roll.
+H I think it'll stay right in the middle.
+A Let's find out. Ready? I'm letting go.
+H It's rolling towards the sea. Catch it!
+A What's different about that side of the table?
+H One leg looks shorter. Did we leave a piece at home?
+A Have a look where the bottom of the leg meets the sand.
+@cove
+H It's buried! There's a great big hole round the bottom.
+A And the other legs are sitting on firmer sand.
+H Why does this bit give way so easily?
+A Try putting one finger into the loose sand.
+H Straight in. Almost up to my knuckle.
+A Now push gently with your whole palm instead.
+H It leaves a print, but it doesn't sink nearly as far.
+A That's because the push is spread across a bigger patch.
+H Then our table needs bigger feet. Can we borrow Grandpa's shoes?
+A What would Grandpa wear to his party?
+@beach
+H How about my ball? That's much wider than the table leg.
+A It's also rather fond of rolling off on its own.
+H Oh, come back! I haven't finished explaining!
+A Think of something wide and flat. Like the palm of your hand.
+H I've got four little square boards in my sandcastle kit.
+A What do you usually use those for?
+H Drawbridges. My castles get a lot of visitors.
+A Let's put a board under each leg on a nice level patch.
+H Four little wooden sandals! Shall we try the lime again?
+A Put it in the middle. I'll keep my hands in my pockets.
+@beach
+A Look at that. It hasn't moved an inch.
+H Let's make sure it works with something heavy on top.
+A What have you got in that picnic bag?
+H A bottle of juice, six apples, and my emergency banana.
+A I think that should do very nicely.
+H Ready for the last test? Here comes the lime.
+A Still in the middle! Time to bring back the cake.
+H I'll take the bag away. You put the strawberry back.
+A Hipi, why is there a little bite missing from the strawberry?
+H I was checking that it was ripe enough for Grandpa.
+@pier
+A Would you say it passed the test?
+H Oh, yes. Though I might have to check the other side.
+A I think we'll leave that bit for the birthday boy.
+H Here comes his boat! Have we forgotten anything?
+A The candle! Where shall we put it?
+H There's a rather useful gap in the strawberry.
+A Just the right size. I wonder how that got there.
+H I have absolutely no idea. Look, Grandpa's waving!
+A Shall we give him a great big birthday cheer?
+H Happy birthday, Grandpa!
+A And if anybody asks, the table got new shoes for the party.

@@ -1,0 +1,91 @@
+The Monster in the Library|rocky
+@library
+R Hipi, whatever you do, don't turn round.
+H What if I've already started?
+R Then turn back very slowly. There's a monster on the wall.
+H How big is it?
+R About as tall as the bookcase. And it's got enormous teeth.
+H Are you sure it's a monster?
+R Well, it hasn't got a library card.
+H Maybe it's come for story time. We're supposed to be putting on a show.
+R The little ones will be here before the rain stops!
+H Then we'd better find out what we're sharing the stage with.
+@library
+H Does it move when you move?
+R Let's see. I'll take a little step to the left.
+H Nothing. Now I'll take a little step to the right.
+R Still there. Oh! It just lost a tooth!
+H What did you do?
+R I picked up this pencil from the desk.
+H Put it back where you found it. Nice and slowly.
+R There goes the tooth! Straight into the monster's mouth.
+H Rocky, what's shining on the desk behind those pencils?
+R The reading lamp. Shall I switch it off?
+@studio
+R No monster. Shall I switch it on again?
+H Go on. I'm feeling a bit braver now.
+R There it is! And there's my pencil tooth.
+H It's a shadow. Something on the desk is blocking the light.
+R The round bit looks like my pencil pot tipped on its side.
+H And what's that long pointy bit sticking out at the top?
+R My paintbrush! Look what happens when I wiggle it.
+H Our monster's waving. Let's wave back!
+R How can a little pencil pot make such a huge shadow?
+H Let's try it with just one thing and see.
+@studio
+H Here's a little paper rabbit from our puppet box.
+R I'll hold the light still. Where do you want the rabbit?
+H Close to the wall to start with. Right beside the curtain.
+R Look, its shadow's only about as big as the rabbit.
+H Now slide it towards the lamp along this line.
+R It's growing! Have you got a bigger rabbit up your sleeve?
+H Same rabbit. Look, it still has that bent ear.
+R Try sliding it back towards the wall again.
+H Little rabbit. Big rabbit. Little rabbit.
+R I think we've just found a way to save our show.
+@library
+R We promised the little ones a story about a giant.
+H And the tallest puppet we've got fits inside my pocket.
+R We can put him near the lamp and give him a giant shadow!
+H What about the little mouse who lives next door to him?
+R Keep her close to the wall. That way she'll stay little.
+H Wait a minute. What if the giant is scared of the mouse?
+R That would be silly. She's only as big as his toe.
+H Yes, but what if he sees her shadow first?
+R Oh! We could tell the story of the monster we just met!
+H Quick, let's practice before they come in.
+@stage
+H Once upon a time, a very tall rabbit moved into a very small house.
+R Every night he heard a strange sound coming from next door.
+H Scratch, scratch, scratch. What could it be?
+R He peeked round the curtain and saw two gigantic round ears.
+H Who goes there? And why are your ears bigger than my windows?
+R A tiny voice replied, I'm making something for you.
+H For me? Is it a very large pair of curtains?
+R No. Would you like to come a little closer and see?
+H The rabbit took one step. Then another. And one more.
+R And the creature on the wall began to shrink.
+@stage
+H Why, you're a little mouse! I thought you were a monster.
+R I thought the very same thing about you.
+H About me? But I only eat carrots!
+R I know. That's why I made you this.
+H A carrot cake! What was that scratching noise?
+R I was grating carrots into a bowl. Would you like a slice?
+H Only if you'll come in and share it with me.
+R There was just one little problem with that.
+H What was it? Did the giant rabbit eat the whole cake?
+R No. Neither of them could get the cake through the door!
+@library
+H Did you hear them laughing when the cake got stuck?
+R One little boy asked if the mouse could come out again.
+H Let's show them how she changes size. Where's her stick?
+R Here. Hold her close to the wall. Now move her towards the light.
+H Can you tell when her ears get bigger than mine?
+R Right about... there! Shall we do the rabbit too?
+H In a minute. Something at the back of the room is moving.
+R What is it this time? Another enormous monster?
+H No. I think somebody's brought us a plate of biscuits.
+R Before we eat them, can we try one little experiment?
+H Moving them towards the lamp won't give us any more biscuits, Rocky.
+R It was worth a try.

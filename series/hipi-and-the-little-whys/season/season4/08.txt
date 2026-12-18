@@ -1,0 +1,90 @@
+The Secret Blue Door|mimi
+@library
+M Hipi, have you ever found a treasure map inside a book?
+H Once, but it was a shopping list when I turned it over.
+M Look what fell out of this one. It's got our school on it!
+H And there's a dotted line going all the way to the harbour.
+M There's writing on the back. Can you read the little letters?
+H Follow the clues and find the treasure. Leave some for the next explorer.
+M Do you think it'll be gold?
+H I hope it's biscuits. I forgot my snack.
+M Here's the first clue. Find the blue door by the sea.
+H Well, that should be easy. I know exactly where it is.
+@yard
+H There! One beautiful blue door, just like the picture.
+M And there's another one round the corner.
+H And another one. Who ordered all this blue paint?
+M We can't knock on every door in town.
+H Let's look at the map again. What's that above the handle?
+M I thought it was a squashed banana.
+H It's got five points. I think it's a star.
+M A yellow star! Let's check the doors from left to right.
+H The first one's got a flower. That leaves two.
+M Oh dear. Both of those have stars.
+@shop
+M Maybe the answer's written in invisible ink.
+H Or maybe there's more to the map than we thought.
+M What do you mean? I've looked at every bit.
+H Why does that corner have two edges?
+M Oh! It's folded under. Help me open it very gently.
+H There's a whole extra piece of the harbour!
+M A little boat, with a red flag at each end.
+H Can you see the dashed line? It stops beside the boat.
+M So we need a door with a star beside a boat with two flags.
+H I think we're going to need a bigger memory.
+@pier
+H One blue door, one yellow star, one little boat.
+M How many red flags have you got?
+H One. It's flapping right above the front of the boat.
+M What about the pole at the other end?
+H Nothing on it. Just a bit of red paint near the top.
+M Does paint usually have a little corner sticking out?
+H I don't think so. Look, the wind's picking up.
+M There's the corner again. It's coming loose!
+H It's a flag! It was wrapped right around the pole.
+M Two red flags. We've found the right door!
+@pier
+M It's a tiny door. I thought it would be taller than me.
+H There's a sign. It says, open me. Shall we?
+M Just a crack. In case there's a dragon.
+H I can see something shiny. I think it's a brass handle.
+M Pull it towards you. I'll hold the door.
+H A little wooden box! It rattles when I move it.
+M Ready to see what's inside? Let's count backwards together.
+H Three, two, one... chalk?
+M Six pieces of chalk and a scrap of paper.
+H I walked all the way down here for something in my pencil case?
+@court
+H Hang on. Aren't you going to read the note?
+M All right. Draw what you wish you'd found in the box.
+H What would you have drawn if it had been gold?
+M A great big mountain made of strawberry ice cream.
+H With a little path going all the way up to the top?
+M Yes! In pink chalk. Can you help with the snow?
+H I thought it was an ice cream mountain.
+M It is. The snow is coconut. Use the white one.
+H And at the bottom I'll draw the biggest bowl in the world.
+M You might want to make that bowl just a little bit wider.
+@court
+M What are those two long things sticking out of the bowl?
+H Spoons. We can't eat a mountain with our fingers.
+M One for you and one for me?
+H Of course. There's enough here for the whole school.
+M Hipi, look at the rest of the pavement.
+H There's a rocket, a castle, and a very small purple elephant.
+M I thought they were just pictures when we came past earlier.
+H Do you think they all found the box too?
+M Everyone left a little bit of their treasure behind.
+H What would you draw if you found the blue door?
+@library
+H We put the chalk back. Have we forgotten anything?
+M The map! We need to hide it for the next explorer.
+H Should we put it back in the book where we found it?
+M Yes, but let's fold the corner the way it was.
+H You want them to think the star's a banana too?
+M I want them to get the nice surprise when they unfold it.
+H There's one more thing I'd like to put inside.
+M Is that a shopping list?
+H It's a picture of two biscuits. In case they're hungry.
+M You know, I've got two real ones in my bag.
+H Mimi, that's the best treasure I've found all day.

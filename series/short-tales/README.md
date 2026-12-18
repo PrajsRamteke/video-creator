@@ -31,3 +31,11 @@ npm run snake3d -- "$R"
 ```
 
 The final pass renders the subtitles and channel handle, checks the entire audio against the source, and saves the cover, subtitle file and branded MP4. The exported MP4 and episode copy share disk storage. Review `build/final.jpg` and `build/marks.jpg` to see the cuts and the watermark change.
+
+## Staging stories in a location
+
+Use [Episode 17](episodes/ep017/film.js) as the reference for a story where the room matters. Keep the characters mostly illustrated, with drawn faces and clothing, posed limbs and dimensional props. Establish the location and the central question in the opening shot. Show what changes there as the story unfolds. Return to a familiar camera position when a new detail changes the meaning of the scene.
+
+Build the foreground, working area and distant wall in the same coordinate system. Use wider shots for movement and handoffs. Follow eye lines and pointing gestures to important details. Use `reach` to keep hands on moving props during a lean or a step. Check the start, middle and end of each move for contact and occlusion.
+
+For meals, `platter`, `bowl` and `thali` use circular cross sections with raised rims. Show a full overhead view and a low three-quarter or side view. Leave room below the rim for captions. Check the overhead camera for ceilings, fans and edge-on character planes before rendering.

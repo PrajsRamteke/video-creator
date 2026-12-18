@@ -1,0 +1,91 @@
+Goal for a Snail|buddy
+@school
+B Last one to the goal is a boiled potato!
+H Buddy, stop! There's a player on the pitch.
+B That's funny. I only picked you for my team.
+H Look down by your shoe. A little further to the left.
+B Well, hello there. Do you play football?
+H I think he's busy crossing the white line.
+B He's been crossing it for quite a long time.
+H He's a snail. That's a long way when you're that small.
+B How long do you think it'll take him to get across?
+H I'm not sure. Have you got anything planned for Thursday?
+@pitch
+H Where do you think he's going?
+B Probably to the other end to ask for my autograph.
+H See the patch of shade under the big green leaves?
+B There are little holes in those leaves. Somebody's had lunch.
+H And a shiny line across the grass behind him.
+B It goes all the way back to the watering can.
+H That's the trail he left as he came along.
+B I wish I left a trail. I'd always know where I'd been.
+H You do. Every time you come in with muddy feet.
+B Oh. So that's how Mum knew about the flower bed.
+@pitch
+B Why don't we move him over to the leaves?
+H He might want to go somewhere else. Let's give him room.
+B We could move the game instead. Just a little bit.
+H I'll guard this end. You kick towards the other goal.
+B Right. I'm going to try my famous curly kick.
+H Which way does it curl?
+B That's the exciting bit. Nobody knows until I kick it!
+H Wait! It's coming back towards the line!
+B I've got it. That was closer than I wanted.
+H Let's play somewhere the ball can't roll near our little friend.
+@hill
+H How about up here? There's a whole hill between us now.
+B I like it. You get the top goal. I'll start down here.
+H Do we need to toss a coin to see who goes first?
+B No, I've already tossed it and it's rolled away.
+H All right, Buddy. Let's see that famous kick.
+B One, two, three... there!
+H It's getting slower. I don't think it's going to make it.
+B Oh! Here it comes again. The hill passed it back!
+H Try giving it a bit more of a push this time.
+B If it comes back again, I'm putting the hill on my team.
+@hill
+B This time I want you to mark where it stops.
+H I'll put a little yellow flag beside the highest spot.
+B Here comes the biggest kick of the season!
+H It went right past the first patch of daisies.
+B Did it get as far as the goal?
+H Almost. And now it's picking up speed on the way down.
+B Look out below!
+H Is there a way to play without kicking straight up the hill?
+B We could both go to the bottom and play there.
+H Or we could turn the whole game sideways.
+@race
+H See that path running along the side of the hill?
+B The one with the fence and all those little white flowers?
+H Yes. Let's put one goal at each end of the path.
+B Then neither of us has to kick up the steep bit!
+H I'll start with a little pass. Send it back to me.
+B Here it comes. Did you see how far that went?
+H And I didn't even have to give it a great big kick.
+B Now you try. I'll stand by the last daisy.
+H Ready, Buddy? Right between those two yellow flags!
+B Goal! That deserves a proper celebration.
+@pitch
+B I've got a special dance for occasions like this.
+H Does it involve falling over your own feet?
+B Only at the end. How's our little friend getting on?
+H I can't see him by the watering can any more.
+B He wasn't by the white line when we came back either.
+H Let's follow that shiny trail. Can you see where it bends?
+B Round the daisy, past the post, and into the goal!
+H There he is, sitting on a leaf behind the net.
+B Do you know what that means, Hipi?
+H He got the first goal of the afternoon!
+@yard
+H I think our smallest player deserves a prize.
+B I could give him my favourite football sticker.
+H Isn't that a bit big for a snail?
+B You're right. He'd look like a little walking billboard.
+H How about making him captain of the team instead?
+B Excellent. All those in favour, put a paw in the air!
+H That's two paws and two little feelers.
+B Captain, would you like to lead us on a lap of honour?
+H He's off! I think I can just about keep up.
+B Better pack a sandwich, Hipi.
+H Why? When do you think we'll get home?
+B Thursday.
