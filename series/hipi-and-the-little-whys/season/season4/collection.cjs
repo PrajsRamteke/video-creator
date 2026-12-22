@@ -21,7 +21,8 @@ async function gallery(file,caption){
   list+='## '+id+' · ['+title+']('+dir+'output.mp4)  '+time(seconds)+'\n\n[Poster]('+dir+'poster.jpg) · [Thumbnail]('+dir+'thumbnail.jpg) · [Original PNG]('+dir+'thumbnail.png) · [English captions]('+dir+'captions.en.srt)\n\n'
  }
  fs.writeFileSync(root+'Season 4.m3u8',playlist)
- fs.writeFileSync(root+'README.md',list+'Total running time '+time(total)+'\n')
+ // Keep README.md as the YouTube upload guide; write the file index separately.
+ fs.writeFileSync(root+'index.md',list+'Total running time '+time(total)+'\n')
  fs.writeFileSync(root+caption+'.jpg',c.toBuffer('image/jpeg',93))
  console.log(caption,time(total))
 }
