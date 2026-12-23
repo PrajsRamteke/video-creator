@@ -1,0 +1,7 @@
+// Writes youtube.md and the thumbnail for one episode: node output.js 1
+const fs = require('fs'), path = require('path'), R = path.join(__dirname, '../../../../'), { load } = require(R + 'engine/toon/load'), { makeRenderer } = require(R + 'engine/toon/render'), { createCanvas } = require(R + 'node_modules/@napi-rs/canvas'), K = require(R + 'engine/toon/kit');
+const id = 'ep' + String(process.argv[2] || 1).padStart(3, '0'), dir = path.join(__dirname, 'episodes', id), out = dir + '/output', { E, ep } = load(dir + '/episode.js'), show = JSON.parse(fs.readFileSync(__dirname + '/show.json'));
+fs.mkdirSync(out, { recursive: true });
+const ts = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`, ch = E.marks.filter(m => !['Title', 'The hole'].includes(m.label)).map((m, i) => `${ts(i ? m.t : 0)} ${m.label}`).filter((l, i, a) => i === 0 || a[i - 1].split(' ')[0] !== l.split(' ')[0]);
+fs.writeFileSync(out + '/youtube.md', `# ${id}\n\n**Title**\n${ep.title} | Hipi and the Little Whys\n\n**Description**\n${ep.description}\n\n${ch.join('\n')}\n\nMade by ${show.channel || 'Tiny Wiggle TV'}. Story, drawings, music and sound are original. Voices are computer generated.\n\n**Tags**\n${ep.tags}\n\n**Settings**\nAudience: made for kids. Subtitles: captions.en.srt. Mark the altered or synthetic content question according to YouTube's current rules.\n`);
+const T = require('./thumb')(E, ep); const cv = createCanvas(1280, 720); T(cv.getContext('2d')); fs.writeFileSync(out + '/thumbnail.png', cv.toBuffer('image/png')); console.log(out);

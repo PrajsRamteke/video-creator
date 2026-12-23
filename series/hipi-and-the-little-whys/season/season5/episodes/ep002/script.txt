@@ -1,0 +1,104 @@
+== open
+M .7 determined hips | Chins up! Tails down! This is a very serious portrait!
+B .6 smile down | Is my tail down?
+H .6 grin point | Your tail is never down, Buddy.
+M .6 sus hips | Every proper club has a proper picture on the wall. We take it at three o'clock, when the sun reaches the rug.
+H .8 happy both | And I'm polishing the soup spoon, so we look extra shiny!
+B .5 oh think | Hipi? The soup spoon is looking at me.
+H .5 sus down | Spoons don't look, Buddy.
+B .8 scared up | This one does! And he's upside down!
+== first
+H .7 shock down | There's a tiny hippo in my spoon!
+B .8 shock both | He's standing on his head!
+H .6 oh wave | Hello, tiny hippo. Are you all right in there?
+B .7 scared both | He's stuck! We have to get him out!
+== rescue
+B .8 determined point | Hold on, little Hipi! I'm coming!
+H .6 oh both | Careful! Don't tip him out!
+B .7 ouch down | I shook it. He's still in there.
+B .7 think think | Maybe he likes soup.
+H .7 sus down | Now he's a hippo with a carrot on his head.
+M .6 deadpan hips | What are you two doing to my spoon?
+B .8 scared point | There's a hippo in it!
+M .6 sus down | Let me see. Oh! That's not a hippo. That's a dormouse!
+H .8 shock both | There are two of them?
+B .8 shock up | It's a very crowded spoon!
+== why
+H .5 think think | Wait. When I look, it's me. When Mimi looks, it's Mimi.
+M .6 oh open | So it isn't somebody in the spoon. It's us!
+B .6 oh think | Then why am I upside down? I don't feel upside down.
+H .9 star point | I see a why!
+M .6 grin hips | We have until three o'clock. That's one hour and eleventy minutes.
+== turn
+H .6 think open | Let's try the other side. The bumpy side.
+H .8 star both | Look! Now I'm the right way up!
+B .7 laugh point | You're all nose!
+H .8 laugh both | I'm magnificent!
+M .5 think think | One spoon. Two Hipis. One upside down, and one with a very big nose.
+B .7 determined up | I've got it. If the spoon turns me over, I'll turn over first!
+H .6 oh open | Is that how it works?
+B .6 ouch up | Look now! Am I the right way up?
+H .8 laugh both | You are! In the spoon, you're standing perfectly!
+B .5 dizzy up | Good. Tell him I feel a bit sick.
+== nose
+M .5 smile open | My turn. I'll look very, very closely.
+M .7 shock down | Oh! My nose! It's enormous!
+B .8 laugh point | Look at Mimi's nose! It's the size of a potato!
+H .7 laugh both | A potato with whiskers!
+M .4 sad hug | I don't want to look anymore.
+H .5 oh down | Mimi?
+M .4 sad down | Please take the picture without me.
+== quiet
+B .4 sad down | We made her sad. I only said potato.
+H .4 sad down | It was a kind potato. But it didn't sound kind.
+H .4 smile down | Mimi? Can we sit with you?
+M .3 sad hug | At my old school, we had a picture day.
+M .3 sad hug | I sneezed. So my face came out all squashed.
+M .3 sad hug | And everybody laughed. They kept that picture on the wall for a whole year.
+B .3 sad heart | That's a long time to be laughed at.
+M .4 sad hug | So now I only do serious faces. Serious is safe.
+H .4 smile heart | When people laugh at you, it makes you feel small.
+H .5 smile open | But when they laugh with you, it makes you feel big.
+B .6 smile open | You can laugh at my nose. Look. I'll go first.
+B .8 happy both | Hello! I'm Buddy, and I am mostly nostril!
+M .6 laugh hug | You look like a teapot!
+B .7 joy both | I feel like a teapot!
+== work
+M .6 smile open | All right. But I want to know how it does it.
+H .7 happy open | Flat mirror first. The light goes straight there, and straight back.
+B .6 deadpan down | Normal Buddy. Handsome. A little bit jammy.
+H .6 think point | But the spoon isn't flat. It's a scoop.
+M .7 oh point | So the light from my ears bounces down, and the light from my boots bounces up!
+H .9 star both | They cross over in the middle! That's why we flip!
+B .7 oh think | And the bumpy side?
+M .6 think open | It bends outwards. So the light spreads out, and nobody crosses over.
+B .6 grin hips | So the spoon isn't wrong. It's just curly.
+== clock
+H .9 shock up | The sun! It's nearly on the rug!
+M .8 shock both | The picture! We're not even combed!
+B .8 determined point | Places, everybody! Serious faces!
+H .5 deadpan down | Serious.
+B .5 deadpan down | Serious.
+M .5 deadpan down | Very serious.
+B .7 laugh both | I can't do it! My face keeps escaping!
+M .6 think think | Hipi? What's the biggest, shiniest, curliest thing we have?
+H .8 star point | The soup pot!
+== portrait
+M .8 determined point | Bring it to the window! Tip it this way! More! More!
+B .7 ouch both | It's heavier than soup!
+H .9 joy both | Look at us! We're enormous!
+M .9 laugh both | My nose is the best one!
+B .8 laugh both | Your nose is the size of two potatoes!
+M .9 joy cheer | Thank you!
+H .8 happy both | Everybody say, curly spoon!
+== end
+H .5 smile open | That's the least serious portrait I've ever seen.
+M .5 smile heart | It's the first one that looks like us.
+B .6 think think | Mimi? I think you hung it upside down.
+M .7 smug hips | It isn't upside down. We're just looking from the bumpy side.
+B .6 oh both | I can fix that.
+B .6 ouch up | There. Perfect.
+H .7 grin open | Buddy? The soup's ready.
+B .7 grin up | Can somebody please pass me an upside down spoon?
+== card
+H .8 happy open | Your turn! Look into both sides of a shiny spoon. Which way up are you?

@@ -1,0 +1,112 @@
+== open
+M .8 joy up | It's today! It's today! It's today!
+B .5 sleepy down | It's always today, Mimi.
+M .8 joy both | It's Nana's birthday! We're going to have breakfast together! Her there, and me here!
+H .7 happy open | On the picture phone! I've made birthday pancakes!
+B .7 yum both | I've made sure they're not poisonous. Twice.
+M .7 happy up | Ready? Calling Nana!
+N .5 sleepy down | Hello, my little acorn.
+M .9 joy both | Happy birthday, Nana! Good morning!
+N .4 sleepy down | Good morning? Oh, my darling. It's night time here. I'm in my nightcap.
+M .8 shock both | Night time?
+== first
+H .7 oh open | But it's morning! Look! The sun's right there!
+N .4 smile down | Not here, dear. It's as dark as a pocket. Look.
+B .9 shock up | Somebody's stolen her morning!
+M .7 sad both | But I promised you breakfast.
+N .4 smile down | Then I'll dream about pancakes. Good night, my little acorn.
+M .5 sad down | Good night, Nana.
+H .5 sad down | She's gone to sleep.
+M .8 determined hips | Right. We're going to find out who moved the morning. And we're going to put it back.
+== hunt
+B .8 determined point | Detective Buddy is on the case! Nobody leave the hill!
+H .6 grin think | Where do you hide a morning?
+B .6 sus point | Aha! It's bright in here!
+M .5 deadpan hips | That's the cold box, Buddy.
+B .6 sus point | Aha! It's warm under here!
+H .5 deadpan down | That's the cat's cushion. We haven't even got a cat.
+B .7 oh down | Then whose cushion have I been sleeping on?
+M .7 think think | Think. Our morning is still here. So it wasn't stolen from us.
+H .7 oh think | And Nana's morning isn't there yet.
+M .7 oh open | Yet?
+H .9 star point | I see a why!
+== watch
+H .6 think point | Watch the shadow of the flag pole. It was by the door before.
+B .7 shock point | It's moved! The shadow's moved!
+M .7 oh point | So the sun's going across the sky.
+B .7 determined point | It's walking off! With our morning in its pocket!
+H .6 think think | Is the sun moving? Or is something else moving?
+B .5 think down | I'm not moving. I'm sitting completely still.
+M .6 think open | It felt like that on Nana's boat. I thought the harbour was sailing away.
+M .8 oh both | But the harbour stayed still. It was us that moved!
+== lamp
+H .8 happy open | Let's make one! This lamp is the sun. It stays there.
+M .7 happy point | And Buddy is the world.
+B .7 joy both | At last. Somebody noticed.
+H .6 happy open | This star on your tummy is us. And this star on your back is Nana.
+M .7 oh point | The light's on your tummy. So it's morning for us.
+H .7 oh point | And your back's in the dark. So it's night for Nana.
+B .6 oh think | At the same time?
+M .8 star both | At the very same time!
+H .8 happy open | Now turn around, Buddy. Slowly.
+B .6 grin both | The world is turning. The world is a little bit dizzy.
+M .9 star point | Look! The light's coming round to Nana's star!
+H .9 joy both | It's Nana's morning!
+B .8 shock point | But my tummy's gone dark!
+M .7 oh open | So when she's saying good morning, we're saying good night.
+== why
+H .7 happy open | Nobody moved the morning. The morning stays where the sun is.
+H .8 star both | And the whole world turns around to meet it!
+M .7 oh open | Our hill, and the sea, and Nana's house. All turning.
+B .7 scared both | Right now? Should I be holding on to something?
+H .6 grin open | It turns so smoothly that you can't feel it.
+B .5 oh down | I can feel it now that you've told me.
+== quiet
+M .4 sad hug | So it can never be the same. When I'm awake, she's asleep.
+H .4 sad down | It's a very big world.
+M .3 sad hug | Sometimes I forget what her kitchen smells like. And that makes my tummy feel far away.
+B .3 sad heart | I had a place like that. Before here.
+B .4 smile heart | I can't go there. But I howl at the moon a bit. In case it's the same moon.
+M .4 oh down | Is it the same moon?
+H .4 smile open | There's only one.
+M .4 smile heart | And there's only one sun. When it leaves me, it's going to her.
+B .5 smile open | So you could give it something to carry.
+M .6 oh both | When does our day end? And when does hers begin?
+H .8 star point | Buddy! Be the world again!
+== idea
+H .7 think point | Turn. Turn. Stop!
+M .8 oh point | There! Look! The light's on the edge of both of them!
+H .7 oh open | It's sunset for us.
+M .9 star both | And it's sunrise for Nana! At the very same moment!
+B .8 joy both | One end of the light each!
+M .8 determined up | Then we'll have breakfast at sunset!
+B .9 yum cheer | Breakfast at bedtime! I've trained my whole life for this!
+== prepare
+M .8 determined point | We've got until the sun touches the hill!
+H .8 determined both | More pancakes!
+B .7 yum both | I'll test them for safety!
+M .7 determined point | Put the table outside! Facing the sun!
+B .8 ouch both | This pancake's stuck to the ceiling!
+H .7 laugh open | Leave it! It's a birthday pancake! It's allowed!
+M .8 shock point | The sun! It's nearly there!
+H .8 determined up | Call her! Call her now!
+== together
+N .5 oh down | Hello? Who's calling so early?
+M .8 joy both | Nana! Open your curtains!
+N .5 oh open | Oh! Oh, my goodness. The sun's just coming up!
+M .7 joy heart | It's just going down here! It's the same one, Nana! I'm sending it to you!
+N .6 joy heart | Well, I never. I can see it. It's got your name on it.
+H .8 happy cheer | Happy birthday, Nana!
+B .8 yum cheer | Happy breakfast, Nana!
+N .5 smile open | Good morning, my little acorn.
+M .5 smile heart | Good night, Nana.
+== end
+H .5 smile down | There it goes.
+M .5 smile heart | Safe journey, morning.
+B .5 dizzy down | I'm still turning, aren't I?
+H .6 grin open | We all are.
+B .6 oh point | Hipi? The pancake's come down.
+M .7 laugh hips | Well, Detective? Who moved it?
+B .7 smug hips | The world turned. And I caught it.
+== card
+H .8 happy open | Your turn! Put a sticker on a ball, and shine a torch on it. Can you turn the ball to make morning?

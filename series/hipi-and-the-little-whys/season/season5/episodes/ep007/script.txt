@@ -1,0 +1,103 @@
+== open
+B .7 happy both | Welcome to the Museum of Best Green Things!
+H .7 grin open | It's a very green museum.
+B .7 happy point | One green button. One green marble. And half a pea.
+M .5 deadpan hips | What happened to the other half?
+B .6 yum down | I got peckish.
+B .8 star point | And here's the best green thing in the world! This is Gerald!
+M .6 oh open | Gerald's a leaf.
+B .6 smile heart | He lives on this twig, right by the window. We've been friends all summer.
+H .8 happy both | And everybody's coming to see him tomorrow, at the Hill Show!
+B .7 joy hips | He's going to win Greenest Thing. Good night, Gerald. Stay green.
+== first
+B .8 happy up | Good morning, Gerald!
+B .9 shock both | Gerald!
+H .8 scared both | What is it? What's happened?
+B .8 sad point | He's gone yellow!
+M .8 shock down | All over!
+B .7 sad both | He's poorly! Somebody get a very small blanket!
+== doctor
+B .7 determined open | Doctor Hipi. Be honest with me.
+H .6 think open | Say aah, Gerald.
+H .5 sus down | He's not saying aah.
+B .7 sad down | He's too weak!
+M .6 think think | Maybe he's hungry. Give him some water.
+B .6 smile down | Drink up, Gerald.
+B .6 sad down | He's still yellow. He's just wet now.
+H .7 determined point | Warm him up! Give him a scarf!
+B .6 deadpan down | Now he's yellow in a scarf.
+B .8 determined hips | There's only one thing left to do. Fetch the green paint.
+M .8 shock both | Buddy, no!
+H .5 smile open | You can't paint a friend, Buddy.
+== quiet
+B .4 sad hug | But the show's today. And he's not the greenest anymore.
+B .3 sad hug | What if he's not Gerald anymore?
+M .4 oh down | Buddy? Can I show you something?
+M .4 sad open | It's my coat. It doesn't do up now.
+B .4 oh down | Did you break it?
+M .4 sad down | I grew. I love this coat. I've had it since I was tiny.
+M .3 sad hug | And I thought, if I'm too big for my coat, maybe I won't be Mimi anymore.
+B .4 smile open | But you're still Mimi. You still can't count.
+M .5 smile hips | I can count perfectly. Eleventy, twelvety, done.
+H .5 smile heart | See? Exactly the same Mimi. There's just a bit more of her.
+B .4 think down | So Gerald might still be in there.
+H .8 star point | I see a why!
+== tree
+H .7 think open | Is it only Gerald? Or is it everybody?
+M .8 shock up | Oh! Look at the hill!
+B .8 shock both | They've all got it! The whole hill's gone yellow!
+H .7 oh open | This one's half and half!
+M .7 oh point | It's green in the middle, and yellow at the edges.
+B .7 oh point | The green's not turning yellow. The green's leaving!
+M .8 star both | And the yellow was underneath!
+== blanket
+H .8 happy open | Let's try it! Yellow blanket. That's Gerald, all the time.
+M .7 happy open | Now, a green blanket on top. That's summer!
+B .7 smile down | There he is! Hello, green Gerald!
+H .6 oh open | So where's the yellow one?
+B .6 think point | It's under there. It's hiding.
+M .7 happy open | Now it's autumn. Take the green one away.
+B .9 star both | He was yellow the whole time!
+== why
+B .6 think think | But why would a tree want its green back?
+H .7 happy open | Green is how a leaf catches sunshine, and makes food for the tree.
+M .6 oh open | But in autumn, the days get shorter. There isn't much sunshine left to catch.
+H .7 happy both | So the tree packs its green away, to keep it safe for spring!
+B .6 oh open | Like putting your sandals in a box.
+M .6 smile open | And some leaves even make a bit of red, just before they go.
+B .5 oh down | Before they go? Go where?
+== wind
+H .9 shock up | The wind! It's coming over the hill!
+M .8 shock point | The leaves are letting go!
+B .9 scared both | Gerald! Hold on, Gerald! I'll shut the window!
+H .7 determined both | It's stuck!
+B .9 scared up | Don't let go! Please don't let go!
+M .5 smile open | Buddy. Look at him.
+M .5 smile heart | I don't think he's frightened. I think he's ready.
+B .4 sad heart | But I'm not.
+H .4 smile heart | You don't have to be. We'll be here.
+B .4 sad heart | All right. You were a very good green, Gerald.
+B .5 smile open | Now you go and be a very good yellow.
+== dance
+B .7 oh up | Look at him go!
+M .9 joy both | He's dancing!
+H .9 joy cheer | They're all dancing!
+B .9 joy cheer | That's my friend! That one! The yellow one!
+M .8 laugh both | They're all yellow, Buddy!
+B .8 joy both | Then they're all my friends!
+== end
+H .6 smile open | You missed the Hill Show.
+B .6 smile heart | No I didn't. That was it.
+M .5 sad down | The twig looks very empty.
+B .6 oh point | Wait. There's something here. Where Gerald was.
+H .7 oh open | It's a bud! A tiny one!
+M .7 star both | The tree's already started on next year!
+B .6 smile heart | Hello, small somebody. Take your time.
+M .6 smile open | What will you call him?
+B .6 think think | I'd better not decide until I've met him.
+H .6 grin open | And the museum?
+B .7 happy both | Under new management. Welcome to the Museum of Best Yellow Things!
+M .6 deadpan point | That's just half a biscuit.
+B .7 yum hips | It used to be a whole one. Things change.
+== card
+H .8 happy open | Your turn! Go on a leaf hunt. How many different colours can you find?

@@ -1,0 +1,111 @@
+== open
+B .5 ouch both | This map is broken. It won't go back to being small.
+H .6 grin open | You have to fold it the way it was folded.
+B .7 angry both | It was folded by a wizard.
+M .8 scared point | Hurry up, you two! The snails are waiting!
+H .7 oh open | What snails?
+M .7 determined hips | The Moonrise Snail Parade! They walk to the lantern stone, all in a line. They've been walking since Tuesday!
+B .6 oh point | There are ten of them.
+M .5 deadpan hips | Twelve. You have to count the slow ones twice.
+H .8 shock point | Mimi! The bridge!
+== first
+M .8 shock both | It's gone! The rain washed it away!
+B .6 think think | Can't they swim?
+M .7 deadpan hips | Snails, Buddy. In little hats.
+H .6 think open | The moon comes up soon. They'll never get to the lantern stone in time.
+B .7 determined hips | Then we'll build a new bridge. I'm very strong.
+H .7 determined point | We'll use that big plank!
+M .7 happy up | I'll help! I'll take this end!
+== small
+B .7 ouch both | Heave!
+H .7 ouch both | Heave!
+M .7 ouch up | Heave!
+B .6 oh down | Mimi, you're not lifting it. You're dangling from it.
+H .5 smile open | Maybe you should stand over there, Mimi. You're a bit small for this one.
+M .4 sad down | Oh.
+M .4 sad down | All right. I'll stand over here. Being small.
+B .8 determined both | One, two, three!
+H .8 shock up | Look out!
+B .5 deadpan down | The plank has gone to join the bridge.
+== paper
+H .6 think think | What else have we got? Something long. And light.
+B .6 grin both | We've got my broken map.
+H .7 oh open | It's long enough! It reaches all the way across!
+B .5 sus down | Hipi. It's paper.
+H .6 smile open | Snails don't weigh very much. Let's try a pebble first.
+B .5 oh down | It's bending. It's bending quite a lot.
+H .7 shock both | It's sagging!
+B .6 deadpan down | Plop.
+H .5 sad down | One pebble. It couldn't even hold one pebble.
+B .5 sad down | Paper's too weak.
+== quiet
+H .4 oh down | Mimi? Why are you folding the snack bags?
+M .3 sad down | I fold things when I'm sad. It gives my hands something to be good at.
+H .4 sad down | Is it because I said you were small?
+M .3 sad down | I am small. I know I am. I've measured.
+M .4 sad hug | But when you said it, it sounded like it meant no use.
+H .4 sad heart | I didn't mean that. But I can hear that I said it. I'm sorry.
+B .4 sad down | I can't reach my own back. And I can't fold a map. Everybody's a bit too something.
+M .5 smile hug | You are quite a bad folder.
+B .5 smile open | I'm a terrible folder.
+B .6 ouch down | Can I sit here? Oh dear. I sat on your paper.
+M .5 oh down | It's all right. It's only...
+M .8 shock point | Buddy. Stand up. Now sit down again.
+== discover
+B .7 oh both | It's holding me up!
+H .8 shock both | It's one little piece of paper!
+M .7 star point | It isn't flat. I folded it. Up, down, up, down, up, down.
+H .9 star point | I see a why!
+B .6 sus down | I see a why, too. It's under my bottom.
+M .8 determined open | Quick! Two pieces of paper. Exactly the same.
+H .7 happy open | One flat.
+M .7 happy open | And one zigzag.
+B .7 determined point | Send in the pebbles!
+H .6 oh open | Flat one. One pebble.
+B .5 deadpan down | Plop.
+M .7 determined open | Zigzag one. One pebble. Two pebbles. Three!
+B .8 shock up | Four! Five! Six! And a biscuit!
+H .9 joy both | It's not even wobbling!
+== why
+B .7 think think | But it's the same paper. Why is it stronger now?
+M .7 star open | When it's flat, it's easy to bend. There's nothing standing up.
+M .7 happy open | But every fold makes a little wall. And the little walls stand up tall and hold on tight!
+H .8 star both | It's not one floppy paper. It's lots of tiny walls, all in a row!
+B .7 joy both | So being folded up small makes it strong!
+M .6 smile heart | Yes. It does, doesn't it?
+H .5 smile open | Mimi? We need the best folder in the whole club.
+M .8 determined hips | Stand back, please. This is a job for somebody small.
+== build
+M .8 determined point | Give me the map!
+B .8 happy up | Take it! It's never been so useful!
+M .7 determined open | Up, down. Up, down. Nice sharp edges!
+H .7 determined both | The moon's nearly up!
+B .7 scared both | Fold faster!
+M .7 smug hips | You can't rush a fold.
+H .8 determined both | Across it goes! Gently!
+M .6 oh open | It has to touch both sides. There!
+B .6 scared think | Who's going first?
+M .7 determined up | I am. I'm exactly the right size.
+== cross
+H .6 scared both | Slowly, Mimi.
+M .6 determined open | It's holding. It's holding!
+M .9 joy cheer | Come on, snails! This way! Mind the folds!
+B .5 oh point | One snail. Two snails. Three snails.
+H .6 smile open | How long will this take?
+B .5 deadpan down | They're snails, Hipi.
+H .8 shock point | The moon! It's coming up!
+M .8 plead both | You can do it! Glide like the wind!
+B .7 joy cheer | Eleven! Twelve! They made it!
+== end
+H .5 joy heart | Look at them. They've all got little lanterns.
+H .5 smile open | You did that, Mimi.
+M .5 smile heart | We did that. You two were very good at being tall.
+B .6 oh think | Mimi? How do I get my map back?
+M .6 grin hips | It's not a map anymore, Buddy. It's a bridge.
+B .7 grin hips | Then I finally folded it properly.
+H .6 think point | Wait. If that was the only map...
+B .6 oh think | How do we get home?
+M .6 deadpan point | Our house is right there, Buddy.
+B .7 joy up | I knew that. I'm following the snails!
+== card
+H .8 happy open | Your turn! Fold some paper up and down like a fan. How many toys can your paper bridge hold?

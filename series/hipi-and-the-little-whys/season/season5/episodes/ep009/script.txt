@@ -1,0 +1,107 @@
+== open
+M .7 determined hips | The sunflowers are thirsty! Turn on the hose, please!
+B .6 happy up | It's on!
+M .5 sus down | Nothing's coming out.
+H .6 think open | Maybe it's broken. Look down the end of it.
+M .5 think down | I can't see any water.
+B .6 oh down | Why does the ground feel so lumpy?
+H .6 deadpan point | Buddy. You're standing on the hose.
+B .5 oh down | Am I?
+M .9 shock up | Don't move!
+B .7 grin open | I've moved!
+== first
+M .5 deadpan down | I'm wet.
+H .8 laugh both | You're very wet!
+M .9 star point | Oh! Oh! There's a rainbow!
+H .8 oh open | Where?
+M .8 joy point | Right there! In the water! It's a whole one!
+B .7 sus think | I can't see it.
+H .7 sus down | I can't see it either.
+M .7 joy both | It's huge! It's got all seven colours! And it's mine!
+== argue
+H .7 oh both | Let me look!
+M .7 determined hips | You are looking. You're just looking wrong.
+B .7 sus both | I think she's making it up.
+M .8 angry both | I am not making it up!
+H .7 plead both | Can I stand where you're standing?
+M .7 angry hug | No! It's my good spot. If I move, it might go away.
+H .6 sad down | That's not very fair.
+M .6 determined hips | I'm going to catch it. I'll put it in this jar, before the sun goes behind the clubhouse!
+B .6 think open | What do you feed a rainbow?
+== catch
+M .8 determined point | Come here, rainbow!
+M .7 ouch both | It moved!
+M .8 determined both | When I go left, it goes left!
+B .6 grin open | It's very well trained.
+M .7 sad down | Every time I get close, it backs away.
+B .7 joy both | Got it! No. That's a frog.
+M .6 sad down | All I've got is a jar of wet.
+== quiet
+H .4 sad down | It's horrible when somebody's seeing something wonderful, and you're not.
+B .3 sad hug | I pretended I didn't mind. But I do mind.
+H .4 sad down | I've never seen a real one. Not once. I always get there when it's finished.
+M .3 oh down | You've never seen one? Not ever?
+H .3 sad down | People always say, you just missed it.
+M .3 sad hug | I was having such a nice time, I forgot there was anybody else.
+M .4 sad heart | I had something lovely, and I put a lid on it.
+M .5 smile open | Hipi? Come and stand in the good spot.
+H .5 oh down | But it might go away.
+M .4 smile heart | Then I'll have seen it, and so will you.
+== see
+M .5 smile open | Stand here. Turn round. Now look.
+H .5 sus down | I can't see it. I can only see...
+H .5 oh heart | Oh.
+H .6 star heart | Oh, Mimi.
+M .5 smile heart | There. You didn't miss it.
+H .9 star point | I see a why! I see a lot of whys!
+B .7 plead both | Is it my turn? I've been very patient. For me.
+== where
+H .7 think point | Where's the sun?
+B .7 oh point | It's behind us!
+M .7 oh open | And the water's in front of us.
+H .8 star both | So the good spot isn't one spot! It's anywhere with the sun on your back!
+M .8 happy point | Everybody shuffle sideways! Can you still see it?
+B .9 joy up | I can see it! It's enormous! And it's mine!
+H .8 laugh both | It's mine, too!
+M .8 shock both | Wait. So whose is it?
+== why
+H .7 happy open | Sunshine looks white. But it's really lots of colours, all holding hands.
+M .7 oh open | And when it goes into a drop of water, it bends.
+H .8 star both | Every colour bends a little bit differently! So they let go, and spread out!
+B .7 oh think | One drop does all that?
+M .7 happy both | Millions of drops! And each one sends you a tiny bit of colour!
+H .7 oh open | And you're standing over there. So your bits come from different drops than mine.
+B .8 star both | So we've all got our own rainbow?
+M .8 joy both | Everybody gets their own!
+B .7 joy heart | I've never had my own anything. That wasn't jam.
+== paint
+M .8 shock point | The sun! It's going behind the clubhouse!
+H .8 determined up | Quick! What are the colours? Before it goes!
+M .8 happy point | Red! Orange! Yellow!
+H .8 happy point | Green! Blue!
+B .7 sus point | And another blue.
+M .6 determined hips | That's indigo.
+B .6 think think | What's indigo?
+M .6 smile open | It's a blue that got lost on the way to purple.
+H .8 happy point | And violet!
+M .9 determined both | Hold the hose higher! Higher! Everybody in!
+H .8 joy cheer | We're standing in it!
+== fade
+B .5 oh down | It's going.
+M .5 smile heart | Bye bye, rainbow.
+H .5 smile heart | I got there in time.
+M .5 smile open | We could make another one tomorrow.
+H .6 smile open | And the day after.
+B .6 smile heart | So it hasn't gone. It's just off duty.
+== end
+M .6 oh open | Oh! The sunflowers! We never watered them!
+H .6 grin point | I think we did.
+B .7 smug hips | They look very happy. And so does the frog.
+M .7 happy hips | One more go, then. Turn on the hose, please!
+H .6 happy up | It's on!
+M .5 sus down | Nothing's coming out.
+B .5 oh down | Why does the ground feel so lumpy?
+H .8 shock both | Buddy! Don't move!
+B .8 grin open | I've moved!
+== card
+H .8 happy open | Your turn! On a sunny day, spray some water with the sun behind you. How many colours can you see?

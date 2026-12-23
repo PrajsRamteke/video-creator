@@ -1,0 +1,4 @@
+// node sheets.js EP out.jpg cols t,t,t|a:b:step [width]
+const R=require('path').join(__dirname,'../../../../')+'',{load}=require(R+'engine/toon/load'),{makeRenderer}=require(R+'engine/toon/render'),{createCanvas}=require(R+'node_modules/@napi-rs/canvas'),K=require(R+'engine/toon/kit');
+const {E}=load(R+'series/hipi-and-the-little-whys/season/season5/episodes/ep'+process.argv[2].padStart(3,'0')+'/episode.js');const [,,,out,cols,ts,w=480]=process.argv;let T=ts.split(',').map(Number);if(ts.includes(':')){const[a,b,s]=ts.split(':').map(Number);T=[];for(let t=a;t<b&&t<E.total;t+=s)T.push(+t.toFixed(2))}
+const r=makeRenderer(E,w/1920),cv=createCanvas(r.w,r.h),h=r.h,o=createCanvas(w*cols,h*Math.ceil(T.length/cols)),x=o.getContext('2d');T.forEach((t,i)=>{r.frame(cv.getContext('2d'),t);const X=i%cols*w,Y=Math.floor(i/cols)*h;x.drawImage(cv,X,Y);K.text(x,t.toFixed(1),X+40,Y+16,22,'#fff','#000',5)});require('fs').writeFileSync(out,o.toBuffer('image/jpeg',88));

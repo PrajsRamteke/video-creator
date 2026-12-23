@@ -1,0 +1,6 @@
+# made by the tools (renders, build/, output/ and audio are ignored by the root file)
+*.log
+# takes' lip timings: only valid with the local recordings, remade by voices.py
+episodes/*/voice/
+# reference voices, remade by references.py
+/voices/

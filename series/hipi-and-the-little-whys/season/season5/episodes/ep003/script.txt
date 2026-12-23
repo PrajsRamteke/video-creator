@@ -1,0 +1,107 @@
+== open
+B .4 ouch down | It's too hot. My shadow is sweating.
+H .5 sleepy down | Buddy, take your jumper off.
+B .6 determined hug | Never. This jumper is my whole personality.
+M .8 scared up | Emergency! Emergency! Everybody stand up!
+H .7 oh open | What is it, Mimi?
+M .7 plead both | It's Snowdrop! She's crying!
+B .6 oh down | Who's Snowdrop?
+M .6 sad open | She's my ice cube.
+== first
+H .6 oh open | There's a flower inside!
+M .5 smile heart | I found her on the very last day of winter. I've kept her in the cold box ever since.
+B .6 think think | And the cold box is...
+M .7 sad down | Broken. It's not a cold box anymore. It's just a box.
+H .7 oh point | She's dripping!
+M .8 plead both | The ice cream cart comes at four o'clock. It's got the coldest box on the whole hill. We have to keep her frozen until then!
+B .7 determined hips | Then we need a plan. A very cold plan.
+== plans
+H .8 determined point | Plan one! Fan her!
+B .7 ouch both | Is it working?
+M .7 shock both | Stop! You're blowing warm air on her!
+B .8 determined point | Plan two! Put her in the shade!
+M .5 smile open | That's better. Oh! The shade is moving away!
+B .7 grin both | Then I'll be the shade! I'm quite wide.
+H .6 laugh open | You're very good shade, Buddy.
+B .5 ouch both | Shade is boiling.
+M .7 sad open | She's already smaller. We need plan three!
+H .6 think think | Plan three. Wrap her up?
+== argue
+M .8 shock both | Wrap her up? In what?
+H .6 smile point | In Buddy's jumper.
+M .9 angry both | No! Jumpers are hot! You'll cook her!
+B .7 scared hug | You'll cook her in my personality!
+H .5 think open | Is it hot, though? When you put it on, does the jumper make you warm?
+B .5 think think | Yes. No. I'm always warm. I'm full of dog.
+H .9 star point | I see a why!
+M .5 sus hips | We can't try it on Snowdrop. She's the only one I've got.
+H .7 happy open | Then we'll test it on somebody else.
+== test
+H .7 happy open | Two plain ice cubes. Exactly the same. One gets a plate.
+B .4 plead hug | And one gets my jumper.
+H .5 smile open | Only if you want to, Buddy.
+B .4 sad hug | Will it hurt?
+M .5 smile heart | You'll still be Buddy underneath.
+B .6 determined hips | All right. Look away, everybody. Nobody has ever seen my tummy.
+H .7 oh down | Ready?
+B .5 oh down | I feel like a peeled banana.
+M .7 joy heart | You've got a spot shaped like a cloud!
+B .6 smile down | Have I? I've never met it.
+== wait
+M .5 think hips | Now we wait. One minute. Two minutes. Three minutes. Eleventy minutes.
+B .6 think think | I say the plate wins. That jumper is the hottest thing I own.
+M .6 sus hips | I say the plate, too.
+H .6 smile open | I don't know. That's why we're looking.
+B .5 oh point | The plate one is making a puddle.
+M .8 shock down | It's gone! The plate one is all gone!
+H .8 oh open | So what about the jumper one?
+B .5 sad down | It'll be soup by now. Woolly soup.
+M .9 shock both | It's still here! It's hardly melted at all!
+B .9 shock up | My jumper is cold inside!
+== why
+H .8 star both | The jumper doesn't make heat! It only slows heat down!
+B .6 think think | So when I wear it, my warm can't get out.
+M .7 oh open | And when an ice cube wears it, the warm can't get in!
+H .8 happy both | It's not a hot jumper. It's a stay the same jumper!
+B .7 joy hips | I always said it was clever.
+M .9 shock up | Snowdrop! Quick!
+== race
+M .8 determined point | Wrap her up! Gently! Gently!
+B .7 determined both | Tuck in her corners!
+H .9 shock point | Listen! The ice cream cart!
+M .9 shock up | It's early! It's going past the bottom of the hill!
+B .9 determined point | Run!
+H .8 determined both | Keep her level!
+B .8 ouch both | I'm running with no jumper on! It's very breezy!
+M .9 plead up | Wait! Please wait!
+H .5 sad down | It's gone.
+B .4 sad down | We missed it.
+== quiet
+M .4 sad heart | She's as small as a button.
+H .4 sad down | I'm sorry, Mimi. We slowed it down. But we couldn't stop it.
+M .3 sad hug | When she's gone, winter's gone. And I won't have any of it left.
+B .3 sad heart | What was the best bit of winter?
+M .4 smile heart | The last day. It was so quiet. And there she was, all by herself, in the snow.
+B .4 smile heart | You've still got that bit. You just gave it to me.
+H .4 smile open | Mimi? In all this time, have you ever smelled her?
+M .4 oh down | No. I couldn't. She was always behind the ice.
+M .5 smile heart | Maybe I was keeping her so safe that I never got to meet her.
+M .4 smile open | It's all right, Snowdrop. You can come out now.
+== bloom
+B .4 oh down | Drip.
+H .4 oh down | Drip.
+M .4 oh heart | Drop.
+M .5 joy heart | Oh. She smells like the very first day of spring.
+H .5 smile open | I can smell it, too.
+B .6 smile heart | She smells like snow that's changed its mind.
+M .6 happy open | Let's put her in a little water, by the window.
+== end
+B .5 ouch down | It's still too hot, though.
+H .6 smile open | At least you've got your jumper off.
+M .6 grin open | Your jumper! Here. It's been hugging ice all day.
+B .7 oh down | It's cold. It's wet. It's...
+B .9 joy cheer | It's the best jumper in the world!
+H .7 laugh both | It's still your whole personality!
+B .6 smug hips | Yes. But now it's a cool one.
+== card
+H .8 happy open | Your turn! Wrap one ice cube in a woolly sock, and leave one on a plate. Which one lasts longer?

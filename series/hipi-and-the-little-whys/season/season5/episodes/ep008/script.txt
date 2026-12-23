@@ -1,0 +1,105 @@
+== open
+M .8 determined point | Careful! Careful! It's the biggest pumpkin in the world!
+H .7 star both | It'll be the best lantern ever! We'll light it at the very top of the hill!
+B .6 think up | The very top? That top? Up there?
+M .7 happy hips | When the first star comes out, everybody will see it for miles!
+H .7 happy open | So we'll all push together. Ready?
+B .8 determined hips | No need. I'll do it. All by myself.
+M .5 sus down | All by yourself?
+B .8 smug hips | I'm the strongest. It's my job. You two go up and get the bench ready.
+H .6 oh open | Are you sure, Buddy?
+B .8 grin hips | It's a vegetable. How hard can it be?
+== first
+B .8 determined both | Come on, pumpkin. Just you and me.
+B .8 ouch both | Heave! And heave! And heave!
+B .7 grin both | See? Easy. I could do this with my eyes shut.
+B .9 shock up | I shouldn't have shut my eyes!
+== tries
+B .7 determined point | Right. This time, I'll run at it.
+B .8 ouch both | Why are you like this?
+B .7 determined both | This time, I'll pull it.
+B .6 gulp both | Nice pumpkin. Stay. Stay.
+B .9 shock up | It doesn't know stay!
+H .7 oh open | Buddy! Do you want some help?
+B .7 grin hips | No, thank you! It's all going very well!
+M .6 deadpan hips | You're underneath it.
+B .5 deadpan down | I'm having a rest. Underneath it.
+== watch
+M .5 sad down | Why won't he let us help?
+H .5 sad think | I don't know. But look how steep it is. He's going straight up.
+M .6 think point | When I come up the hill, I don't go straight. I follow the snails.
+H .6 oh open | The snails go round and round.
+M .5 smile open | It's longer. But my legs never complain.
+H .9 star point | I see a why!
+== test
+H .7 happy open | One little cart. One bag of apples. And a spring, to show how hard we're pulling.
+M .7 determined open | First, straight up the steep side.
+H .7 shock point | Look at the spring! It's stretched right out!
+M .7 determined open | Now, up the long, gentle side.
+H .8 star point | It's hardly stretched at all!
+M .7 oh both | But it's the same apples! And the same top!
+H .7 happy open | It's further to go. But every step is easier!
+M .7 star both | You swap one big push for lots of little ones!
+== quiet
+H .5 smile open | Buddy? We found something out.
+B .4 sad hug | I can't do it. I've tried nine times.
+B .3 sad hug | Don't tell anybody.
+M .4 smile open | We are anybody. We already know.
+B .3 sad hug | I'm the strong one. You find the whys. Mimi's got the plans. I carry things.
+B .3 sad down | If I can't carry things, what am I for?
+H .4 sad heart | Buddy. We don't keep you for carrying.
+M .4 smile heart | You're for biscuits. And for warm. And for saying the wrong thing at the right time.
+B .4 oh down | I do do that.
+H .4 smile open | Remember what you told me, with the kite string?
+B .4 think down | Somebody has to hold on. At both ends.
+H .5 smile heart | So let us have an end.
+B .5 smile open | Will you help me? Please?
+M .7 joy cheer | I thought you'd never ask!
+== ramp
+M .8 determined point | Not straight up! Round the side! Follow the snail path!
+B .7 ouch both | It's a much longer way!
+H .7 determined both | But is it easier?
+B .8 shock both | It is! It's rolling! It's nearly being friendly!
+M .8 happy point | Keep going! Round the bend!
+B .8 joy both | Hello, snails! Excuse us!
+H .8 shock up | Stop! There's a wall!
+== wall
+B .5 deadpan down | There isn't a path. It just goes up.
+M .7 think think | We can't roll it. We'll have to lift it.
+B .6 sad down | Nobody can lift that. Not even me.
+H .7 think point | What if we had a rope? Over that branch?
+B .6 oh think | So I pull down, and the pumpkin goes up?
+M .7 star both | Pulling down is easier! You can use your whole self!
+B .8 smug hips | I've got quite a lot of whole self.
+B .8 ouch both | Heave! Oh. I'm going up, and the pumpkin isn't.
+H .7 laugh open | Because it's heavier than you are!
+M .8 determined up | Then hold on! We're coming, too!
+== lift
+H .9 determined both | One dog!
+M .9 determined both | Plus one hippo!
+B .9 determined both | Plus one Mimi!
+H .9 joy both | It's going up!
+B .9 joy both | We're heavier than a pumpkin!
+M .8 determined point | Nearly! Nearly! Nearly there!
+== top
+H .7 joy cheer | We did it!
+B .6 smile heart | We did it. That's a much better word than I.
+M .8 shock up | The first star! Quick, light the lantern!
+H .6 happy open | Who's got the spoon, to scoop it out?
+B .6 oh think | I thought you had the spoon.
+M .6 oh down | I thought you had the spoon.
+H .6 deadpan down | The spoon's at the bottom.
+B .7 determined hips | I'll get it! No. Wait. We'll get it.
+M .8 shock point | Who's holding the pumpkin?
+B .9 shock both | Nobody's holding the pumpkin!
+== end
+H .7 ouch both | It went all the way down.
+M .6 oh point | And it's stopped right by our front door.
+B .6 oh open | And it's cracked open. There's a hole in it.
+H .8 star both | It's already a lantern!
+M .7 joy heart | It looks like it's laughing.
+B .5 smile heart | It is a nice view from here.
+H .5 smile open | Buddy? Shall we carry it back up?
+B .7 grin hips | It's a vegetable. It can walk.
+== card
+H .8 happy open | Your turn! Make a ramp out of a book. Is it easier to push a toy up a steep one, or a gentle one?

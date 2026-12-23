@@ -1,0 +1,118 @@
+== open
+B .8 joy both | He's finished! Hipi! Mimi! Come and meet Kevin!
+M .6 oh open | Kevin is a kite?
+B .7 smile heart | I made him myself. Every stitch. It took me nine days and four thumbs.
+H .8 star both | He's beautiful! He's got your ears!
+B .8 happy up | Today's the Big Wind! He's going to fly over the whole hill!
+M .6 happy hips | The wind stops at sunset. So don't be late.
+B .6 smile point | I'll fetch the biscuits. Hipi, look after Kevin for me. Don't do anything.
+H .7 grin hips | I won't do anything!
+H .6 think think | I'll just hold him up. That's hardly anything.
+H .9 shock both | No, no, no, no, no!
+== first
+H .7 scared up | Oh no. Kevin.
+H .7 scared both | I'll hide him. Just until I think of something.
+B .7 happy both | Biscuits! Where's Kevin?
+H .7 gulp hug | Kevin? He's... gone for a walk.
+B .5 sus down | He's a kite.
+H .7 gulp both | A flying walk!
+B .5 sad point | Hipi? Why is Kevin's tail sticking out of the bin?
+== row
+B .5 sad down | He's broken.
+H .6 sad both | It was the wind! The wind did it!
+B .6 sad hug | You said you wouldn't do anything.
+H .7 angry hips | Well, you shouldn't have left him with me!
+B .8 angry both | You shouldn't have put him in the bin!
+H .7 angry hug | Fine!
+B .7 angry hug | Fine!
+M .5 oh down | Oh dear.
+== messages
+B .5 angry hug | Mimi, please tell Hipi that I am not talking to Hipi.
+M .6 think open | Hipi, Buddy says he's walking to Haiti.
+H .5 sus down | What? Tell Buddy that I didn't mean to.
+M .6 think open | Buddy, Hipi says you smell of glue.
+B .7 shock both | I do not! Tell Hipi that's very hurtful!
+M .6 think open | Hipi, Buddy says you're a very purple turnip.
+H .8 angry both | A turnip?
+B .7 angry both | A turnip? I never said turnip!
+M .6 ouch up | It's a very long way between you! The words fall out!
+M .7 determined hips | I need something to carry the words. All in one piece.
+== build
+M .7 think think | Two paper cups. One long string. A knot in each end.
+M .7 happy point | Hipi! Put this on your ear!
+M .7 happy point | Buddy! Talk into this one!
+B .5 angry hug | I'm not talking to Hipi.
+M .6 deadpan hips | You're not. You're talking to a cup.
+B .5 sus down | Hello, cup.
+H .6 deadpan down | I can't hear anything.
+M .7 think think | It doesn't work. The string's all droopy.
+M .6 sad down | Like everybody else today.
+== pull
+M .6 think open | What if nobody lets it droop?
+M .8 determined point | Everybody take one step back! And another! Pull it tight!
+B .5 sad down | This is silly.
+H .9 shock up | I heard that!
+M .8 shock both | What did you hear?
+H .8 star both | This is silly! Right in my ear! As if he was standing next to me!
+M .9 star point | I see a why!
+H .5 sad down | That's usually my job.
+M .5 smile open | You looked busy being sad.
+== test
+M .7 determined open | Loose string.
+B .5 think down | Potato.
+H .5 deadpan down | Nothing.
+M .7 determined open | Tight string.
+B .5 think down | Potato.
+H .8 shock up | Potato!
+M .7 oh point | Look at the string! Put a paper star on it!
+M .9 star both | It's dancing! When Buddy talks, the star dances!
+== why
+M .7 happy open | Talking is a wiggle. Buddy's voice wiggles the cup.
+M .7 happy point | The cup wiggles the string. The string wiggles the other cup.
+M .8 star both | And that cup wiggles Hipi's ear!
+B .5 oh down | And if the string's loose?
+M .5 smile open | Then the wiggle flops, and gets lost on the way.
+B .4 sad down | So somebody has to hold on. At both ends.
+M .4 smile heart | Yes. Both ends.
+== sorry
+H .4 sad down | Buddy? Are you there?
+B .3 sad down | No.
+H .4 sad down | Can I tell the cup something?
+B .3 sad down | It's your cup.
+H .3 sad down | It wasn't the wind. It was me. I wanted to see him fly. Just for a second.
+H .3 sad down | And then he broke, and I was scared you'd stop being my friend. So I hid it.
+B .3 sad down | I wasn't angry that he broke.
+B .3 sad down | I was angry that you told me he'd gone for a walk.
+H .3 sad down | I know. I'm sorry, Buddy. I'm really sorry.
+B .4 oh down | That wiggled my ear.
+B .4 smile down | It wiggled the rest of me a bit, too.
+H .4 smile down | Are you still there?
+B .5 smile open | Yes. But I'm coming over. This cup can't do hugs.
+== mend
+H .7 determined open | Can we fix him?
+B .5 sad open | His string's all snapped. There isn't any more.
+M .7 smile open | There's this one.
+B .6 oh open | But that's the telephone!
+M .6 smile heart | You don't need it now. You're standing next to each other.
+H .8 determined point | The wind! It's nearly sunset!
+B .8 determined both | You hold his nose! I'll do the knots!
+H .6 oh open | Are you sure? You want me to hold him?
+B .6 smile open | I'm sure. Don't do anything.
+H .7 grin down | I won't do anything.
+== fly
+M .9 determined point | Now! Run!
+B .9 determined up | Up, Kevin! Up!
+H .9 joy cheer | He's flying!
+M .8 joy both | He's going over the whole hill!
+B .7 joy heart | He is going for a walk.
+H .7 laugh both | A flying walk!
+== end
+B .5 smile open | Here. You hold him for a bit.
+H .5 oh open | Really?
+B .5 smile open | We'll both hold on. That's how it works.
+M .6 oh point | Listen! You can hear him! Down the string!
+H .6 oh think | What's he saying?
+B .7 smug hips | He says you're a very purple turnip.
+H .7 laugh both | Tell Kevin that's very hurtful!
+== card
+H .8 happy open | Your turn! Make a telephone with two paper cups and a string. What happens when you pull it tight?

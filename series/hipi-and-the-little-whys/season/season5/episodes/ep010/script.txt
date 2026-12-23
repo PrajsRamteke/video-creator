@@ -1,0 +1,110 @@
+== open
+H .7 happy both | It's nearly finished! The Big Book of Whys!
+M .7 happy point | Why do socks stick? Why do spoons flip? Why do leaves go yellow?
+B .7 smile point | And this page is mine. It's jam.
+H .7 oh open | There's only one page left. The very last one.
+M .7 determined hips | Then it has to be the best why ever. And we have to finish it tonight.
+B .5 oh think | Why tonight?
+M .6 smile open | Because the first snow's coming. And books like to be finished before the snow.
+H .7 happy up | Somebody ask a question! I'll find the answer. I always do!
+B .5 oh up | How many stars are there?
+H .7 grin hips | Easy! There are... There are...
+H .6 gulp down | Give me a minute.
+== first
+M .7 joy both | Let's just count them!
+B .6 happy point | One.
+M .7 happy point | Two! Three! Four! Five!
+B .5 sus down | You've done that one already.
+M .6 sus point | They all look the same! They won't stand still!
+H .7 determined hips | I'll do it. I'll just count very fast.
+H .7 determined point | One two three four five six seven eight nine ten!
+B .5 oh point | That one was an owl.
+H .7 ouch up | You made me lose my place!
+== tools
+H .8 determined point | We need a better way! What have we got?
+B .7 grin open | A spoon. A frog jar. And an empty roll of tape.
+M .6 deadpan hips | That's just the hole.
+H .8 star up | It's not just the hole! It's a window!
+H .7 happy open | I'll look through it at one little piece of sky. How many stars can you see inside?
+M .7 determined up | Nine! No, ten!
+H .8 happy both | So we count how many windows fit across the whole sky!
+B .7 determined point | I'll move the hole. You count the holes.
+M .7 determined point | Forty-eight! Forty-nine! Forty-ten!
+H .7 shock both | Ten stars in every window. That's hundreds and hundreds!
+H .9 joy cheer | I've done it! Write it down! Quick!
+== dark
+B .7 shock down | Oops. That was the lantern.
+M .7 scared both | It's very dark.
+H .5 oh down | Wait. Don't light it yet.
+B .5 oh up | Is it me, or are there more?
+M .7 star up | There are more! They're everywhere! Where did they all come from?
+H .7 oh think | They were there all the time. The lantern was too bright. And our eyes were asleep!
+M .6 oh open | So when it's really dark, your eyes wake up.
+H .6 sad down | Then I counted wrong. There aren't hundreds.
+B .6 oh up | And that cloudy bit. Is that a cloud?
+M .8 shock both | It's not a cloud! It's all stars!
+H .5 sad down | I'll never count all that.
+== stuck
+H .7 angry both | It's no good! I have to start again! Go away, please, I'm thinking!
+B .5 oh down | You don't have to get it right, Hipi.
+H .8 angry both | Yes I do! That's what I'm for!
+M .4 sad down | Oh.
+H .4 sad down | I didn't mean to shout.
+H .4 sad down | I just need to sit over there for a bit.
+== quiet
+M .3 sad heart | Is there room on your hill?
+H .3 sad hug | I'm the one who sees the whys. Everybody knows that.
+H .3 sad hug | And I don't know this one. I don't even know how to know it.
+H .3 sad down | What if I'm not Hipi without the answer?
+B .3 smile heart | I wasn't the strong one. And I was still Buddy.
+M .3 smile heart | I didn't fit my coat. And I was still Mimi.
+B .4 smile open | And we never liked you for the answers.
+H .4 oh down | You didn't?
+M .4 smile open | You say, I see a why. You've never once said, I see an answer.
+B .4 smile open | The why's the good bit. The answer's just where it sits down.
+H .5 smile hug | That's very clever, Buddy.
+B .5 deadpan down | I know. I'm frightened, too.
+== ask
+M .5 think think | Does anybody know? How many there are?
+H .5 smile open | Nobody's ever counted them all. Not even the cleverest people in the world.
+B .6 oh down | Not even with a really big hole?
+H .6 smile open | They've got enormous ones, up on mountains. Every time they look, they find more.
+M .5 oh open | Do they get cross?
+H .7 star both | No. I think they get excited!
+H .7 oh open | Because if you don't know something yet, there's still something left to find.
+B .6 smile think | Yet. That's a good word. It's very small, and it's got a door in it.
+M .8 star point | I see a why!
+H .8 joy heart | What do you see?
+M .7 joy both | We don't know yet. That's our last page!
+== write
+M .7 determined open | How many stars are there? We don't know yet.
+B .7 oh both | But the rest of the page is empty.
+H .7 joy open | Good. That's where the next bit goes.
+B .8 star point | Then we'd better not close it!
+== whys
+M .7 happy up | Why is the sky so big?
+B .7 happy up | Why do I sneeze when I look at the moon?
+H .8 joy up | Why does a hug make you warm on the inside?
+M .8 joy up | Why do snails wear hats?
+B .8 joy up | Why is there always a six?
+H .9 joy cheer | We're going to need another book!
+== snow
+B .5 oh up | One of the stars has come down. It's on my nose.
+M .8 joy both | It's snow! It's the first snow!
+H .7 joy up | It looks like the stars are falling.
+M .5 smile heart | Hello, winter. I've been saving you a place.
+B .8 joy cheer | Come on! Let's catch them all!
+H .8 laugh both | How many are there?
+M .7 joy both | One! Two! Three!
+B .7 joy both | Forty-ten!
+H .7 joy both | Nobody knows!
+== end
+H .5 smile heart | Good night, stars. However many you are.
+M .4 sleepy heart | Good night, Hipi. Good night, Buddy.
+B .4 sleepy heart | Good night, everybody. Good night, jam.
+H .5 oh down | Buddy? Are you asleep?
+B .4 asleep down | Yes.
+H .5 smile open | What are you dreaming about?
+B .4 asleep down | I don't know yet.
+== card
+H .8 happy open | Your turn! What's your biggest question? Ask it. Even if nobody knows the answer yet.
