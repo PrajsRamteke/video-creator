@@ -1,0 +1,8 @@
+# Preserve just the provided reference assets when sharing the episode source.
+!/output/
+/output/*
+!/output/thumbnail.png
+!/output/thumbnail.jpg
+!/references/voices/hipi.wav
+!/references/voices/mimi.wav
+!/references/voices/buddy.wav

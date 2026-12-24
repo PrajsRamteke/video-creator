@@ -1,0 +1,1506 @@
+{
+  "title": "Runaway Snowman!",
+  "series": "Hipi and the Little Whys",
+  "season": 6,
+  "episode": 1,
+  "fps": 30,
+  "durationSeconds": 360,
+  "frameCount": 10800,
+  "units": "seconds from first frame. End is exclusive. Spoken onsets are targets.",
+  "shots": [
+    {
+      "id": "S01",
+      "chapter": "1 • Nobody move",
+      "start": 0,
+      "action": "Lens view. Three friends and a snowman squeezed together. Last amber light. Buddy lifts his paw off a red runner. Only the snowman glides out right. Shutter at 00:03 catches three friends looking after him and the last yellow fringe. Dry click, then a squeak.",
+      "dialog": [
+        {
+          "id": "L001",
+          "shot": "S01",
+          "time": 0.2,
+          "speaker": "Mimi",
+          "mood": "whispered command",
+          "words": "Nobody move!",
+          "frame": 6
+        },
+        {
+          "id": "L002",
+          "shot": "S01",
+          "time": 2,
+          "speaker": "Buddy",
+          "mood": "to the escaping hat",
+          "words": "Buttons?",
+          "frame": 60
+        }
+      ],
+      "end": 4
+    },
+    {
+      "id": "S02",
+      "chapter": null,
+      "start": 4,
+      "action": "Snap to the side. The print feeds into a tray. Mimi pops the camera off its low stand as the other two spring right. Two white film dots remain.",
+      "dialog": [
+        {
+          "id": "L003",
+          "shot": "S02",
+          "time": 4.2,
+          "speaker": "Hipi",
+          "mood": "delighted alarm",
+          "words": "Runaway snowman!",
+          "frame": 126
+        }
+      ],
+      "end": 6
+    },
+    {
+      "id": "S03",
+      "chapter": null,
+      "start": 6,
+      "action": "Low three-quarter tracking wide. Mimi left, Buddy bounding, Hipi reaching, Buttons grinning on his red sled. At 00:09 hit the cover composition in stride. A mitten misses by one tassel. Boots kick snow into the lens.",
+      "dialog": [
+        {
+          "id": "L004",
+          "shot": "S03",
+          "time": 6.4,
+          "speaker": "Buddy",
+          "mood": "calling after a friend",
+          "words": "Wait! You forgot your picture!",
+          "frame": 192
+        },
+        {
+          "id": "L005",
+          "shot": "S03",
+          "time": 10,
+          "speaker": "Hipi",
+          "mood": "short effort",
+          "words": "Almost!",
+          "frame": 300
+        }
+      ],
+      "end": 12
+    },
+    {
+      "id": "S04",
+      "chapter": null,
+      "start": 12,
+      "action": "Runner height. Sled noses into a soft drift, sinks and stops. Hipi brakes, Buddy sinks behind him. One brown ear pokes up. A hollow poof, then two plucked notes as the pompom wobbles.",
+      "dialog": [
+        {
+          "id": "L006",
+          "shot": "S04",
+          "time": 14.4,
+          "speaker": "Buddy",
+          "mood": "muffled in powder",
+          "words": "Got him.",
+          "frame": 432
+        }
+      ],
+      "end": 18
+    },
+    {
+      "id": "S05",
+      "chapter": null,
+      "start": 18,
+      "action": "Over Mimi’s glasses back at the stand. Tilt the developing print until the scarf tip resolves. Buddy compares it with the real fringe. A match cut makes the two tips touch.",
+      "dialog": [
+        {
+          "id": "L007",
+          "shot": "S05",
+          "time": 18.4,
+          "speaker": "Mimi",
+          "mood": "appraising",
+          "words": "Three lovely faces.",
+          "frame": 552
+        },
+        {
+          "id": "L008",
+          "shot": "S05",
+          "time": 21,
+          "speaker": "Buddy",
+          "mood": "formally",
+          "words": "And the end of a scarf.",
+          "frame": 630
+        }
+      ],
+      "end": 24
+    },
+    {
+      "id": "S06",
+      "chapter": null,
+      "start": 24,
+      "action": "Wide by the clubhouse porch. Hipi opens a brand-new blue book next to the fat red one. A little paper star falls out of the old book onto the bare first page. Buddy sets the print there, then lifts it again.",
+      "dialog": [
+        {
+          "id": "L009",
+          "shot": "S06",
+          "time": 24.2,
+          "speaker": "Hipi",
+          "mood": "proud",
+          "words": "Our second Big Book of Whys!",
+          "frame": 726
+        },
+        {
+          "id": "L010",
+          "shot": "S06",
+          "time": 27.4,
+          "speaker": "Mimi",
+          "mood": "eager",
+          "words": "First page. First snow.",
+          "frame": 822
+        }
+      ],
+      "end": 30
+    },
+    {
+      "id": "S07",
+      "chapter": null,
+      "start": 30,
+      "action": "Over Buddy’s shoulder. In the snow beside the book he draws three small heads, then a fourth with a carrot. He nestles his paw print next to the fourth. His tail thumps steadily.",
+      "dialog": [
+        {
+          "id": "L011",
+          "shot": "S07",
+          "time": 30.3,
+          "speaker": "Buddy",
+          "mood": "matter of fact",
+          "words": "I made Buttons out of last night’s stars.",
+          "frame": 909
+        },
+        {
+          "id": "L012",
+          "shot": "S07",
+          "time": 34,
+          "speaker": "Buddy",
+          "mood": "softly",
+          "words": "Right here. By me.",
+          "frame": 1020
+        }
+      ],
+      "end": 36
+    },
+    {
+      "id": "S08",
+      "chapter": null,
+      "start": 36,
+      "action": "Macro on the camera. Two white dots on the side. Mimi puts the camera down and flips a round red lens cap onto the smooth path. It skims onto a flat green mat with a yellow daisy and slows to rest. A very distinct shhh–frrp.",
+      "dialog": [
+        {
+          "id": "L013",
+          "shot": "S08",
+          "time": 36.2,
+          "speaker": "Mimi",
+          "mood": "counting the dots",
+          "words": "Two pictures left.",
+          "frame": 1086
+        },
+        {
+          "id": "L014",
+          "shot": "S08",
+          "time": 39.1,
+          "speaker": "Hipi",
+          "mood": "making a promise",
+          "words": "All four of us. I promise.",
+          "frame": 1173
+        }
+      ],
+      "end": 42
+    },
+    {
+      "id": "S09",
+      "chapter": "2 • A very good tail",
+      "start": 42,
+      "action": "Profile wide. The three tow Buttons uphill to the posing spot. Hipi holds the sled. A breeze lifts the scarf. Buddy narrows one eye and sights along the wool like a sea captain.",
+      "dialog": [
+        {
+          "id": "L015",
+          "shot": "S09",
+          "time": 42.3,
+          "speaker": "Buddy",
+          "mood": "sudden certainty",
+          "words": "Aha! I know why he got away.",
+          "frame": 1269
+        }
+      ],
+      "end": 48
+    },
+    {
+      "id": "S10",
+      "chapter": null,
+      "start": 48,
+      "action": "From behind the yellow fringe. Buddy spreads it like a sail, leans into the wind and gets a face full of knitting. Springy bass slides up and cuts out.",
+      "dialog": [
+        {
+          "id": "L016",
+          "shot": "S10",
+          "time": 48.2,
+          "speaker": "Buddy",
+          "mood": "grandly",
+          "words": "He’s a boat! That’s his sail!",
+          "frame": 1446
+        },
+        {
+          "id": "L017",
+          "shot": "S10",
+          "time": 52,
+          "speaker": "Mimi",
+          "mood": "suppressing a giggle",
+          "words": "A snowboat?",
+          "frame": 1560
+        }
+      ],
+      "end": 54
+    },
+    {
+      "id": "S11",
+      "chapter": null,
+      "start": 54,
+      "action": "Tight on Buddy winding the scarf snug. He tucks the end in with one careful claw. Hipi still holds the runner. The wind drops. Every pine tip goes still.",
+      "dialog": [
+        {
+          "id": "L018",
+          "shot": "S11",
+          "time": 54.4,
+          "speaker": "Buddy",
+          "mood": "confidential",
+          "words": "There. No more sailing, Captain Buttons.",
+          "frame": 1632
+        }
+      ],
+      "end": 60
+    },
+    {
+      "id": "S12",
+      "chapter": null,
+      "start": 60,
+      "action": "Mimi docks the camera. Side insert of two film dots. Ring the three amber timer lights at 01:02, 01:05 and 01:08. Cut with the first ping to her scampering into place.",
+      "dialog": [
+        {
+          "id": "L019",
+          "shot": "S12",
+          "time": 60.2,
+          "speaker": "Mimi",
+          "mood": "buoyant",
+          "words": "Ready for picture two?",
+          "frame": 1806
+        },
+        {
+          "id": "L020",
+          "shot": "S12",
+          "time": 63,
+          "speaker": "Buddy",
+          "mood": "saluting",
+          "words": "Aye aye!",
+          "frame": 1890
+        }
+      ],
+      "end": 66
+    },
+    {
+      "id": "S13",
+      "chapter": null,
+      "start": 66,
+      "action": "Lens view. Hipi lets go. Sled creeps right, scarf still tucked. Buddy dives behind Buttons to grab a runner. His head disappears. Click at 01:09. A tail sticks up over the red hat.",
+      "dialog": [
+        {
+          "id": "L021",
+          "shot": "S13",
+          "time": 66.2,
+          "speaker": "Hipi",
+          "mood": "under the breath",
+          "words": "He’s doing it again.",
+          "frame": 1986
+        },
+        {
+          "id": "L022",
+          "shot": "S13",
+          "time": 68.1,
+          "speaker": "Buddy",
+          "mood": "effort",
+          "words": "Oop!",
+          "frame": 2043
+        }
+      ],
+      "end": 72
+    },
+    {
+      "id": "S14",
+      "chapter": null,
+      "start": 72,
+      "action": "Tight on the second print sliding out. Three faces, counting the snowman. The tail seems to grow straight out of his red hat. Match to Buddy’s actual tail wagging behind the print.",
+      "dialog": [
+        {
+          "id": "L023",
+          "shot": "S14",
+          "time": 72.3,
+          "speaker": "Mimi",
+          "mood": "puzzled",
+          "words": "Since when do snowmen have tails?",
+          "frame": 2169
+        },
+        {
+          "id": "L024",
+          "shot": "S14",
+          "time": 75.8,
+          "speaker": "Buddy",
+          "mood": "initially proud",
+          "words": "Oh! That’s mine!",
+          "frame": 2274
+        }
+      ],
+      "end": 78
+    },
+    {
+      "id": "S15",
+      "chapter": null,
+      "start": 78,
+      "action": "Top down. Set both prints beside the four heads drawn in snow. Buddy matches each face with a paw. His paw stops at the empty place beside Buttons. One film dot remains.",
+      "dialog": [
+        {
+          "id": "L025",
+          "shot": "S15",
+          "time": 78.3,
+          "speaker": "Hipi",
+          "mood": "quiet realisation",
+          "words": "We got Buttons.",
+          "frame": 2349
+        },
+        {
+          "id": "L026",
+          "shot": "S15",
+          "time": 81,
+          "speaker": "Buddy",
+          "mood": "trying to sound cheerful",
+          "words": "You got a bit of me.",
+          "frame": 2430
+        }
+      ],
+      "end": 84
+    },
+    {
+      "id": "S16",
+      "chapter": null,
+      "start": 84,
+      "action": "Low through the runners. Buddy tests holding on from behind. His ears flatten against the sled. Hipi looks at the one remaining dot, then kneels. Strings thin to just room tone and soft wind.",
+      "dialog": [
+        {
+          "id": "L027",
+          "shot": "S16",
+          "time": 84.3,
+          "speaker": "Mimi",
+          "mood": "careful",
+          "words": "One picture left.",
+          "frame": 2529
+        },
+        {
+          "id": "L028",
+          "shot": "S16",
+          "time": 87,
+          "speaker": "Buddy",
+          "mood": "offering a solution",
+          "words": "I can hold him again.",
+          "frame": 2610
+        }
+      ],
+      "end": 90
+    },
+    {
+      "id": "S17",
+      "chapter": null,
+      "start": 90,
+      "action": "Close on Buddy. With one paw he takes the second print. Mimi braces the sled in his place. The other paw traces the little patch of space where his face should be.",
+      "dialog": [
+        {
+          "id": "L029",
+          "shot": "S17",
+          "time": 90.4,
+          "speaker": "Buddy",
+          "mood": "brave little joke",
+          "words": "It’s a very good tail.",
+          "frame": 2712
+        }
+      ],
+      "end": 96
+    },
+    {
+      "id": "S18",
+      "chapter": null,
+      "start": 96,
+      "action": "Eye-level two-shot. Hipi sits close and lays a hand on the green shoulder. At 01:39 match the quiet reference. Buddy looks down, breath catches. Leave room after the last word.",
+      "dialog": [
+        {
+          "id": "L030",
+          "shot": "S18",
+          "time": 96.6,
+          "speaker": "Buddy",
+          "mood": "barely above a whisper",
+          "words": "I wanted one with my face in it.",
+          "frame": 2898
+        }
+      ],
+      "end": 102
+    },
+    {
+      "id": "S19",
+      "chapter": null,
+      "start": 102,
+      "action": "Hold the eyeline, then reverse to Hipi at Buddy’s height. Hipi turns the print so both can see. Hipi covers the tail with one thumb, then points gently to Buddy’s nose.",
+      "dialog": [
+        {
+          "id": "L031",
+          "shot": "S19",
+          "time": 103,
+          "speaker": "Hipi",
+          "mood": "gentle",
+          "words": "That’s my favourite bit of you.",
+          "frame": 3090
+        }
+      ],
+      "end": 108
+    },
+    {
+      "id": "S20",
+      "chapter": null,
+      "start": 108,
+      "action": "Mimi’s view. Buddy peeks over the print. Hipi moves shoulder to shoulder with him. Together they look down at Mimi’s paws holding the runner. Buddy pockets the print. One soft plucked note returns.",
+      "dialog": [
+        {
+          "id": "L032",
+          "shot": "S20",
+          "time": 108.3,
+          "speaker": "Hipi",
+          "mood": "quietly determined",
+          "words": "We need something else to hold him.",
+          "frame": 3249
+        },
+        {
+          "id": "L033",
+          "shot": "S20",
+          "time": 112,
+          "speaker": "Buddy",
+          "mood": "looking around",
+          "words": "Something with paws?",
+          "frame": 3360
+        }
+      ],
+      "end": 114
+    },
+    {
+      "id": "S21",
+      "chapter": "3 • The little red clue",
+      "start": 114,
+      "action": "At paw height Buddy notices the lens cap on the daisy. He flicks it back up the smooth path. It reverses downhill, hisses over the snow and slows on the mat. His ear uncurls on the frrp.",
+      "dialog": [
+        {
+          "id": "L034",
+          "shot": "S21",
+          "time": 114.2,
+          "speaker": "Mimi",
+          "mood": "pointing with her chin",
+          "words": "There’s my lens cap!",
+          "frame": 3426
+        },
+        {
+          "id": "L035",
+          "shot": "S21",
+          "time": 118.2,
+          "speaker": "Buddy",
+          "mood": "to the cap",
+          "words": "You stayed.",
+          "frame": 3546
+        }
+      ],
+      "end": 120
+    },
+    {
+      "id": "S22",
+      "chapter": null,
+      "start": 120,
+      "action": "Use the cap’s curved rim to frame a reflection of the red runner. Focus to Hipi’s eyes, then the mat. Hipi picks up the cap. Three bright notes up.",
+      "dialog": [
+        {
+          "id": "L036",
+          "shot": "S22",
+          "time": 120.3,
+          "speaker": "Hipi",
+          "mood": "recognition",
+          "words": "I see a why!",
+          "frame": 3609
+        },
+        {
+          "id": "L037",
+          "shot": "S22",
+          "time": 122.5,
+          "speaker": "Hipi",
+          "mood": "curious",
+          "words": "Why does it slide here, but stop there?",
+          "frame": 3675
+        }
+      ],
+      "end": 126
+    },
+    {
+      "id": "S23",
+      "chapter": null,
+      "start": 126,
+      "action": "Overhead wide. They park the sled in the soft drift. Mimi smooths two parallel short lanes down the same gentle slope. Buddy lays a twig across both as a starting mark. The daisy mat lies flush halfway down one lane.",
+      "dialog": [
+        {
+          "id": "L038",
+          "shot": "S23",
+          "time": 126.5,
+          "speaker": "Mimi",
+          "mood": "inviting play",
+          "words": "Let’s give that cap another ride.",
+          "frame": 3795
+        }
+      ],
+      "end": 132
+    },
+    {
+      "id": "S24",
+      "chapter": null,
+      "start": 132,
+      "action": "Side insert, almost level with the snow. Hipi holds the cap flat at the twig on the bare lane. Buddy’s nose inches forwards. Nose, cap and twig line up.",
+      "dialog": [
+        {
+          "id": "L039",
+          "shot": "S24",
+          "time": 132.3,
+          "speaker": "Buddy",
+          "mood": "being an umpire",
+          "words": "No pushing.",
+          "frame": 3969
+        },
+        {
+          "id": "L040",
+          "shot": "S24",
+          "time": 135,
+          "speaker": "Hipi",
+          "mood": "solemn",
+          "words": "Just letting go.",
+          "frame": 4050
+        }
+      ],
+      "end": 138
+    },
+    {
+      "id": "S25",
+      "chapter": null,
+      "start": 138,
+      "action": "Locked profile. Fingers open vertically. Follow the red cap travelling well past the daisy in the adjacent lane. A long glassy shhhhh. It coasts onto the flat and slows. Buddy plants a blue berry twig there.",
+      "dialog": [
+        {
+          "id": "L041",
+          "shot": "S25",
+          "time": 139,
+          "speaker": "Buddy",
+          "mood": "stretch the vowel",
+          "words": "Wheeeee!",
+          "frame": 4170
+        },
+        {
+          "id": "L042",
+          "shot": "S25",
+          "time": 142.1,
+          "speaker": "Mimi",
+          "mood": "surprised",
+          "words": "All the way over there!",
+          "frame": 4263
+        }
+      ],
+      "end": 144
+    },
+    {
+      "id": "S26",
+      "chapter": null,
+      "start": 144,
+      "action": "Overhead. Retrieve the same cap. Same start, other lane, daisy ahead. Mimi addresses the viewer. Leave three clear seconds for a guess, with Buddy’s pupils darting between the mat and the far twig.",
+      "dialog": [
+        {
+          "id": "L043",
+          "shot": "S26",
+          "time": 144.1,
+          "speaker": "Mimi",
+          "mood": "to the child",
+          "words": "Where will it stop this time?",
+          "frame": 4323
+        }
+      ],
+      "end": 150
+    },
+    {
+      "id": "S27",
+      "chapter": null,
+      "start": 150,
+      "action": "Exact same profile and scale. Release. Matching initial glide. The cap crosses the green edge cleanly, slows through the fibres and settles on a yellow petal. Shhh–frrp. Buddy, expecting more, keeps following nothing.",
+      "dialog": [
+        {
+          "id": "L044",
+          "shot": "S27",
+          "time": 150.6,
+          "speaker": "Buddy",
+          "mood": "a note cut short",
+          "words": "Whee…",
+          "frame": 4518
+        },
+        {
+          "id": "L045",
+          "shot": "S27",
+          "time": 154.3,
+          "speaker": "Buddy",
+          "mood": "doubling back",
+          "words": "Oh!",
+          "frame": 4629
+        }
+      ],
+      "end": 156
+    },
+    {
+      "id": "S28",
+      "chapter": null,
+      "start": 156,
+      "action": "Macro tracking backwards from the stopped cap to Buddy’s paw. He slides a pad along the snow and across the mat. The weave bends under it. A tiny squeak. He rubs the same patch twice.",
+      "dialog": [
+        {
+          "id": "L046",
+          "shot": "S28",
+          "time": 156.3,
+          "speaker": "Buddy",
+          "mood": "interested",
+          "words": "My paw slides here.",
+          "frame": 4689
+        },
+        {
+          "id": "L047",
+          "shot": "S28",
+          "time": 159.2,
+          "speaker": "Buddy",
+          "mood": "pressing down",
+          "words": "Here it gets all tuggy.",
+          "frame": 4776
+        }
+      ],
+      "end": 162
+    },
+    {
+      "id": "S29",
+      "chapter": null,
+      "start": 162,
+      "action": "High wide. Swap the mat to the other lane. Leave the blue twig exactly where it was. Hipi returns the cap to the very first start. Mimi flattens the mat edge with a boot.",
+      "dialog": [
+        {
+          "id": "L048",
+          "shot": "S29",
+          "time": 162.3,
+          "speaker": "Hipi",
+          "mood": "testing an idea",
+          "words": "What if we move the mat?",
+          "frame": 4869
+        },
+        {
+          "id": "L049",
+          "shot": "S29",
+          "time": 165.4,
+          "speaker": "Mimi",
+          "mood": "teasing",
+          "words": "Think we can fool it?",
+          "frame": 4962
+        }
+      ],
+      "end": 168
+    },
+    {
+      "id": "S30",
+      "chapter": null,
+      "start": 168,
+      "action": "Return to the original profile. Lift fingers. Cap slows on the daisy in its new lane. Buddy had stationed himself at the distant twig. His jaw drops. Let the short frrp finish alone.",
+      "dialog": [
+        {
+          "id": "L050",
+          "shot": "S30",
+          "time": 171.3,
+          "speaker": "Buddy",
+          "mood": "calling from far away",
+          "words": "It stopped at the flower again!",
+          "frame": 5139
+        }
+      ],
+      "end": 174
+    },
+    {
+      "id": "S31",
+      "chapter": null,
+      "start": 174,
+      "action": "Extreme close-up down at mat level. A transparent side cutaway shows the curved underside sliding across compressing loops. A few snow grains roll on. Come back to the real cap with a soft wool sound.",
+      "dialog": [
+        {
+          "id": "L051",
+          "shot": "S31",
+          "time": 174.3,
+          "speaker": "Mimi",
+          "mood": "discovering",
+          "words": "The mat rubs against the cap.",
+          "frame": 5229
+        },
+        {
+          "id": "L052",
+          "shot": "S31",
+          "time": 177.4,
+          "speaker": "Hipi",
+          "mood": "soft emphasis",
+          "words": "That slows it down.",
+          "frame": 5322
+        }
+      ],
+      "end": 180
+    },
+    {
+      "id": "S32",
+      "chapter": null,
+      "start": 180,
+      "action": "Two-shot across the lane. Buddy slides a paw slowly against Hipi’s palm. Hipi feels the tug. They change direction, then both look back at the stopped cap.",
+      "dialog": [
+        {
+          "id": "L053",
+          "shot": "S32",
+          "time": 180.2,
+          "speaker": "Hipi",
+          "mood": "one new word",
+          "words": "That tug is called friction.",
+          "frame": 5406
+        },
+        {
+          "id": "L054",
+          "shot": "S32",
+          "time": 183.2,
+          "speaker": "Buddy",
+          "mood": "savouring the sound",
+          "words": "Friction. Frrr…",
+          "frame": 5496
+        }
+      ],
+      "end": 186
+    },
+    {
+      "id": "S33",
+      "chapter": null,
+      "start": 186,
+      "action": "Over Hipi’s shoulder. Tilt from yellow petal under the red cap to red sled in the drift. Buddy holds up the cap so it appears to be wearing the snowman’s hat.",
+      "dialog": [
+        {
+          "id": "L055",
+          "shot": "S33",
+          "time": 186.2,
+          "speaker": "Mimi",
+          "mood": "following the match",
+          "words": "This mat grips the cap better than the snow.",
+          "frame": 5586
+        },
+        {
+          "id": "L056",
+          "shot": "S33",
+          "time": 190.3,
+          "speaker": "Buddy",
+          "mood": "a plan",
+          "words": "What about a sled?",
+          "frame": 5709
+        }
+      ],
+      "end": 192
+    },
+    {
+      "id": "S34",
+      "chapter": "4 • A place for Buddy",
+      "start": 192,
+      "action": "Wide from the porch. Unwind the scarf. Lift Buttons and his sled out of the drift together. Buddy hugs the green mat, then rolls it out just downhill of the posing spot. Two flicks of the corners sync to snare brushes.",
+      "dialog": [
+        {
+          "id": "L057",
+          "shot": "S34",
+          "time": 192.2,
+          "speaker": "Hipi",
+          "mood": "energised",
+          "words": "Let’s try it with Buttons.",
+          "frame": 5766
+        },
+        {
+          "id": "L058",
+          "shot": "S34",
+          "time": 195.3,
+          "speaker": "Mimi",
+          "mood": "guarding the camera",
+          "words": "Practice first. Save our last picture.",
+          "frame": 5859
+        }
+      ],
+      "end": 198
+    },
+    {
+      "id": "S35",
+      "chapter": null,
+      "start": 198,
+      "action": "Insert. Put the lens cap back on for rehearsal. Buddy pats the daisy. Hipi steadies the sled at a twig only a short glide uphill. Mimi smooths the mat flat against the packed surface.",
+      "dialog": [
+        {
+          "id": "L059",
+          "shot": "S35",
+          "time": 198.4,
+          "speaker": "Buddy",
+          "mood": "to the flower",
+          "words": "Can you hold my snowman for me?",
+          "frame": 5952
+        }
+      ],
+      "end": 204
+    },
+    {
+      "id": "S36",
+      "chapter": null,
+      "start": 204,
+      "action": "From inside the red curl, frame three hopeful faces. Hipi opens both hands. The sled slides across the seam without a bump. Frrrp. Scarf swings forward. The pompom does one extra bob.",
+      "dialog": [
+        {
+          "id": "L060",
+          "shot": "S36",
+          "time": 204.2,
+          "speaker": "Hipi",
+          "mood": "breath held",
+          "words": "Letting go…",
+          "frame": 6126
+        },
+        {
+          "id": "L061",
+          "shot": "S36",
+          "time": 208.5,
+          "speaker": "Mimi",
+          "mood": "in wonder",
+          "words": "Look at that.",
+          "frame": 6255
+        }
+      ],
+      "end": 210
+    },
+    {
+      "id": "S37",
+      "chapter": null,
+      "start": 210,
+      "action": "Medium. Buddy checks behind Buttons, under the curl, behind himself. Both of Hipi’s hands are up. Both of Mimi’s are up. Buddy looks suspiciously at his own paws and lifts those too.",
+      "dialog": [
+        {
+          "id": "L062",
+          "shot": "S37",
+          "time": 210.1,
+          "speaker": "Buddy",
+          "mood": "counting",
+          "words": "Nobody’s holding him.",
+          "frame": 6303
+        },
+        {
+          "id": "L063",
+          "shot": "S37",
+          "time": 213.4,
+          "speaker": "Buddy",
+          "mood": "astonished",
+          "words": "I’m not holding him!",
+          "frame": 6402
+        }
+      ],
+      "end": 216
+    },
+    {
+      "id": "S38",
+      "chapter": null,
+      "start": 216,
+      "action": "Lens axis, cut to their side so the viewer sees the problem. Buddy slips into the old space by Hipi. Buttons has stopped just beyond the right edge of the picture. Mimi uncaps the camera and peers through the finder.",
+      "dialog": [
+        {
+          "id": "L064",
+          "shot": "S38",
+          "time": 216.4,
+          "speaker": "Mimi",
+          "mood": "one eye shut",
+          "words": "I’ve got Buddy. I’ve got Hipi…",
+          "frame": 6492
+        },
+        {
+          "id": "L065",
+          "shot": "S38",
+          "time": 220.1,
+          "speaker": "Mimi",
+          "mood": "dry",
+          "words": "Half a carrot.",
+          "frame": 6603
+        }
+      ],
+      "end": 222
+    },
+    {
+      "id": "S39",
+      "chapter": null,
+      "start": 222,
+      "action": "Finder insert. Pan right until Buttons fits. Buddy disappears left. Pan left. Carrot again. On the third pan Buddy leans in from the wrong side. A bassoon answers the pan in the opposite direction.",
+      "dialog": [
+        {
+          "id": "L066",
+          "shot": "S39",
+          "time": 222.3,
+          "speaker": "Buddy",
+          "mood": "popping in",
+          "words": "Hello!",
+          "frame": 6669
+        },
+        {
+          "id": "L067",
+          "shot": "S39",
+          "time": 225.3,
+          "speaker": "Buddy",
+          "mood": "popping out",
+          "words": "Goodbye!",
+          "frame": 6759
+        }
+      ],
+      "end": 228
+    },
+    {
+      "id": "S40",
+      "chapter": null,
+      "start": 228,
+      "action": "High wide. Hipi starts to move the heavy snowman, stops, sees the little tripod and raises one eyebrow. Buddy has already lifted the tripod with one paw. Hold their shared look.",
+      "dialog": [
+        {
+          "id": "L068",
+          "shot": "S40",
+          "time": 228.3,
+          "speaker": "Hipi",
+          "mood": "thinking aloud",
+          "words": "We could move the whole snowman…",
+          "frame": 6849
+        },
+        {
+          "id": "L069",
+          "shot": "S40",
+          "time": 231.5,
+          "speaker": "Buddy",
+          "mood": "bright",
+          "words": "Or this little thing!",
+          "frame": 6945
+        }
+      ],
+      "end": 234
+    },
+    {
+      "id": "S41",
+      "chapter": null,
+      "start": 234,
+      "action": "Boot-level lateral dolly. They back the stand away on the flat porch, step by step. In the finder, four chalk-like corners now surround the entire daisy and three sets of footprints. No letters or UI outside the finder.",
+      "dialog": [
+        {
+          "id": "L070",
+          "shot": "S41",
+          "time": 234.2,
+          "speaker": "Mimi",
+          "mood": "directing precisely",
+          "words": "Back a bit. A bit more.",
+          "frame": 7026
+        },
+        {
+          "id": "L071",
+          "shot": "S41",
+          "time": 238.3,
+          "speaker": "Mimi",
+          "mood": "pleased",
+          "words": "There!",
+          "frame": 7149
+        }
+      ],
+      "end": 240
+    },
+    {
+      "id": "S42",
+      "chapter": null,
+      "start": 240,
+      "action": "Overhead through the camera strap. Buddy draws a little heart in the snow for his new place beside Buttons. The original three heads plus carrot sketch is visible near the porch beyond it.",
+      "dialog": [
+        {
+          "id": "L072",
+          "shot": "S42",
+          "time": 240.2,
+          "speaker": "Buddy",
+          "mood": "privately to Buttons",
+          "words": "That’s my spot. Don’t let anyone sit there.",
+          "frame": 7206
+        }
+      ],
+      "end": 246
+    },
+    {
+      "id": "S43",
+      "chapter": null,
+      "start": 246,
+      "action": "Tight. A loose clump of snow slips from the hat onto the heart. Buddy gives it a long look. Two twig fingers are already pointing straight at it. No movement from Buttons himself.",
+      "dialog": [
+        {
+          "id": "L073",
+          "shot": "S43",
+          "time": 248.3,
+          "speaker": "Buddy",
+          "mood": "polite but firm",
+          "words": "Excuse me. I was saving that.",
+          "frame": 7449
+        }
+      ],
+      "end": 252
+    },
+    {
+      "id": "S44",
+      "chapter": null,
+      "start": 252,
+      "action": "Profile. Buddy scoops the clump onto his head like a tiny second hat. Mimi and Hipi snort. A little bounce rolls it off. Mimi checks the final film dot. The score curls into the three timer pitches.",
+      "dialog": [
+        {
+          "id": "L074",
+          "shot": "S44",
+          "time": 252.5,
+          "speaker": "Hipi",
+          "mood": "laughing",
+          "words": "Now there are two of you!",
+          "frame": 7575
+        },
+        {
+          "id": "L075",
+          "shot": "S44",
+          "time": 256,
+          "speaker": "Mimi",
+          "mood": "soft challenge",
+          "words": "Last picture. Ready?",
+          "frame": 7680
+        }
+      ],
+      "end": 258
+    },
+    {
+      "id": "S45",
+      "chapter": "5 • The last click",
+      "start": 258,
+      "action": "Mimi’s point of view. A glint of red. Push in. Buttons is still parked on the daisy. His scarf lies across Buddy’s marked spot. Buddy nearly sits on it, notices, and drapes it over his own shoulder.",
+      "dialog": [
+        {
+          "id": "L076",
+          "shot": "S45",
+          "time": 259,
+          "speaker": "Buddy",
+          "mood": "settling in",
+          "words": "You can share.",
+          "frame": 7770
+        }
+      ],
+      "end": 264
+    },
+    {
+      "id": "S46",
+      "chapter": null,
+      "start": 264,
+      "action": "At the tripod. Mimi puts the cap in her pocket. Hipi pats the snow beside Buddy. Mimi’s smile fades as she sees the gap from the camera to the group. Her boots shuffle.",
+      "dialog": [
+        {
+          "id": "L077",
+          "shot": "S46",
+          "time": 264.3,
+          "speaker": "Mimi",
+          "mood": "trying to sound casual",
+          "words": "It’s quite a long way back.",
+          "frame": 7929
+        },
+        {
+          "id": "L078",
+          "shot": "S46",
+          "time": 267.6,
+          "speaker": "Hipi",
+          "mood": "checking the distance",
+          "words": "Those are a lot of steps.",
+          "frame": 8028
+        }
+      ],
+      "end": 270
+    },
+    {
+      "id": "S47",
+      "chapter": null,
+      "start": 270,
+      "action": "Reverse from the mat. Mimi rehearses a tiny dash towards them as Buddy taps three beats on his knees. On the third beat she’s only halfway. No camera ping, no shutter. She skids to a standstill.",
+      "dialog": [
+        {
+          "id": "L079",
+          "shot": "S47",
+          "time": 270.3,
+          "speaker": "Buddy",
+          "mood": "steady rehearsal count",
+          "words": "One… two… three.",
+          "frame": 8109
+        },
+        {
+          "id": "L080",
+          "shot": "S47",
+          "time": 274.1,
+          "speaker": "Mimi",
+          "mood": "catching her breath",
+          "words": "I’m not in it.",
+          "frame": 8223
+        }
+      ],
+      "end": 276
+    },
+    {
+      "id": "S48",
+      "chapter": null,
+      "start": 276,
+      "action": "Two-shot from Mimi’s height. Buddy looks at the empty space beside him and then at the failed print sticking out of his pocket. His ear lifts before his head does.",
+      "dialog": [
+        {
+          "id": "L081",
+          "shot": "S48",
+          "time": 276.3,
+          "speaker": "Mimi",
+          "mood": "same brave voice Buddy used",
+          "words": "You might get my tail.",
+          "frame": 8289
+        },
+        {
+          "id": "L082",
+          "shot": "S48",
+          "time": 279.7,
+          "speaker": "Buddy",
+          "mood": "quiet recognition",
+          "words": "That’s a very good tail.",
+          "frame": 8391
+        }
+      ],
+      "end": 282
+    },
+    {
+      "id": "S49",
+      "chapter": null,
+      "start": 282,
+      "action": "Buddy steps into her view. He folds the print safely away and offers her the heart he has traced with a paw in the air. Hipi comes in behind and kneels. Brief reprise of the quiet melody.",
+      "dialog": [
+        {
+          "id": "L083",
+          "shot": "S49",
+          "time": 282.3,
+          "speaker": "Buddy",
+          "mood": "warm, decisive",
+          "words": "But I want your face in it.",
+          "frame": 8469
+        },
+        {
+          "id": "L084",
+          "shot": "S49",
+          "time": 286.4,
+          "speaker": "Hipi",
+          "mood": "softly",
+          "words": "All four.",
+          "frame": 8592
+        }
+      ],
+      "end": 288
+    },
+    {
+      "id": "S50",
+      "chapter": null,
+      "start": 288,
+      "action": "Wide across the gap. Buddy measures his long bound against Mimi’s little tracks. Hipi takes the yellow scarf end off Buddy’s shoulder and lets it hang loose. Buddy gives Mimi his place on the heart beside Buttons and backs up to the camera.",
+      "dialog": [
+        {
+          "id": "L085",
+          "shot": "S50",
+          "time": 288.2,
+          "speaker": "Buddy",
+          "mood": "conspiratorial",
+          "words": "You sit here. I’ll do the running.",
+          "frame": 8646
+        },
+        {
+          "id": "L086",
+          "shot": "S50",
+          "time": 292.1,
+          "speaker": "Mimi",
+          "mood": "relieved",
+          "words": "Are you fast?",
+          "frame": 8763
+        }
+      ],
+      "end": 294
+    },
+    {
+      "id": "S51",
+      "chapter": null,
+      "start": 294,
+      "action": "Very low. Buddy settles into a runner’s crouch at the stand. His ear rises like a flag. A cut to his view finds Hipi making space on the other side of Mimi. Hold a breath. No tick yet.",
+      "dialog": [
+        {
+          "id": "L087",
+          "shot": "S51",
+          "time": 294.2,
+          "speaker": "Buddy",
+          "mood": "dead serious",
+          "words": "Once, I caught my own tail.",
+          "frame": 8826
+        }
+      ],
+      "end": 300
+    },
+    {
+      "id": "S52",
+      "chapter": null,
+      "start": 300,
+      "action": "Insert his paw on the timer. First light at 05:00. Pull wide as he launches. Second at 05:03. He plants, bounds and turns, ears trailing. Third at 05:06 on the cut. Leave the middle of this run free of score.",
+      "dialog": [
+        {
+          "id": "L088",
+          "shot": "S52",
+          "time": 300.4,
+          "speaker": "Hipi",
+          "mood": "cheering",
+          "words": "Go, Buddy!",
+          "frame": 9012
+        },
+        {
+          "id": "L089",
+          "shot": "S52",
+          "time": 303.5,
+          "speaker": "Mimi",
+          "mood": "patting snow",
+          "words": "Right here!",
+          "frame": 9105
+        }
+      ],
+      "end": 306
+    },
+    {
+      "id": "S53",
+      "chapter": null,
+      "start": 306,
+      "action": "Camera view. Buddy lands at 05:06, with Mimi on the heart and Hipi leaning in. The gust of his landing flips the scarf over Buddy’s eyes. Mimi lifts it a split second before the click at 05:07. His ears are still in flight. Cut on the click to their held smiles.",
+      "dialog": [
+        {
+          "id": "L090",
+          "shot": "S53",
+          "time": 306.1,
+          "speaker": "Buddy",
+          "mood": "out of breath",
+          "words": "Cheese!",
+          "frame": 9183
+        }
+      ],
+      "end": 312
+    },
+    {
+      "id": "S54",
+      "chapter": null,
+      "start": 312,
+      "action": "From behind the camera we see all three film dots dark. Buddy runs up as the print emerges. He catches it face down. The others peer around both shoulders. Let them hear the rollers wind down.",
+      "dialog": [
+        {
+          "id": "L091",
+          "shot": "S54",
+          "time": 312.5,
+          "speaker": "Buddy",
+          "mood": "eyes shut",
+          "words": "Tell me when I’m in it.",
+          "frame": 9375
+        },
+        {
+          "id": "L092",
+          "shot": "S54",
+          "time": 316,
+          "speaker": "Mimi",
+          "mood": "looking closer",
+          "words": "I see an ear.",
+          "frame": 9480
+        }
+      ],
+      "end": 318
+    },
+    {
+      "id": "S55",
+      "chapter": null,
+      "start": 318,
+      "action": "Macro. Image develops from a faint wash. One ear, two, a nose. Pull back on the first full chord. Four unmistakable faces, Mimi lifting the scarf, Buddy looking straight into the lens. Hold the whole print for three seconds.",
+      "dialog": [
+        {
+          "id": "L093",
+          "shot": "S55",
+          "time": 318.1,
+          "speaker": "Mimi",
+          "mood": "growing delight",
+          "words": "Two ears…",
+          "frame": 9543
+        },
+        {
+          "id": "L094",
+          "shot": "S55",
+          "time": 320.6,
+          "speaker": "Hipi",
+          "mood": "smiling",
+          "words": "There you are.",
+          "frame": 9618
+        }
+      ],
+      "end": 324
+    },
+    {
+      "id": "S56",
+      "chapter": null,
+      "start": 324,
+      "action": "Close on Buddy. He checks each friend against the photograph one by one. He brushes Mimi’s cheek, then taps the tiny version of it. A relieved laugh turns into a group squeeze.",
+      "dialog": [
+        {
+          "id": "L095",
+          "shot": "S56",
+          "time": 324.2,
+          "speaker": "Buddy",
+          "mood": "a little surprised",
+          "words": "There I am.",
+          "frame": 9726
+        },
+        {
+          "id": "L096",
+          "shot": "S56",
+          "time": 327.3,
+          "speaker": "Buddy",
+          "mood": "to Mimi",
+          "words": "There you are, too.",
+          "frame": 9819
+        }
+      ],
+      "end": 330
+    },
+    {
+      "id": "S57",
+      "chapter": null,
+      "start": 330,
+      "action": "Top down on the new book. Hipi fits the good photo to the first page under four paper corners. Buddy passes Mimi his tail print. She stacks it with the scarf print. Buddy gently stops her paw.",
+      "dialog": [
+        {
+          "id": "L097",
+          "shot": "S57",
+          "time": 330.4,
+          "speaker": "Hipi",
+          "mood": "reading the picture",
+          "words": "Our first snow. All four of us.",
+          "frame": 9912
+        },
+        {
+          "id": "L098",
+          "shot": "S57",
+          "time": 334.2,
+          "speaker": "Buddy",
+          "mood": "quickly",
+          "words": "Keep those!",
+          "frame": 10026
+        }
+      ],
+      "end": 336
+    },
+    {
+      "id": "S58",
+      "chapter": null,
+      "start": 336,
+      "action": "Wider over the book. Buddy slips the first two prints into smaller corners on the facing page. His paw traces the path from the yellow scarf, to the tail, to the four friends. The paper star goes between them.",
+      "dialog": [
+        {
+          "id": "L099",
+          "shot": "S58",
+          "time": 336.2,
+          "speaker": "Mimi",
+          "mood": "curious",
+          "words": "Even the one with just your tail?",
+          "frame": 10086
+        },
+        {
+          "id": "L100",
+          "shot": "S58",
+          "time": 339.4,
+          "speaker": "Buddy",
+          "mood": "fond",
+          "words": "That’s how we got to this one.",
+          "frame": 10182
+        }
+      ],
+      "end": 342
+    },
+    {
+      "id": "S59",
+      "chapter": null,
+      "start": 342,
+      "action": "Low across the book to the mat. Hipi sketches the little daisy and the sled in the margin. Mimi hands Buddy the red cap from her pocket. He puts it on the yellow flower. Someone’s tail begins to wag behind it. Three answering pizzicatos.",
+      "dialog": [
+        {
+          "id": "L101",
+          "shot": "S59",
+          "time": 342.3,
+          "speaker": "Hipi",
+          "mood": "wondering",
+          "words": "What else could we slide on that mat?",
+          "frame": 10269
+        },
+        {
+          "id": "L102",
+          "shot": "S59",
+          "time": 346.1,
+          "speaker": "Buddy",
+          "mood": "to his tail",
+          "words": "Nobody move.",
+          "frame": 10383
+        }
+      ],
+      "end": 348
+    },
+    {
+      "id": "S60",
+      "chapter": null,
+      "start": 348,
+      "action": "Side insert. The wagging tail sweeps the cap off the mat. It glides a short way down the snow. Buddy bounds after it, turns a tight circle and sits, very gently, on the end of his own tail. Tiny triumphant flute.",
+      "dialog": [
+        {
+          "id": "L103",
+          "shot": "S60",
+          "time": 349.1,
+          "speaker": "Mimi",
+          "mood": "laughing",
+          "words": "Did you catch it?",
+          "frame": 10473
+        },
+        {
+          "id": "L104",
+          "shot": "S60",
+          "time": 352.1,
+          "speaker": "Buddy",
+          "mood": "proud",
+          "words": "My tail? Twice now!",
+          "frame": 10563
+        }
+      ],
+      "end": 354
+    },
+    {
+      "id": "S61",
+      "chapter": null,
+      "start": 354,
+      "action": "Hipi looks straight at us over the book. Behind, Mimi puts the recovered cap on the camera. Buddy leans into frame with his best photo grin. Iris around all four faces on the page, then a final soft frrp and a clean decay.",
+      "dialog": [
+        {
+          "id": "L105",
+          "shot": "S61",
+          "time": 354.2,
+          "speaker": "Hipi",
+          "mood": "an invitation",
+          "words": "Your turn! What slides at your house? What makes it stop?",
+          "frame": 10626
+        }
+      ],
+      "end": 360
+    }
+  ]
+}
